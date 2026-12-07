@@ -15,9 +15,10 @@ final class EventManagerDbtGetV30DataDeepBidTypeDetailDeepBidType
     public const DEEP_BID_TYPE_RETENTION_DAYS_EventManagerDbtGetV30DataDeepBidTypeDetailDeepBidType = 'DEEP_BID_TYPE_RETENTION_DAYS';
     public const FIRST_AND_SEVEN_PAY_ROI_EventManagerDbtGetV30DataDeepBidTypeDetailDeepBidType = 'FIRST_AND_SEVEN_PAY_ROI';
     public const FORM_BID_EventManagerDbtGetV30DataDeepBidTypeDetailDeepBidType = 'FORM_BID';
+    public const FOURTEEN_ROI_EventManagerDbtGetV30DataDeepBidTypeDetailDeepBidType = 'FOURTEEN_ROI';
     public const IAAP_ROI_24_H_AND_7_D_EventManagerDbtGetV30DataDeepBidTypeDetailDeepBidType = 'IAAP_ROI_24H_AND_7D';
     public const IAAP_SEVEN_ROI_COEFFICIENT_EventManagerDbtGetV30DataDeepBidTypeDetailDeepBidType = 'IAAP_SEVEN_ROI_COEFFICIENT';
-    public const LAYER_ROI_EventManagerDbtGetV30DataDeepBidTypeDetailDeepBidType = 'LAYER_ROI';
+    public const INSURANCE_PAY_ROI_EventManagerDbtGetV30DataDeepBidTypeDetailDeepBidType = 'INSURANCE_PAY_ROI';
     public const LOAN_ROI_EventManagerDbtGetV30DataDeepBidTypeDetailDeepBidType = 'LOAN_ROI';
     public const MIN_SECOND_STAGE_EventManagerDbtGetV30DataDeepBidTypeDetailDeepBidType = 'MIN_SECOND_STAGE';
     public const NET_ORDER_EventManagerDbtGetV30DataDeepBidTypeDetailDeepBidType = 'NET_ORDER';
@@ -45,9 +46,10 @@ final class EventManagerDbtGetV30DataDeepBidTypeDetailDeepBidType
         self::DEEP_BID_TYPE_RETENTION_DAYS_EventManagerDbtGetV30DataDeepBidTypeDetailDeepBidType,
         self::FIRST_AND_SEVEN_PAY_ROI_EventManagerDbtGetV30DataDeepBidTypeDetailDeepBidType,
         self::FORM_BID_EventManagerDbtGetV30DataDeepBidTypeDetailDeepBidType,
+        self::FOURTEEN_ROI_EventManagerDbtGetV30DataDeepBidTypeDetailDeepBidType,
         self::IAAP_ROI_24_H_AND_7_D_EventManagerDbtGetV30DataDeepBidTypeDetailDeepBidType,
         self::IAAP_SEVEN_ROI_COEFFICIENT_EventManagerDbtGetV30DataDeepBidTypeDetailDeepBidType,
-        self::LAYER_ROI_EventManagerDbtGetV30DataDeepBidTypeDetailDeepBidType,
+        self::INSURANCE_PAY_ROI_EventManagerDbtGetV30DataDeepBidTypeDetailDeepBidType,
         self::LOAN_ROI_EventManagerDbtGetV30DataDeepBidTypeDetailDeepBidType,
         self::MIN_SECOND_STAGE_EventManagerDbtGetV30DataDeepBidTypeDetailDeepBidType,
         self::NET_ORDER_EventManagerDbtGetV30DataDeepBidTypeDetailDeepBidType,

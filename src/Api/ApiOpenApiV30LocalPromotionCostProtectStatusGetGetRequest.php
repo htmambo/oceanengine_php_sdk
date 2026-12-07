@@ -15,9 +15,12 @@ class ApiOpenApiV30LocalPromotionCostProtectStatusGetGetRequest
 {
     private \Oceanengine\ApiClient $apiClient;
 
+    /** @var int 本地推投放账户ID */
     private ?int $localAccountId = null;
-    /** @var int[] 单元id列表 */
+    /** @var int[] 单元id列表，与project_ids有且只能传入一组 */
     private ?array $promotionIds = null;
+    /** @var int[] OC项目id列表，与promotion_ids有且只能传入一组 */
+    private ?array $projectIds = null;
 
     /** @var string|null Access-Token */
     private ?string $accessToken = null;
@@ -29,6 +32,9 @@ class ApiOpenApiV30LocalPromotionCostProtectStatusGetGetRequest
         $this->apiClient = $service->getApiClient();
     }
 
+    /**
+     * 本地推投放账户ID
+     */
     public function localAccountId(int $localAccountId): self
     {
         $this->localAccountId = $localAccountId;
@@ -36,11 +42,20 @@ class ApiOpenApiV30LocalPromotionCostProtectStatusGetGetRequest
     }
 
     /**
-     * 单元id列表
+     * 单元id列表，与project_ids有且只能传入一组
      */
     public function promotionIds(array $promotionIds): self
     {
         $this->promotionIds = $promotionIds;
+        return $this;
+    }
+
+    /**
+     * OC项目id列表，与promotion_ids有且只能传入一组
+     */
+    public function projectIds(array $projectIds): self
+    {
+        $this->projectIds = $projectIds;
         return $this;
     }
 
@@ -72,6 +87,9 @@ class ApiOpenApiV30LocalPromotionCostProtectStatusGetGetRequest
         $queryParams['local_account_id'] = $this->localAccountId;
         if ($this->promotionIds !== null) {
             $queryParams['promotion_ids'] = $this->promotionIds;
+        }
+        if ($this->projectIds !== null) {
+            $queryParams['project_ids'] = $this->projectIds;
         }
         $body = null;
 

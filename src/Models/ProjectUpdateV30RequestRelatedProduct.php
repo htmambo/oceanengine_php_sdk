@@ -7,9 +7,32 @@ namespace Oceanengine\Models;
 class ProjectUpdateV30RequestRelatedProduct implements \JsonSerializable
 {
     /**
+     * @var string
+     */
+    protected ?string $productQualId = null;
+
+    /**
      * @var \Oceanengine\Models\ProjectUpdateV30RequestRelatedProductProductsInner[]
      */
     protected ?array $products = null;
+
+    /**
+     * @return string
+     */
+    public function getProductQualId(): ?string
+    {
+        return $this->productQualId;
+    }
+
+    /**
+     * @param string $productQualId
+     * @return self
+     */
+    public function setProductQualId(?string $productQualId): self
+    {
+        $this->productQualId = $productQualId;
+        return $this;
+    }
 
     /**
      * @return \Oceanengine\Models\ProjectUpdateV30RequestRelatedProductProductsInner[]
@@ -36,6 +59,9 @@ class ProjectUpdateV30RequestRelatedProduct implements \JsonSerializable
     public function jsonSerialize(): array
     {
         $result = [];
+        if ($this->productQualId !== null) {
+            $result['product_qual_id'] = $this->productQualId;
+        }
         if ($this->products !== null) {
             $result['products'] = $this->products;
         }
@@ -45,6 +71,9 @@ class ProjectUpdateV30RequestRelatedProduct implements \JsonSerializable
     public static function fromArray(array $data): self
     {
         $obj = new self();
+        if (($v = $data['product_qual_id'] ?? null) !== null) {
+            $obj->productQualId = (string) $v;
+        }
         if (($v = $data['products'] ?? null) !== null && is_array($v)) {
             $obj->products = array_map(fn ($vv) => \Oceanengine\Models\ProjectUpdateV30RequestRelatedProductProductsInner::fromArray($vv), $v);
         }

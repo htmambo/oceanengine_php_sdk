@@ -135,6 +135,12 @@ class StdProjectListV30Filtering implements \JsonSerializable
     protected ?array $projectIds = null;
 
     /**
+     * 项目素材来源
+     * @var \Oceanengine\Models\StdProjectListV30FilteringProjectMaterialSource[]
+     */
+    protected ?array $projectMaterialSource = null;
+
+    /**
      * 项目更新结束时间，格式yyyy-mm-dd或者yyyy-mm-dd hh:mm:ss
      * @var string
      */
@@ -619,6 +625,26 @@ class StdProjectListV30Filtering implements \JsonSerializable
     }
 
     /**
+     * 项目素材来源
+     * @return \Oceanengine\Models\StdProjectListV30FilteringProjectMaterialSource[]
+     */
+    public function getProjectMaterialSource(): ?array
+    {
+        return $this->projectMaterialSource;
+    }
+
+    /**
+     * 项目素材来源
+     * @param \Oceanengine\Models\StdProjectListV30FilteringProjectMaterialSource[] $projectMaterialSource
+     * @return self
+     */
+    public function setProjectMaterialSource(?array $projectMaterialSource): self
+    {
+        $this->projectMaterialSource = $projectMaterialSource;
+        return $this;
+    }
+
+    /**
      * 项目更新结束时间，格式yyyy-mm-dd或者yyyy-mm-dd hh:mm:ss
      * @return string
      */
@@ -846,6 +872,9 @@ class StdProjectListV30Filtering implements \JsonSerializable
         if ($this->projectIds !== null) {
             $result['project_ids'] = $this->projectIds;
         }
+        if ($this->projectMaterialSource !== null) {
+            $result['project_material_source'] = $this->projectMaterialSource;
+        }
         if ($this->projectModifyEndTime !== null) {
             $result['project_modify_end_time'] = $this->projectModifyEndTime;
         }
@@ -944,6 +973,9 @@ class StdProjectListV30Filtering implements \JsonSerializable
         }
         if (($v = $data['project_ids'] ?? null) !== null && is_array($v)) {
             $obj->projectIds = $v;
+        }
+        if (($v = $data['project_material_source'] ?? null) !== null && is_array($v)) {
+            $obj->projectMaterialSource = $v;
         }
         if (($v = $data['project_modify_end_time'] ?? null) !== null) {
             $obj->projectModifyEndTime = (string) $v;

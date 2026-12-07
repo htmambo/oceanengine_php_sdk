@@ -1,9 +1,9 @@
 # 巨量引擎开放平台 OpenAPI SDK for PHP
 
-由官方 [`ad_open_sdk_go`](https://github.com/oceanengine/ad_open_sdk_go)（API version 1.1.97）全自动转译生成的 PHP SDK。
+由官方 [`ad_open_sdk_go`](https://github.com/oceanengine/ad_open_sdk_go)（API version 1.1.99）全自动转译生成的 PHP SDK。
 
-- **API 覆盖率 100%**：1261 个 API Service / 1261 个 Request builder，与 Go SDK 一一对应
-- **10917 个模型类**：enum 常量类 + struct DTO（`jsonSerialize` / `fromArray`）
+- **API 覆盖率 100%**：1209 个 API Service / 1209 个 Request builder，与 Go SDK 一一对应
+- **10450 个模型类**：enum 常量类 + struct DTO（`jsonSerialize` / `fromArray`）
 - **零第三方依赖**：仅需 PHP >= 8.0、`ext-curl`、`ext-json`
 - **可测试**：HTTP transport 可注入（`ApiClient::setTransport`），方便 fake 测试
 - **中间件链**：鉴权、请求头、日志均为可插拔中间件
@@ -14,7 +14,7 @@
 | 主分支 | `main` |
 | Composer 包名 | `htmambo/oceanengine_php_sdk` |
 | 命名空间 | `Oceanengine\`（PSR-4 → `src/`） |
-| 当前同步上游 | Go SDK `v1.1.97`（commit `1907e5f`） |
+| 当前同步上游 | Go SDK `v1.1.99`（commit `c344b34`） |
 | 许可 | Apache-2.0（与上游 Go SDK 一致） |
 | 迁移 | 2026-10 已整体从内网 Gitea 迁移到 GitHub（`htmambo/oceanengine_php_sdk`，**公开仓**）；Gitea 仅作旧镜像 |
 
@@ -32,7 +32,7 @@
 ├── docs/
 │   └── UPSTREAM_SYNC.md   # 与上游同步的完整说明
 ├── src/
-│   ├── Client.php         # 顶级 Client（1261 个 service getter）
+│   ├── Client.php         # 顶级 Client（1209 个 service getter）
 │   ├── Configuration.php  # host / scheme / 默认头 / 超时与白名单开关
 │   ├── ApiClient.php      # HTTP 传输层：中间件链、cURL、响应解码、重试循环
 │   ├── RetryPolicy.php    # 不可变重试策略（退避 / 抖动 / Retry-After / 幂等保护）
@@ -42,8 +42,8 @@
 │   ├── Version.php        # 自动生成：VERSION / UPSTREAM_COMMIT / SYNCED_AT
 │   ├── Middleware/        # Auth / Header / Log / Token（token 注入与失效刷新重放）
 │   ├── Token/             # token 生命周期：Provider / Store / Lock / 缓存与轮换
-│   ├── Api/               # 1261 个 *ApiService + Request builder（生成）
-│   └── Models/            # 10917 个模型类（生成）
+│   ├── Api/               # 1209 个 *ApiService + Request builder（生成）
+│   └── Models/            # 10450 个模型类（生成）
 ├── tests/
 │   ├── smoke.php          # 端到端冒烟（fake transport，离线）
 │   ├── _core_smoke.php    # 核心层与安全行为断言

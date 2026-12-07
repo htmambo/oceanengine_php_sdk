@@ -27,6 +27,11 @@ class OcProjectMaterialGetV30ResponseDataInstantPlayMaterialListInner implements
     protected ?string $imageMode = null;
 
     /**
+     * @var string
+     */
+    protected ?string $materialCreateTime = null;
+
+    /**
      * @var int
      */
     protected ?int $materialId = null;
@@ -114,6 +119,24 @@ class OcProjectMaterialGetV30ResponseDataInstantPlayMaterialListInner implements
     }
 
     /**
+     * @return string
+     */
+    public function getMaterialCreateTime(): ?string
+    {
+        return $this->materialCreateTime;
+    }
+
+    /**
+     * @param string $materialCreateTime
+     * @return self
+     */
+    public function setMaterialCreateTime(?string $materialCreateTime): self
+    {
+        $this->materialCreateTime = $materialCreateTime;
+        return $this;
+    }
+
+    /**
      * @return int
      */
     public function getMaterialId(): ?int
@@ -186,6 +209,9 @@ class OcProjectMaterialGetV30ResponseDataInstantPlayMaterialListInner implements
         if ($this->imageMode !== null) {
             $result['image_mode'] = $this->imageMode;
         }
+        if ($this->materialCreateTime !== null) {
+            $result['material_create_time'] = $this->materialCreateTime;
+        }
         if ($this->materialId !== null) {
             $result['material_id'] = $this->materialId;
         }
@@ -212,6 +238,9 @@ class OcProjectMaterialGetV30ResponseDataInstantPlayMaterialListInner implements
         }
         if (($v = $data['image_mode'] ?? null) !== null) {
             $obj->imageMode = (string) $v;
+        }
+        if (($v = $data['material_create_time'] ?? null) !== null) {
+            $obj->materialCreateTime = (string) $v;
         }
         if (($v = $data['material_id'] ?? null) !== null) {
             $obj->materialId = (int) $v;

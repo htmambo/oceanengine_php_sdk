@@ -73,6 +73,7 @@ final class EventManagerOptimizedGoalGetV30DataGoalsDeepGoalsDeepExternalAction
     public const AD_CONVERT_TYPE_INAPP_NEXT_DAY_OPEN_EventManagerOptimizedGoalGetV30DataGoalsDeepGoalsDeepExternalAction = 'AD_CONVERT_TYPE_INAPP_NEXT_DAY_OPEN';
     public const AD_CONVERT_TYPE_INAPP_ROI_EventManagerOptimizedGoalGetV30DataGoalsDeepGoalsDeepExternalAction = 'AD_CONVERT_TYPE_INAPP_ROI';
     public const AD_CONVERT_TYPE_INSTALL_FINISH_EventManagerOptimizedGoalGetV30DataGoalsDeepGoalsDeepExternalAction = 'AD_CONVERT_TYPE_INSTALL_FINISH';
+    public const AD_CONVERT_TYPE_INSURANCE_PAY_EventManagerOptimizedGoalGetV30DataGoalsDeepGoalsDeepExternalAction = 'AD_CONVERT_TYPE_INSURANCE_PAY';
     public const AD_CONVERT_TYPE_INTELLIGENT_SERVICE_OPEN_EventManagerOptimizedGoalGetV30DataGoalsDeepGoalsDeepExternalAction = 'AD_CONVERT_TYPE_INTELLIGENT_SERVICE_OPEN';
     public const AD_CONVERT_TYPE_INTENTION_CLUE_EventManagerOptimizedGoalGetV30DataGoalsDeepGoalsDeepExternalAction = 'AD_CONVERT_TYPE_INTENTION_CLUE';
     public const AD_CONVERT_TYPE_INTENTION_FORM_EventManagerOptimizedGoalGetV30DataGoalsDeepGoalsDeepExternalAction = 'AD_CONVERT_TYPE_INTENTION_FORM';
@@ -107,6 +108,7 @@ final class EventManagerOptimizedGoalGetV30DataGoalsDeepGoalsDeepExternalAction
     public const AD_CONVERT_TYPE_LTV_ROI_SEVEN_EventManagerOptimizedGoalGetV30DataGoalsDeepGoalsDeepExternalAction = 'AD_CONVERT_TYPE_LTV_ROI_SEVEN';
     public const AD_CONVERT_TYPE_LTV_ROI_THIRTY_EventManagerOptimizedGoalGetV30DataGoalsDeepGoalsDeepExternalAction = 'AD_CONVERT_TYPE_LTV_ROI_THIRTY';
     public const AD_CONVERT_TYPE_LT_ROI_EventManagerOptimizedGoalGetV30DataGoalsDeepGoalsDeepExternalAction = 'AD_CONVERT_TYPE_LT_ROI';
+    public const AD_CONVERT_TYPE_LT_ROI_14_D_EventManagerOptimizedGoalGetV30DataGoalsDeepGoalsDeepExternalAction = 'AD_CONVERT_TYPE_LT_ROI_14D';
     public const AD_CONVERT_TYPE_M2_SURRENDER_EventManagerOptimizedGoalGetV30DataGoalsDeepGoalsDeepExternalAction = 'AD_CONVERT_TYPE_M2SURRENDER';
     public const AD_CONVERT_TYPE_MAP_SEARCH_EventManagerOptimizedGoalGetV30DataGoalsDeepGoalsDeepExternalAction = 'AD_CONVERT_TYPE_MAP_SEARCH';
     public const AD_CONVERT_TYPE_MESSAGE_EventManagerOptimizedGoalGetV30DataGoalsDeepGoalsDeepExternalAction = 'AD_CONVERT_TYPE_MESSAGE';
@@ -248,6 +250,7 @@ final class EventManagerOptimizedGoalGetV30DataGoalsDeepGoalsDeepExternalAction
         self::AD_CONVERT_TYPE_INAPP_NEXT_DAY_OPEN_EventManagerOptimizedGoalGetV30DataGoalsDeepGoalsDeepExternalAction,
         self::AD_CONVERT_TYPE_INAPP_ROI_EventManagerOptimizedGoalGetV30DataGoalsDeepGoalsDeepExternalAction,
         self::AD_CONVERT_TYPE_INSTALL_FINISH_EventManagerOptimizedGoalGetV30DataGoalsDeepGoalsDeepExternalAction,
+        self::AD_CONVERT_TYPE_INSURANCE_PAY_EventManagerOptimizedGoalGetV30DataGoalsDeepGoalsDeepExternalAction,
         self::AD_CONVERT_TYPE_INTELLIGENT_SERVICE_OPEN_EventManagerOptimizedGoalGetV30DataGoalsDeepGoalsDeepExternalAction,
         self::AD_CONVERT_TYPE_INTENTION_CLUE_EventManagerOptimizedGoalGetV30DataGoalsDeepGoalsDeepExternalAction,
         self::AD_CONVERT_TYPE_INTENTION_FORM_EventManagerOptimizedGoalGetV30DataGoalsDeepGoalsDeepExternalAction,
@@ -282,6 +285,7 @@ final class EventManagerOptimizedGoalGetV30DataGoalsDeepGoalsDeepExternalAction
         self::AD_CONVERT_TYPE_LTV_ROI_SEVEN_EventManagerOptimizedGoalGetV30DataGoalsDeepGoalsDeepExternalAction,
         self::AD_CONVERT_TYPE_LTV_ROI_THIRTY_EventManagerOptimizedGoalGetV30DataGoalsDeepGoalsDeepExternalAction,
         self::AD_CONVERT_TYPE_LT_ROI_EventManagerOptimizedGoalGetV30DataGoalsDeepGoalsDeepExternalAction,
+        self::AD_CONVERT_TYPE_LT_ROI_14_D_EventManagerOptimizedGoalGetV30DataGoalsDeepGoalsDeepExternalAction,
         self::AD_CONVERT_TYPE_M2_SURRENDER_EventManagerOptimizedGoalGetV30DataGoalsDeepGoalsDeepExternalAction,
         self::AD_CONVERT_TYPE_MAP_SEARCH_EventManagerOptimizedGoalGetV30DataGoalsDeepGoalsDeepExternalAction,
         self::AD_CONVERT_TYPE_MESSAGE_EventManagerOptimizedGoalGetV30DataGoalsDeepGoalsDeepExternalAction,

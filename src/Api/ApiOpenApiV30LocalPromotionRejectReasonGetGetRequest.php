@@ -15,8 +15,12 @@ class ApiOpenApiV30LocalPromotionRejectReasonGetGetRequest
 {
     private \Oceanengine\ApiClient $apiClient;
 
+    /** @var int 本地推投放账户ID */
     private ?int $localAccountId = null;
+    /** @var int[] 单元id列表，与project_ids有且只能传入一组 */
     private ?array $promotionIds = null;
+    /** @var int[] OC项目id列表，与promotion_ids有且只能传入一组 */
+    private ?array $projectIds = null;
 
     /** @var string|null Access-Token */
     private ?string $accessToken = null;
@@ -28,15 +32,30 @@ class ApiOpenApiV30LocalPromotionRejectReasonGetGetRequest
         $this->apiClient = $service->getApiClient();
     }
 
+    /**
+     * 本地推投放账户ID
+     */
     public function localAccountId(int $localAccountId): self
     {
         $this->localAccountId = $localAccountId;
         return $this;
     }
 
+    /**
+     * 单元id列表，与project_ids有且只能传入一组
+     */
     public function promotionIds(array $promotionIds): self
     {
         $this->promotionIds = $promotionIds;
+        return $this;
+    }
+
+    /**
+     * OC项目id列表，与promotion_ids有且只能传入一组
+     */
+    public function projectIds(array $projectIds): self
+    {
+        $this->projectIds = $projectIds;
         return $this;
     }
 
@@ -61,21 +80,17 @@ class ApiOpenApiV30LocalPromotionRejectReasonGetGetRequest
         if ($this->localAccountId === null) {
             throw new \InvalidArgumentException('localAccountId is required and must be specified');
         }
-        if ($this->promotionIds === null) {
-            throw new \InvalidArgumentException('promotionIds is required and must be specified');
-        }
-        if (count($this->promotionIds) < 1) {
-            throw new \InvalidArgumentException('promotionIds must have at least 1 elements');
-        }
-        if (count($this->promotionIds) > 10) {
-            throw new \InvalidArgumentException('promotionIds must have less than 10 elements');
-        }
         $queryParams = [];
         $formParams = [];
         $files = [];
         $headers = [];
         $queryParams['local_account_id'] = $this->localAccountId;
-        $queryParams['promotion_ids'] = $this->promotionIds;
+        if ($this->promotionIds !== null) {
+            $queryParams['promotion_ids'] = $this->promotionIds;
+        }
+        if ($this->projectIds !== null) {
+            $queryParams['project_ids'] = $this->projectIds;
+        }
         $body = null;
 
         $queryString = $this->apiClient->buildQuery($queryParams);

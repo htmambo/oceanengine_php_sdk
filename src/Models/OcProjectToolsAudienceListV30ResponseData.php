@@ -7,6 +7,7 @@ namespace Oceanengine\Models;
 class OcProjectToolsAudienceListV30ResponseData implements \JsonSerializable
 {
     /**
+     * 定向调控任务列表
      * @var \Oceanengine\Models\OcProjectToolsAudienceListV30ResponseDataListInner[]
      */
     protected ?array $list = null;
@@ -17,6 +18,7 @@ class OcProjectToolsAudienceListV30ResponseData implements \JsonSerializable
     protected ?\Oceanengine\Models\OcProjectToolsAudienceListV30ResponseDataPageInfo $pageInfo = null;
 
     /**
+     * 定向调控任务列表
      * @return \Oceanengine\Models\OcProjectToolsAudienceListV30ResponseDataListInner[]
      */
     public function getList(): ?array
@@ -25,6 +27,7 @@ class OcProjectToolsAudienceListV30ResponseData implements \JsonSerializable
     }
 
     /**
+     * 定向调控任务列表
      * @param \Oceanengine\Models\OcProjectToolsAudienceListV30ResponseDataListInner[] $list
      * @return self
      */

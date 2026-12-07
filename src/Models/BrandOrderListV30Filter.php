@@ -79,6 +79,12 @@ class BrandOrderListV30Filter implements \JsonSerializable
     protected ?string $proType = null;
 
     /**
+     * 短剧分类名称
+     * @var string
+     */
+    protected ?string $shortdramaCategories = null;
+
+    /**
      * 投放起始时间，格式：2024-01-01
      * @var string
      */
@@ -333,6 +339,26 @@ class BrandOrderListV30Filter implements \JsonSerializable
     }
 
     /**
+     * 短剧分类名称
+     * @return string
+     */
+    public function getShortdramaCategories(): ?string
+    {
+        return $this->shortdramaCategories;
+    }
+
+    /**
+     * 短剧分类名称
+     * @param string $shortdramaCategories
+     * @return self
+     */
+    public function setShortdramaCategories(?string $shortdramaCategories): self
+    {
+        $this->shortdramaCategories = $shortdramaCategories;
+        return $this;
+    }
+
+    /**
      * 投放起始时间，格式：2024-01-01
      * @return string
      */
@@ -398,6 +424,9 @@ class BrandOrderListV30Filter implements \JsonSerializable
         if ($this->proType !== null) {
             $result['pro_type'] = $this->proType;
         }
+        if ($this->shortdramaCategories !== null) {
+            $result['shortdrama_categories'] = $this->shortdramaCategories;
+        }
         if ($this->startTime !== null) {
             $result['start_time'] = $this->startTime;
         }
@@ -445,6 +474,9 @@ class BrandOrderListV30Filter implements \JsonSerializable
         }
         if (($v = $data['pro_type'] ?? null) !== null) {
             $obj->proType = (string) $v;
+        }
+        if (($v = $data['shortdrama_categories'] ?? null) !== null) {
+            $obj->shortdramaCategories = (string) $v;
         }
         if (($v = $data['start_time'] ?? null) !== null) {
             $obj->startTime = (string) $v;

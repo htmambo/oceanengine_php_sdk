@@ -18,8 +18,6 @@ class ApiOpenApiV30LocalToolPackListGetGetRequest
     private ?int $localAccountId = null;
     /** @var string 推广内容：推商品 退门店 */
     private ?string $deliveryGoal = null;
-    /** @var string 0 自定义, 1 智能优选 */
-    private ?string $intelligentSelectionMode = null;
     /** @var int[] 门店ids,长度[0,10000] */
     private ?array $poiIds = null;
     /** @var int[] 商品ids,长度[0,10] */
@@ -51,15 +49,6 @@ class ApiOpenApiV30LocalToolPackListGetGetRequest
     public function deliveryGoal(string $deliveryGoal): self
     {
         $this->deliveryGoal = $deliveryGoal;
-        return $this;
-    }
-
-    /**
-     * 0 自定义, 1 智能优选
-     */
-    public function intelligentSelectionMode(string $intelligentSelectionMode): self
-    {
-        $this->intelligentSelectionMode = $intelligentSelectionMode;
         return $this;
     }
 
@@ -123,9 +112,6 @@ class ApiOpenApiV30LocalToolPackListGetGetRequest
         if ($this->deliveryGoal === null) {
             throw new \InvalidArgumentException('deliveryGoal is required and must be specified');
         }
-        if ($this->intelligentSelectionMode === null) {
-            throw new \InvalidArgumentException('intelligentSelectionMode is required and must be specified');
-        }
         $queryParams = [];
         $formParams = [];
         $files = [];
@@ -138,7 +124,6 @@ class ApiOpenApiV30LocalToolPackListGetGetRequest
         if ($this->productIds !== null) {
             $queryParams['product_ids'] = $this->productIds;
         }
-        $queryParams['intelligent_selection_mode'] = $this->intelligentSelectionMode;
         if ($this->page !== null) {
             $queryParams['page'] = $this->page;
         }

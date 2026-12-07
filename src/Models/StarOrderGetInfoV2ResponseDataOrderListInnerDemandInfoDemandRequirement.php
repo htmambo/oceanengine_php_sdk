@@ -25,6 +25,12 @@ class StarOrderGetInfoV2ResponseDataOrderListInnerDemandInfoDemandRequirement im
     protected ?string $otherDemand = null;
 
     /**
+     * 图文任务的图片及内容要求
+     * @var string
+     */
+    protected ?string $picImgDemand = null;
+
+    /**
      * 道具要求
      * @var string
      */
@@ -105,6 +111,26 @@ class StarOrderGetInfoV2ResponseDataOrderListInnerDemandInfoDemandRequirement im
     public function setOtherDemand(?string $otherDemand): self
     {
         $this->otherDemand = $otherDemand;
+        return $this;
+    }
+
+    /**
+     * 图文任务的图片及内容要求
+     * @return string
+     */
+    public function getPicImgDemand(): ?string
+    {
+        return $this->picImgDemand;
+    }
+
+    /**
+     * 图文任务的图片及内容要求
+     * @param string $picImgDemand
+     * @return self
+     */
+    public function setPicImgDemand(?string $picImgDemand): self
+    {
+        $this->picImgDemand = $picImgDemand;
         return $this;
     }
 
@@ -204,6 +230,9 @@ class StarOrderGetInfoV2ResponseDataOrderListInnerDemandInfoDemandRequirement im
         if ($this->otherDemand !== null) {
             $result['other_demand'] = $this->otherDemand;
         }
+        if ($this->picImgDemand !== null) {
+            $result['pic_img_demand'] = $this->picImgDemand;
+        }
         if ($this->propDemand !== null) {
             $result['prop_demand'] = $this->propDemand;
         }
@@ -230,6 +259,9 @@ class StarOrderGetInfoV2ResponseDataOrderListInnerDemandInfoDemandRequirement im
         }
         if (($v = $data['other_demand'] ?? null) !== null) {
             $obj->otherDemand = (string) $v;
+        }
+        if (($v = $data['pic_img_demand'] ?? null) !== null) {
+            $obj->picImgDemand = (string) $v;
         }
         if (($v = $data['prop_demand'] ?? null) !== null) {
             $obj->propDemand = (string) $v;

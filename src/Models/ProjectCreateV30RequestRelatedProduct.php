@@ -17,6 +17,11 @@ class ProjectCreateV30RequestRelatedProduct implements \JsonSerializable
     protected ?int $productPlatformId = null;
 
     /**
+     * @var string
+     */
+    protected ?string $productQualId = null;
+
+    /**
      * @var \Oceanengine\Models\ProjectCreateV30RelatedProductProductSetting
      */
     protected ?string $productSetting = null;
@@ -64,6 +69,24 @@ class ProjectCreateV30RequestRelatedProduct implements \JsonSerializable
     public function setProductPlatformId(?int $productPlatformId): self
     {
         $this->productPlatformId = $productPlatformId;
+        return $this;
+    }
+
+    /**
+     * @return string
+     */
+    public function getProductQualId(): ?string
+    {
+        return $this->productQualId;
+    }
+
+    /**
+     * @param string $productQualId
+     * @return self
+     */
+    public function setProductQualId(?string $productQualId): self
+    {
+        $this->productQualId = $productQualId;
         return $this;
     }
 
@@ -134,6 +157,9 @@ class ProjectCreateV30RequestRelatedProduct implements \JsonSerializable
         if ($this->productPlatformId !== null) {
             $result['product_platform_id'] = $this->productPlatformId;
         }
+        if ($this->productQualId !== null) {
+            $result['product_qual_id'] = $this->productQualId;
+        }
         if ($this->productSetting !== null) {
             $result['product_setting'] = $this->productSetting;
         }
@@ -154,6 +180,9 @@ class ProjectCreateV30RequestRelatedProduct implements \JsonSerializable
         }
         if (($v = $data['product_platform_id'] ?? null) !== null) {
             $obj->productPlatformId = (int) $v;
+        }
+        if (($v = $data['product_qual_id'] ?? null) !== null) {
+            $obj->productQualId = (string) $v;
         }
         if (($v = $data['product_setting'] ?? null) !== null) {
             $obj->productSetting = (string) $v;

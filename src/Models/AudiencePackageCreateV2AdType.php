@@ -6,12 +6,12 @@ namespace Oceanengine\Models;
 
 final class AudiencePackageCreateV2AdType
 {
-    public const SEARCH_AudiencePackageCreateV2AdType = 'SEARCH';
     public const ALL_AudiencePackageCreateV2AdType = 'ALL';
+    public const SEARCH_AudiencePackageCreateV2AdType = 'SEARCH';
 
     public const ALLOWED_VALUES = [
-        self::SEARCH_AudiencePackageCreateV2AdType,
         self::ALL_AudiencePackageCreateV2AdType,
+        self::SEARCH_AudiencePackageCreateV2AdType,
     ];
 
     public static function isValid(string $value): bool

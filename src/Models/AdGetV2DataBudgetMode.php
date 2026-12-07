@@ -6,14 +6,14 @@ namespace Oceanengine\Models;
 
 final class AdGetV2DataBudgetMode
 {
-    public const BUDGET_MODE_TOTAL_AdGetV2DataBudgetMode = 'BUDGET_MODE_TOTAL';
-    public const BUDGET_MODE_INFINITE_AdGetV2DataBudgetMode = 'BUDGET_MODE_INFINITE';
     public const BUDGET_MODE_DAY_AdGetV2DataBudgetMode = 'BUDGET_MODE_DAY';
+    public const BUDGET_MODE_INFINITE_AdGetV2DataBudgetMode = 'BUDGET_MODE_INFINITE';
+    public const BUDGET_MODE_TOTAL_AdGetV2DataBudgetMode = 'BUDGET_MODE_TOTAL';
 
     public const ALLOWED_VALUES = [
-        self::BUDGET_MODE_TOTAL_AdGetV2DataBudgetMode,
-        self::BUDGET_MODE_INFINITE_AdGetV2DataBudgetMode,
         self::BUDGET_MODE_DAY_AdGetV2DataBudgetMode,
+        self::BUDGET_MODE_INFINITE_AdGetV2DataBudgetMode,
+        self::BUDGET_MODE_TOTAL_AdGetV2DataBudgetMode,
     ];
 
     public static function isValid(string $value): bool

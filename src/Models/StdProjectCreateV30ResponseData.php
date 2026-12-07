@@ -13,6 +13,12 @@ class StdProjectCreateV30ResponseData implements \JsonSerializable
     protected ?array $errorKeywordsList = null;
 
     /**
+     * 部分成功时的逐项失败明细；全部成功或下游整体失败时为空
+     * @var \Oceanengine\Models\StdProjectCreateV30ResponseDataErrorListInner[]
+     */
+    protected ?array $errorList = null;
+
+    /**
      * 创编消息提示
      * @var \Oceanengine\Models\StdProjectCreateV30ResponseDataNoticeInner[]
      */
@@ -47,6 +53,26 @@ class StdProjectCreateV30ResponseData implements \JsonSerializable
     public function setErrorKeywordsList(?array $errorKeywordsList): self
     {
         $this->errorKeywordsList = $errorKeywordsList;
+        return $this;
+    }
+
+    /**
+     * 部分成功时的逐项失败明细；全部成功或下游整体失败时为空
+     * @return \Oceanengine\Models\StdProjectCreateV30ResponseDataErrorListInner[]
+     */
+    public function getErrorList(): ?array
+    {
+        return $this->errorList;
+    }
+
+    /**
+     * 部分成功时的逐项失败明细；全部成功或下游整体失败时为空
+     * @param \Oceanengine\Models\StdProjectCreateV30ResponseDataErrorListInner[] $errorList
+     * @return self
+     */
+    public function setErrorList(?array $errorList): self
+    {
+        $this->errorList = $errorList;
         return $this;
     }
 
@@ -120,6 +146,9 @@ class StdProjectCreateV30ResponseData implements \JsonSerializable
         if ($this->errorKeywordsList !== null) {
             $result['error_keywords_list'] = $this->errorKeywordsList;
         }
+        if ($this->errorList !== null) {
+            $result['error_list'] = $this->errorList;
+        }
         if ($this->notice !== null) {
             $result['notice'] = $this->notice;
         }
@@ -137,6 +166,9 @@ class StdProjectCreateV30ResponseData implements \JsonSerializable
         $obj = new self();
         if (($v = $data['error_keywords_list'] ?? null) !== null && is_array($v)) {
             $obj->errorKeywordsList = array_map(fn ($vv) => \Oceanengine\Models\StdProjectCreateV30ResponseDataErrorKeywordsListInner::fromArray($vv), $v);
+        }
+        if (($v = $data['error_list'] ?? null) !== null && is_array($v)) {
+            $obj->errorList = array_map(fn ($vv) => \Oceanengine\Models\StdProjectCreateV30ResponseDataErrorListInner::fromArray($vv), $v);
         }
         if (($v = $data['notice'] ?? null) !== null && is_array($v)) {
             $obj->notice = array_map(fn ($vv) => \Oceanengine\Models\StdProjectCreateV30ResponseDataNoticeInner::fromArray($vv), $v);

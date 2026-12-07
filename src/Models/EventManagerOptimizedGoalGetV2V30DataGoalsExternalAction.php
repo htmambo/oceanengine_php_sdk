@@ -65,6 +65,7 @@ final class EventManagerOptimizedGoalGetV2V30DataGoalsExternalAction
     public const AD_CONVERT_TYPE_IDCARD_INFORMATION_EventManagerOptimizedGoalGetV2V30DataGoalsExternalAction = 'AD_CONVERT_TYPE_IDCARD_INFORMATION';
     public const AD_CONVERT_TYPE_INAPP_NEXT_DAY_OPEN_EventManagerOptimizedGoalGetV2V30DataGoalsExternalAction = 'AD_CONVERT_TYPE_INAPP_NEXT_DAY_OPEN';
     public const AD_CONVERT_TYPE_INSTALL_FINISH_EventManagerOptimizedGoalGetV2V30DataGoalsExternalAction = 'AD_CONVERT_TYPE_INSTALL_FINISH';
+    public const AD_CONVERT_TYPE_INSURANCE_PAY_EventManagerOptimizedGoalGetV2V30DataGoalsExternalAction = 'AD_CONVERT_TYPE_INSURANCE_PAY';
     public const AD_CONVERT_TYPE_INTELLIGENT_SERVICE_OPEN_EventManagerOptimizedGoalGetV2V30DataGoalsExternalAction = 'AD_CONVERT_TYPE_INTELLIGENT_SERVICE_OPEN';
     public const AD_CONVERT_TYPE_INTENTION_CLUE_EventManagerOptimizedGoalGetV2V30DataGoalsExternalAction = 'AD_CONVERT_TYPE_INTENTION_CLUE';
     public const AD_CONVERT_TYPE_INTENTION_FORM_EventManagerOptimizedGoalGetV2V30DataGoalsExternalAction = 'AD_CONVERT_TYPE_INTENTION_FORM';
@@ -223,6 +224,7 @@ final class EventManagerOptimizedGoalGetV2V30DataGoalsExternalAction
         self::AD_CONVERT_TYPE_IDCARD_INFORMATION_EventManagerOptimizedGoalGetV2V30DataGoalsExternalAction,
         self::AD_CONVERT_TYPE_INAPP_NEXT_DAY_OPEN_EventManagerOptimizedGoalGetV2V30DataGoalsExternalAction,
         self::AD_CONVERT_TYPE_INSTALL_FINISH_EventManagerOptimizedGoalGetV2V30DataGoalsExternalAction,
+        self::AD_CONVERT_TYPE_INSURANCE_PAY_EventManagerOptimizedGoalGetV2V30DataGoalsExternalAction,
         self::AD_CONVERT_TYPE_INTELLIGENT_SERVICE_OPEN_EventManagerOptimizedGoalGetV2V30DataGoalsExternalAction,
         self::AD_CONVERT_TYPE_INTENTION_CLUE_EventManagerOptimizedGoalGetV2V30DataGoalsExternalAction,
         self::AD_CONVERT_TYPE_INTENTION_FORM_EventManagerOptimizedGoalGetV2V30DataGoalsExternalAction,

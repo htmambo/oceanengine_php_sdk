@@ -15,6 +15,7 @@ final class ProjectListV30DataListDeliverySettingDeepBidType
     public const DEEP_BID_TYPE_RETENTION_DAYS_ProjectListV30DataListDeliverySettingDeepBidType = 'DEEP_BID_TYPE_RETENTION_DAYS';
     public const FIRST_AND_SEVEN_PAY_ROI_ProjectListV30DataListDeliverySettingDeepBidType = 'FIRST_AND_SEVEN_PAY_ROI';
     public const FORM_BID_ProjectListV30DataListDeliverySettingDeepBidType = 'FORM_BID';
+    public const FOURTEEN_ROI_ProjectListV30DataListDeliverySettingDeepBidType = 'FOURTEEN_ROI';
     public const IAAP_ROI_24_H_AND_7_D_ProjectListV30DataListDeliverySettingDeepBidType = 'IAAP_ROI_24H_AND_7D';
     public const IAAP_SEVEN_ROI_COEFFICIENT_ProjectListV30DataListDeliverySettingDeepBidType = 'IAAP_SEVEN_ROI_COEFFICIENT';
     public const LOAN_ROI_ProjectListV30DataListDeliverySettingDeepBidType = 'LOAN_ROI';
@@ -32,6 +33,7 @@ final class ProjectListV30DataListDeliverySettingDeepBidType
     public const SMARTBID_ProjectListV30DataListDeliverySettingDeepBidType = 'SMARTBID';
     public const SOCIAL_ROI_ProjectListV30DataListDeliverySettingDeepBidType = 'SOCIAL_ROI';
     public const THIRTY_ROI_COEFFICIENT_ProjectListV30DataListDeliverySettingDeepBidType = 'THIRTY_ROI_COEFFICIENT';
+    public const INSURANCE_PAY_ROI_ProjectListV30DataListDeliverySettingDeepBidType = 'INSURANCE_PAY_ROI';
 
     public const ALLOWED_VALUES = [
         self::ALI_FL_ProjectListV30DataListDeliverySettingDeepBidType,
@@ -43,6 +45,7 @@ final class ProjectListV30DataListDeliverySettingDeepBidType
         self::DEEP_BID_TYPE_RETENTION_DAYS_ProjectListV30DataListDeliverySettingDeepBidType,
         self::FIRST_AND_SEVEN_PAY_ROI_ProjectListV30DataListDeliverySettingDeepBidType,
         self::FORM_BID_ProjectListV30DataListDeliverySettingDeepBidType,
+        self::FOURTEEN_ROI_ProjectListV30DataListDeliverySettingDeepBidType,
         self::IAAP_ROI_24_H_AND_7_D_ProjectListV30DataListDeliverySettingDeepBidType,
         self::IAAP_SEVEN_ROI_COEFFICIENT_ProjectListV30DataListDeliverySettingDeepBidType,
         self::LOAN_ROI_ProjectListV30DataListDeliverySettingDeepBidType,
@@ -60,6 +63,7 @@ final class ProjectListV30DataListDeliverySettingDeepBidType
         self::SMARTBID_ProjectListV30DataListDeliverySettingDeepBidType,
         self::SOCIAL_ROI_ProjectListV30DataListDeliverySettingDeepBidType,
         self::THIRTY_ROI_COEFFICIENT_ProjectListV30DataListDeliverySettingDeepBidType,
+        self::INSURANCE_PAY_ROI_ProjectListV30DataListDeliverySettingDeepBidType,
     ];
 
     public static function isValid(string $value): bool

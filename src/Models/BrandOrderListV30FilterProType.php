@@ -8,6 +8,7 @@ final class BrandOrderListV30FilterProType
 {
     public const FEED_BrandOrderListV30FilterProType = 'FEED';
     public const MALL_BrandOrderListV30FilterProType = 'MALL';
+    public const MID_ROLL_BrandOrderListV30FilterProType = 'MidRoll';
     public const PLANT_GRASS_BrandOrderListV30FilterProType = 'PLANT_GRASS';
     public const SEARCH_BrandOrderListV30FilterProType = 'SEARCH';
     public const SPLASH_BrandOrderListV30FilterProType = 'SPLASH';
@@ -15,6 +16,7 @@ final class BrandOrderListV30FilterProType
     public const ALLOWED_VALUES = [
         self::FEED_BrandOrderListV30FilterProType,
         self::MALL_BrandOrderListV30FilterProType,
+        self::MID_ROLL_BrandOrderListV30FilterProType,
         self::PLANT_GRASS_BrandOrderListV30FilterProType,
         self::SEARCH_BrandOrderListV30FilterProType,
         self::SPLASH_BrandOrderListV30FilterProType,

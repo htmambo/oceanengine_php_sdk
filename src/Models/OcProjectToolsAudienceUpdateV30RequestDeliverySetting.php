@@ -7,6 +7,7 @@ namespace Oceanengine\Models;
 class OcProjectToolsAudienceUpdateV30RequestDeliverySetting implements \JsonSerializable
 {
     /**
+     * 调控转化出价
      * @var float
      */
     protected ?float $cpaBid = null;
@@ -18,6 +19,7 @@ class OcProjectToolsAudienceUpdateV30RequestDeliverySetting implements \JsonSeri
     protected ?float $cpaBidRate = null;
 
     /**
+     * 调控深度转化出价
      * @var float
      */
     protected ?float $deepBid = null;
@@ -29,16 +31,19 @@ class OcProjectToolsAudienceUpdateV30RequestDeliverySetting implements \JsonSeri
     protected ?float $deepBidRate = null;
 
     /**
+     * 调控首日ROI目标
      * @var float
      */
     protected ?float $firstRoiGoal = null;
 
     /**
+     * 首日ROI目标调整比例
      * @var float
      */
     protected ?float $firstRoiGoalRate = null;
 
     /**
+     * 调控ROI目标
      * @var float
      */
     protected ?float $roiGoal = null;
@@ -50,16 +55,19 @@ class OcProjectToolsAudienceUpdateV30RequestDeliverySetting implements \JsonSeri
     protected ?float $roiGoalRate = null;
 
     /**
+     * 调控7日ROI目标
      * @var float
      */
     protected ?float $sevenRoiGoal = null;
 
     /**
+     * 7日ROI目标调整比例
      * @var float
      */
     protected ?float $sevenRoiGoalRate = null;
 
     /**
+     * 调控转化出价
      * @return float
      */
     public function getCpaBid(): ?float
@@ -68,6 +76,7 @@ class OcProjectToolsAudienceUpdateV30RequestDeliverySetting implements \JsonSeri
     }
 
     /**
+     * 调控转化出价
      * @param float $cpaBid
      * @return self
      */
@@ -98,6 +107,7 @@ class OcProjectToolsAudienceUpdateV30RequestDeliverySetting implements \JsonSeri
     }
 
     /**
+     * 调控深度转化出价
      * @return float
      */
     public function getDeepBid(): ?float
@@ -106,6 +116,7 @@ class OcProjectToolsAudienceUpdateV30RequestDeliverySetting implements \JsonSeri
     }
 
     /**
+     * 调控深度转化出价
      * @param float $deepBid
      * @return self
      */
@@ -136,6 +147,7 @@ class OcProjectToolsAudienceUpdateV30RequestDeliverySetting implements \JsonSeri
     }
 
     /**
+     * 调控首日ROI目标
      * @return float
      */
     public function getFirstRoiGoal(): ?float
@@ -144,6 +156,7 @@ class OcProjectToolsAudienceUpdateV30RequestDeliverySetting implements \JsonSeri
     }
 
     /**
+     * 调控首日ROI目标
      * @param float $firstRoiGoal
      * @return self
      */
@@ -154,6 +167,7 @@ class OcProjectToolsAudienceUpdateV30RequestDeliverySetting implements \JsonSeri
     }
 
     /**
+     * 首日ROI目标调整比例
      * @return float
      */
     public function getFirstRoiGoalRate(): ?float
@@ -162,6 +176,7 @@ class OcProjectToolsAudienceUpdateV30RequestDeliverySetting implements \JsonSeri
     }
 
     /**
+     * 首日ROI目标调整比例
      * @param float $firstRoiGoalRate
      * @return self
      */
@@ -172,6 +187,7 @@ class OcProjectToolsAudienceUpdateV30RequestDeliverySetting implements \JsonSeri
     }
 
     /**
+     * 调控ROI目标
      * @return float
      */
     public function getRoiGoal(): ?float
@@ -180,6 +196,7 @@ class OcProjectToolsAudienceUpdateV30RequestDeliverySetting implements \JsonSeri
     }
 
     /**
+     * 调控ROI目标
      * @param float $roiGoal
      * @return self
      */
@@ -210,6 +227,7 @@ class OcProjectToolsAudienceUpdateV30RequestDeliverySetting implements \JsonSeri
     }
 
     /**
+     * 调控7日ROI目标
      * @return float
      */
     public function getSevenRoiGoal(): ?float
@@ -218,6 +236,7 @@ class OcProjectToolsAudienceUpdateV30RequestDeliverySetting implements \JsonSeri
     }
 
     /**
+     * 调控7日ROI目标
      * @param float $sevenRoiGoal
      * @return self
      */
@@ -228,6 +247,7 @@ class OcProjectToolsAudienceUpdateV30RequestDeliverySetting implements \JsonSeri
     }
 
     /**
+     * 7日ROI目标调整比例
      * @return float
      */
     public function getSevenRoiGoalRate(): ?float
@@ -236,6 +256,7 @@ class OcProjectToolsAudienceUpdateV30RequestDeliverySetting implements \JsonSeri
     }
 
     /**
+     * 7日ROI目标调整比例
      * @param float $sevenRoiGoalRate
      * @return self
      */

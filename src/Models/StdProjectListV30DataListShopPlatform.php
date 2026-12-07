@@ -21,6 +21,7 @@ final class StdProjectListV30DataListShopPlatform
     public const POIZON_StdProjectListV30DataListShopPlatform = 'POIZON';
     public const SUNING_StdProjectListV30DataListShopPlatform = 'SUNING';
     public const TB_StdProjectListV30DataListShopPlatform = 'TB';
+    public const TBELE_StdProjectListV30DataListShopPlatform = 'TBELE';
     public const VIP_SHOP_StdProjectListV30DataListShopPlatform = 'VIP_SHOP';
     public const YIPINTEMIAN_StdProjectListV30DataListShopPlatform = 'YIPINTEMIAN';
     public const ZHENCHU_StdProjectListV30DataListShopPlatform = 'ZHENCHU';
@@ -41,6 +42,7 @@ final class StdProjectListV30DataListShopPlatform
         self::POIZON_StdProjectListV30DataListShopPlatform,
         self::SUNING_StdProjectListV30DataListShopPlatform,
         self::TB_StdProjectListV30DataListShopPlatform,
+        self::TBELE_StdProjectListV30DataListShopPlatform,
         self::VIP_SHOP_StdProjectListV30DataListShopPlatform,
         self::YIPINTEMIAN_StdProjectListV30DataListShopPlatform,
         self::ZHENCHU_StdProjectListV30DataListShopPlatform,

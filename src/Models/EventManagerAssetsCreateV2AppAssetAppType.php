@@ -8,10 +8,12 @@ final class EventManagerAssetsCreateV2AppAssetAppType
 {
     public const ANDROID_EventManagerAssetsCreateV2AppAssetAppType = 'Android';
     public const IOS_EventManagerAssetsCreateV2AppAssetAppType = 'IOS';
+    public const HARMONY_EventManagerAssetsCreateV2AppAssetAppType = 'Harmony';
 
     public const ALLOWED_VALUES = [
         self::ANDROID_EventManagerAssetsCreateV2AppAssetAppType,
         self::IOS_EventManagerAssetsCreateV2AppAssetAppType,
+        self::HARMONY_EventManagerAssetsCreateV2AppAssetAppType,
     ];
 
     public static function isValid(string $value): bool

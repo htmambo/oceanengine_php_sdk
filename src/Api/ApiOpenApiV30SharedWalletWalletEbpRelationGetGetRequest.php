@@ -23,6 +23,8 @@ class ApiOpenApiV30SharedWalletWalletEbpRelationGetGetRequest
     private ?array $ebpIds = null;
     /** @var string[] 查询的钱包类型集合 */
     private ?array $walletTypes = null;
+    /** @var bool 是否过滤掉被删除的钱包 */
+    private ?bool $filterDeletedWallets = null;
 
     /** @var string|null Access-Token */
     private ?string $accessToken = null;
@@ -70,6 +72,15 @@ class ApiOpenApiV30SharedWalletWalletEbpRelationGetGetRequest
         return $this;
     }
 
+    /**
+     * 是否过滤掉被删除的钱包
+     */
+    public function filterDeletedWallets(bool $filterDeletedWallets): self
+    {
+        $this->filterDeletedWallets = $filterDeletedWallets;
+        return $this;
+    }
+
     public function accessToken(string $accessToken): self
     {
         $this->accessToken = $accessToken;
@@ -108,6 +119,9 @@ class ApiOpenApiV30SharedWalletWalletEbpRelationGetGetRequest
         $queryParams['account_type'] = $this->accountType;
         $queryParams['ebp_ids'] = $this->ebpIds;
         $queryParams['wallet_types'] = $this->walletTypes;
+        if ($this->filterDeletedWallets !== null) {
+            $queryParams['filter_deleted_wallets'] = $this->filterDeletedWallets;
+        }
         $body = null;
 
         $queryString = $this->apiClient->buildQuery($queryParams);

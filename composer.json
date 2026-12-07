@@ -56,9 +56,9 @@
     "extra": {
         "upstream": {
             "repo": "https://github.com/oceanengine/ad_open_sdk_go",
-            "version": "1.1.97",
-            "commit": "1907e5f46b1b138062ff017a2325c38787ed6bca",
-            "synced_at": "2026-10-23T09:40:38+08:00"
+            "version": "1.1.99",
+            "commit": "c344b34a9bce5f65dea9490e0e273ddfc4d8a4c8",
+            "synced_at": "2026-12-07T10:55:22+08:00"
         }
     }
 }

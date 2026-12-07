@@ -13,8 +13,7 @@ class LocalOcProjectGetV30ResponseDataAudienceActionConfig implements \JsonSeria
     protected ?array $actionCategories = null;
 
     /**
-     * 行为天数
-     * @var string
+     * @var \Oceanengine\Models\LocalOcProjectGetV30DataAudienceActionConfigActionDays
      */
     protected ?string $actionDays = null;
 
@@ -45,8 +44,7 @@ class LocalOcProjectGetV30ResponseDataAudienceActionConfig implements \JsonSeria
     }
 
     /**
-     * 行为天数
-     * @return string
+     * @return \Oceanengine\Models\LocalOcProjectGetV30DataAudienceActionConfigActionDays
      */
     public function getActionDays(): ?string
     {
@@ -54,8 +52,7 @@ class LocalOcProjectGetV30ResponseDataAudienceActionConfig implements \JsonSeria
     }
 
     /**
-     * 行为天数
-     * @param string $actionDays
+     * @param \Oceanengine\Models\LocalOcProjectGetV30DataAudienceActionConfigActionDays $actionDays
      * @return self
      */
     public function setActionDays(?string $actionDays): self

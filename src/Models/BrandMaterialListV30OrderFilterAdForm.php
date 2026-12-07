@@ -15,6 +15,7 @@ final class BrandMaterialListV30OrderFilterAdForm
     public const FEEDSLIVE_BrandMaterialListV30OrderFilterAdForm = 'FEEDSLIVE';
     public const FEEDSLIVE_AD_BrandMaterialListV30OrderFilterAdForm = 'FEEDSLIVE_AD';
     public const FEEDSLIVE_SERVICE_BrandMaterialListV30OrderFilterAdForm = 'FEEDSLIVE_SERVICE';
+    public const FIRSTLIVE_BrandMaterialListV30OrderFilterAdForm = 'FIRSTLIVE';
     public const NEW_PLANT_GRASS_BrandMaterialListV30OrderFilterAdForm = 'NEW_PLANT_GRASS';
     public const SEARCH_BrandMaterialListV30OrderFilterAdForm = 'SEARCH';
     public const SPLASH_BrandMaterialListV30OrderFilterAdForm = 'SPLASH';
@@ -31,6 +32,7 @@ final class BrandMaterialListV30OrderFilterAdForm
         self::FEEDSLIVE_BrandMaterialListV30OrderFilterAdForm,
         self::FEEDSLIVE_AD_BrandMaterialListV30OrderFilterAdForm,
         self::FEEDSLIVE_SERVICE_BrandMaterialListV30OrderFilterAdForm,
+        self::FIRSTLIVE_BrandMaterialListV30OrderFilterAdForm,
         self::NEW_PLANT_GRASS_BrandMaterialListV30OrderFilterAdForm,
         self::SEARCH_BrandMaterialListV30OrderFilterAdForm,
         self::SPLASH_BrandMaterialListV30OrderFilterAdForm,

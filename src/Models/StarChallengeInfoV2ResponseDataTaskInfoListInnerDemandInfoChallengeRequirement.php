@@ -7,6 +7,12 @@ namespace Oceanengine\Models;
 class StarChallengeInfoV2ResponseDataTaskInfoListInnerDemandInfoChallengeRequirement implements \JsonSerializable
 {
     /**
+     * 按原顺序返回每条要求，保留同类要求和各自的硬性状态
+     * @var \Oceanengine\Models\StarChallengeInfoV2ResponseDataTaskInfoListInnerDemandInfoChallengeRequirementContentRequirementsInner[]
+     */
+    protected ?array $contentRequirements = null;
+
+    /**
      * @var string
      */
     protected ?string $oralDemand = null;
@@ -30,6 +36,26 @@ class StarChallengeInfoV2ResponseDataTaskInfoListInnerDemandInfoChallengeRequire
      * @var string
      */
     protected ?string $titleDemand = null;
+
+    /**
+     * 按原顺序返回每条要求，保留同类要求和各自的硬性状态
+     * @return \Oceanengine\Models\StarChallengeInfoV2ResponseDataTaskInfoListInnerDemandInfoChallengeRequirementContentRequirementsInner[]
+     */
+    public function getContentRequirements(): ?array
+    {
+        return $this->contentRequirements;
+    }
+
+    /**
+     * 按原顺序返回每条要求，保留同类要求和各自的硬性状态
+     * @param \Oceanengine\Models\StarChallengeInfoV2ResponseDataTaskInfoListInnerDemandInfoChallengeRequirementContentRequirementsInner[] $contentRequirements
+     * @return self
+     */
+    public function setContentRequirements(?array $contentRequirements): self
+    {
+        $this->contentRequirements = $contentRequirements;
+        return $this;
+    }
 
     /**
      * @return string
@@ -128,6 +154,9 @@ class StarChallengeInfoV2ResponseDataTaskInfoListInnerDemandInfoChallengeRequire
     public function jsonSerialize(): array
     {
         $result = [];
+        if ($this->contentRequirements !== null) {
+            $result['content_requirements'] = $this->contentRequirements;
+        }
         if ($this->oralDemand !== null) {
             $result['oral_demand'] = $this->oralDemand;
         }
@@ -149,6 +178,9 @@ class StarChallengeInfoV2ResponseDataTaskInfoListInnerDemandInfoChallengeRequire
     public static function fromArray(array $data): self
     {
         $obj = new self();
+        if (($v = $data['content_requirements'] ?? null) !== null && is_array($v)) {
+            $obj->contentRequirements = array_map(fn ($vv) => \Oceanengine\Models\StarChallengeInfoV2ResponseDataTaskInfoListInnerDemandInfoChallengeRequirementContentRequirementsInner::fromArray($vv), $v);
+        }
         if (($v = $data['oral_demand'] ?? null) !== null) {
             $obj->oralDemand = (string) $v;
         }

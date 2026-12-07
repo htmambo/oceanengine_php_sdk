@@ -21,6 +21,7 @@ final class StdProjectCreateV30ShopPlatform
     public const POIZON_StdProjectCreateV30ShopPlatform = 'POIZON';
     public const SUNING_StdProjectCreateV30ShopPlatform = 'SUNING';
     public const TB_StdProjectCreateV30ShopPlatform = 'TB';
+    public const TBELE_StdProjectCreateV30ShopPlatform = 'TBELE';
     public const VIP_SHOP_StdProjectCreateV30ShopPlatform = 'VIP_SHOP';
     public const YIPINTEMIAN_StdProjectCreateV30ShopPlatform = 'YIPINTEMIAN';
     public const ZHENCHU_StdProjectCreateV30ShopPlatform = 'ZHENCHU';
@@ -41,6 +42,7 @@ final class StdProjectCreateV30ShopPlatform
         self::POIZON_StdProjectCreateV30ShopPlatform,
         self::SUNING_StdProjectCreateV30ShopPlatform,
         self::TB_StdProjectCreateV30ShopPlatform,
+        self::TBELE_StdProjectCreateV30ShopPlatform,
         self::VIP_SHOP_StdProjectCreateV30ShopPlatform,
         self::YIPINTEMIAN_StdProjectCreateV30ShopPlatform,
         self::ZHENCHU_StdProjectCreateV30ShopPlatform,

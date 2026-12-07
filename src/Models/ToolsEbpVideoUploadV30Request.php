@@ -17,6 +17,12 @@ class ToolsEbpVideoUploadV30Request implements \JsonSerializable
     protected ?string $accountType = null;
 
     /**
+     * 自定义标签
+     * @var string[]
+     */
+    protected ?array $customTagNames = null;
+
+    /**
      * 素材的文件名，可自定义素材名，不传择默认取文件名，最长255个字符 注：若同一素材已进行上传，重新上传不会改名
      * @var string
      */
@@ -29,9 +35,10 @@ class ToolsEbpVideoUploadV30Request implements \JsonSerializable
     protected ?bool $isAigc = null;
 
     /**
-     * @var string[]
+     * 系统标签
+     * @var \Oceanengine\Models\ToolsEbpVideoUploadV30SystemTagNames[]
      */
-    protected ?array $labels = null;
+    protected ?array $systemTagNames = null;
 
     /**
      * @var \Oceanengine\Models\ToolsEbpVideoUploadV30UploadType
@@ -93,6 +100,26 @@ class ToolsEbpVideoUploadV30Request implements \JsonSerializable
     }
 
     /**
+     * 自定义标签
+     * @return string[]
+     */
+    public function getCustomTagNames(): ?array
+    {
+        return $this->customTagNames;
+    }
+
+    /**
+     * 自定义标签
+     * @param string[] $customTagNames
+     * @return self
+     */
+    public function setCustomTagNames(?array $customTagNames): self
+    {
+        $this->customTagNames = $customTagNames;
+        return $this;
+    }
+
+    /**
      * 素材的文件名，可自定义素材名，不传择默认取文件名，最长255个字符 注：若同一素材已进行上传，重新上传不会改名
      * @return string
      */
@@ -133,20 +160,22 @@ class ToolsEbpVideoUploadV30Request implements \JsonSerializable
     }
 
     /**
-     * @return string[]
+     * 系统标签
+     * @return \Oceanengine\Models\ToolsEbpVideoUploadV30SystemTagNames[]
      */
-    public function getLabels(): ?array
+    public function getSystemTagNames(): ?array
     {
-        return $this->labels;
+        return $this->systemTagNames;
     }
 
     /**
-     * @param string[] $labels
+     * 系统标签
+     * @param \Oceanengine\Models\ToolsEbpVideoUploadV30SystemTagNames[] $systemTagNames
      * @return self
      */
-    public function setLabels(?array $labels): self
+    public function setSystemTagNames(?array $systemTagNames): self
     {
-        $this->labels = $labels;
+        $this->systemTagNames = $systemTagNames;
         return $this;
     }
 
@@ -241,14 +270,17 @@ class ToolsEbpVideoUploadV30Request implements \JsonSerializable
         if ($this->accountType !== null) {
             $result['account_type'] = $this->accountType;
         }
+        if ($this->customTagNames !== null) {
+            $result['custom_tag_names'] = $this->customTagNames;
+        }
         if ($this->fileName !== null) {
             $result['file_name'] = $this->fileName;
         }
         if ($this->isAigc !== null) {
             $result['is_aigc'] = $this->isAigc;
         }
-        if ($this->labels !== null) {
-            $result['labels'] = $this->labels;
+        if ($this->systemTagNames !== null) {
+            $result['system_tag_names'] = $this->systemTagNames;
         }
         if ($this->uploadType !== null) {
             $result['upload_type'] = $this->uploadType;
@@ -274,14 +306,17 @@ class ToolsEbpVideoUploadV30Request implements \JsonSerializable
         if (($v = $data['account_type'] ?? null) !== null) {
             $obj->accountType = (string) $v;
         }
+        if (($v = $data['custom_tag_names'] ?? null) !== null && is_array($v)) {
+            $obj->customTagNames = $v;
+        }
         if (($v = $data['file_name'] ?? null) !== null) {
             $obj->fileName = (string) $v;
         }
         if (($v = $data['is_aigc'] ?? null) !== null) {
             $obj->isAigc = (bool) $v;
         }
-        if (($v = $data['labels'] ?? null) !== null && is_array($v)) {
-            $obj->labels = $v;
+        if (($v = $data['system_tag_names'] ?? null) !== null && is_array($v)) {
+            $obj->systemTagNames = $v;
         }
         if (($v = $data['upload_type'] ?? null) !== null) {
             $obj->uploadType = (string) $v;

@@ -7,16 +7,19 @@ namespace Oceanengine\Models;
 class LocalInterestCategoryV30ResponseDataCategoryInnerChildrenInnerChildrenInnerChildrenInner implements \JsonSerializable
 {
     /**
+     * 兴趣类目ID
      * @var int
      */
     protected ?int $id = null;
 
     /**
+     * 兴趣类目名称
      * @var string
      */
     protected ?string $value = null;
 
     /**
+     * 兴趣类目ID
      * @return int
      */
     public function getId(): ?int
@@ -25,6 +28,7 @@ class LocalInterestCategoryV30ResponseDataCategoryInnerChildrenInnerChildrenInne
     }
 
     /**
+     * 兴趣类目ID
      * @param int $id
      * @return self
      */
@@ -35,6 +39,7 @@ class LocalInterestCategoryV30ResponseDataCategoryInnerChildrenInnerChildrenInne
     }
 
     /**
+     * 兴趣类目名称
      * @return string
      */
     public function getValue(): ?string
@@ -43,6 +48,7 @@ class LocalInterestCategoryV30ResponseDataCategoryInnerChildrenInnerChildrenInne
     }
 
     /**
+     * 兴趣类目名称
      * @param string $value
      * @return self
      */

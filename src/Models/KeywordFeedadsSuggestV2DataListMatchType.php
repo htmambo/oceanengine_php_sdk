@@ -6,14 +6,14 @@ namespace Oceanengine\Models;
 
 final class KeywordFeedadsSuggestV2DataListMatchType
 {
-    public const EXTENSIVE_KeywordFeedadsSuggestV2DataListMatchType = 'EXTENSIVE';
-    public const PRECISION_KeywordFeedadsSuggestV2DataListMatchType = 'PRECISION';
     public const PHRASE_KeywordFeedadsSuggestV2DataListMatchType = 'PHRASE';
+    public const PRECISION_KeywordFeedadsSuggestV2DataListMatchType = 'PRECISION';
+    public const EXTENSIVE_KeywordFeedadsSuggestV2DataListMatchType = 'EXTENSIVE';
 
     public const ALLOWED_VALUES = [
-        self::EXTENSIVE_KeywordFeedadsSuggestV2DataListMatchType,
-        self::PRECISION_KeywordFeedadsSuggestV2DataListMatchType,
         self::PHRASE_KeywordFeedadsSuggestV2DataListMatchType,
+        self::PRECISION_KeywordFeedadsSuggestV2DataListMatchType,
+        self::EXTENSIVE_KeywordFeedadsSuggestV2DataListMatchType,
     ];
 
     public static function isValid(string $value): bool

@@ -6,20 +6,20 @@ namespace Oceanengine\Models;
 
 final class AudiencePackageCreateV2Platform
 {
-    public const PC_AudiencePackageCreateV2Platform = 'PC';
-    public const ANDROID_AudiencePackageCreateV2Platform = 'ANDROID';
+    public const WAP_AudiencePackageCreateV2Platform = 'WAP';
     public const HARMONY_AudiencePackageCreateV2Platform = 'HARMONY';
     public const IPAD_AudiencePackageCreateV2Platform = 'IPAD';
+    public const ANDROID_AudiencePackageCreateV2Platform = 'ANDROID';
     public const IOS_AudiencePackageCreateV2Platform = 'IOS';
-    public const WAP_AudiencePackageCreateV2Platform = 'WAP';
+    public const PC_AudiencePackageCreateV2Platform = 'PC';
 
     public const ALLOWED_VALUES = [
-        self::PC_AudiencePackageCreateV2Platform,
-        self::ANDROID_AudiencePackageCreateV2Platform,
+        self::WAP_AudiencePackageCreateV2Platform,
         self::HARMONY_AudiencePackageCreateV2Platform,
         self::IPAD_AudiencePackageCreateV2Platform,
+        self::ANDROID_AudiencePackageCreateV2Platform,
         self::IOS_AudiencePackageCreateV2Platform,
-        self::WAP_AudiencePackageCreateV2Platform,
+        self::PC_AudiencePackageCreateV2Platform,
     ];
 
     public static function isValid(string $value): bool

@@ -127,19 +127,9 @@ class Client
         return $this->getService('AdConvertSignalV2Api', \Oceanengine\Api\AdConvertSignalV2ApiService::class);
     }
 
-    public function adCostProtectStatusGetV2Api(): \Oceanengine\Api\AdCostProtectStatusGetV2ApiService
-    {
-        return $this->getService('AdCostProtectStatusGetV2Api', \Oceanengine\Api\AdCostProtectStatusGetV2ApiService::class);
-    }
-
     public function adGetV2Api(): \Oceanengine\Api\AdGetV2ApiService
     {
         return $this->getService('AdGetV2Api', \Oceanengine\Api\AdGetV2ApiService::class);
-    }
-
-    public function adRejectReasonV2Api(): \Oceanengine\Api\AdRejectReasonV2ApiService
-    {
-        return $this->getService('AdRejectReasonV2Api', \Oceanengine\Api\AdRejectReasonV2ApiService::class);
     }
 
     public function adShopInfoUpdateV30Api(): \Oceanengine\Api\AdShopInfoUpdateV30ApiService
@@ -152,19 +142,14 @@ class Client
         return $this->getService('AdUdUpdateV2Api', \Oceanengine\Api\AdUdUpdateV2ApiService::class);
     }
 
-    public function adUpdateBidV2Api(): \Oceanengine\Api\AdUpdateBidV2ApiService
-    {
-        return $this->getService('AdUpdateBidV2Api', \Oceanengine\Api\AdUpdateBidV2ApiService::class);
-    }
-
-    public function adUpdateBudgetV2Api(): \Oceanengine\Api\AdUpdateBudgetV2ApiService
-    {
-        return $this->getService('AdUpdateBudgetV2Api', \Oceanengine\Api\AdUpdateBudgetV2ApiService::class);
-    }
-
     public function advConvertOleConvertV2Api(): \Oceanengine\Api\AdvConvertOleConvertV2ApiService
     {
         return $this->getService('AdvConvertOleConvertV2Api', \Oceanengine\Api\AdvConvertOleConvertV2ApiService::class);
+    }
+
+    public function advertiserAdvInfoListV2Api(): \Oceanengine\Api\AdvertiserAdvInfoListV2ApiService
+    {
+        return $this->getService('AdvertiserAdvInfoListV2Api', \Oceanengine\Api\AdvertiserAdvInfoListV2ApiService::class);
     }
 
     public function advertiserAttachmentUploadV30Api(): \Oceanengine\Api\AdvertiserAttachmentUploadV30ApiService
@@ -190,11 +175,6 @@ class Client
     public function advertiserBudgetGetV2Api(): \Oceanengine\Api\AdvertiserBudgetGetV2ApiService
     {
         return $this->getService('AdvertiserBudgetGetV2Api', \Oceanengine\Api\AdvertiserBudgetGetV2ApiService::class);
-    }
-
-    public function advertiserCancelableGetV2Api(): \Oceanengine\Api\AdvertiserCancelableGetV2ApiService
-    {
-        return $this->getService('AdvertiserCancelableGetV2Api', \Oceanengine\Api\AdvertiserCancelableGetV2ApiService::class);
     }
 
     public function advertiserDeliveryPkgConfigV30Api(): \Oceanengine\Api\AdvertiserDeliveryPkgConfigV30ApiService
@@ -230,6 +210,11 @@ class Client
     public function advertiserDeliveryQualificationSubmitV30Api(): \Oceanengine\Api\AdvertiserDeliveryQualificationSubmitV30ApiService
     {
         return $this->getService('AdvertiserDeliveryQualificationSubmitV30Api', \Oceanengine\Api\AdvertiserDeliveryQualificationSubmitV30ApiService::class);
+    }
+
+    public function advertiserDisableCheckGetV2Api(): \Oceanengine\Api\AdvertiserDisableCheckGetV2ApiService
+    {
+        return $this->getService('AdvertiserDisableCheckGetV2Api', \Oceanengine\Api\AdvertiserDisableCheckGetV2ApiService::class);
     }
 
     public function advertiserFundDailyStatV2Api(): \Oceanengine\Api\AdvertiserFundDailyStatV2ApiService
@@ -427,54 +412,9 @@ class Client
         return $this->getService('AgentTransferTransactionRecordV2Api', \Oceanengine\Api\AgentTransferTransactionRecordV2ApiService::class);
     }
 
-    public function aicElementDeleteV30Api(): \Oceanengine\Api\AicElementDeleteV30ApiService
-    {
-        return $this->getService('AicElementDeleteV30Api', \Oceanengine\Api\AicElementDeleteV30ApiService::class);
-    }
-
     public function aicElementGetV30Api(): \Oceanengine\Api\AicElementGetV30ApiService
     {
         return $this->getService('AicElementGetV30Api', \Oceanengine\Api\AicElementGetV30ApiService::class);
-    }
-
-    public function aicElementUpdateV30Api(): \Oceanengine\Api\AicElementUpdateV30ApiService
-    {
-        return $this->getService('AicElementUpdateV30Api', \Oceanengine\Api\AicElementUpdateV30ApiService::class);
-    }
-
-    public function aicElementUploadV30Api(): \Oceanengine\Api\AicElementUploadV30ApiService
-    {
-        return $this->getService('AicElementUploadV30Api', \Oceanengine\Api\AicElementUploadV30ApiService::class);
-    }
-
-    public function aicImageMixcutCreateV30Api(): \Oceanengine\Api\AicImageMixcutCreateV30ApiService
-    {
-        return $this->getService('AicImageMixcutCreateV30Api', \Oceanengine\Api\AicImageMixcutCreateV30ApiService::class);
-    }
-
-    public function aicMaterialGetV30Api(): \Oceanengine\Api\AicMaterialGetV30ApiService
-    {
-        return $this->getService('AicMaterialGetV30Api', \Oceanengine\Api\AicMaterialGetV30ApiService::class);
-    }
-
-    public function aicMaterialPushV30Api(): \Oceanengine\Api\AicMaterialPushV30ApiService
-    {
-        return $this->getService('AicMaterialPushV30Api', \Oceanengine\Api\AicMaterialPushV30ApiService::class);
-    }
-
-    public function aicMixcutTaskResultGetV30Api(): \Oceanengine\Api\AicMixcutTaskResultGetV30ApiService
-    {
-        return $this->getService('AicMixcutTaskResultGetV30Api', \Oceanengine\Api\AicMixcutTaskResultGetV30ApiService::class);
-    }
-
-    public function aicMixcutTaskSaveV30Api(): \Oceanengine\Api\AicMixcutTaskSaveV30ApiService
-    {
-        return $this->getService('AicMixcutTaskSaveV30Api', \Oceanengine\Api\AicMixcutTaskSaveV30ApiService::class);
-    }
-
-    public function aicVideoMixcutCreateV30Api(): \Oceanengine\Api\AicVideoMixcutCreateV30ApiService
-    {
-        return $this->getService('AicVideoMixcutCreateV30Api', \Oceanengine\Api\AicVideoMixcutCreateV30ApiService::class);
     }
 
     public function analyticsAttributionV30Api(): \Oceanengine\Api\AnalyticsAttributionV30ApiService
@@ -672,14 +612,19 @@ class Client
         return $this->getService('BrandFileVideoUploadV30Api', \Oceanengine\Api\BrandFileVideoUploadV30ApiService::class);
     }
 
-    public function brandKnowledgeQaGetV30Api(): \Oceanengine\Api\BrandKnowledgeQaGetV30ApiService
-    {
-        return $this->getService('BrandKnowledgeQaGetV30Api', \Oceanengine\Api\BrandKnowledgeQaGetV30ApiService::class);
-    }
-
     public function brandMaAccountListV30Api(): \Oceanengine\Api\BrandMaAccountListV30ApiService
     {
         return $this->getService('BrandMaAccountListV30Api', \Oceanengine\Api\BrandMaAccountListV30ApiService::class);
+    }
+
+    public function brandMaHalfSelfAdInfoGetV30Api(): \Oceanengine\Api\BrandMaHalfSelfAdInfoGetV30ApiService
+    {
+        return $this->getService('BrandMaHalfSelfAdInfoGetV30Api', \Oceanengine\Api\BrandMaHalfSelfAdInfoGetV30ApiService::class);
+    }
+
+    public function brandMaHalfSelfCreativeInfoGetV30Api(): \Oceanengine\Api\BrandMaHalfSelfCreativeInfoGetV30ApiService
+    {
+        return $this->getService('BrandMaHalfSelfCreativeInfoGetV30Api', \Oceanengine\Api\BrandMaHalfSelfCreativeInfoGetV30ApiService::class);
     }
 
     public function brandMaMaterialListV30Api(): \Oceanengine\Api\BrandMaMaterialListV30ApiService
@@ -822,24 +767,9 @@ class Client
         return $this->getService('BusinessPlatformPartnerOrganizationListV2Api', \Oceanengine\Api\BusinessPlatformPartnerOrganizationListV2ApiService::class);
     }
 
-    public function campaignCreateV2Api(): \Oceanengine\Api\CampaignCreateV2ApiService
-    {
-        return $this->getService('CampaignCreateV2Api', \Oceanengine\Api\CampaignCreateV2ApiService::class);
-    }
-
     public function campaignGetV2Api(): \Oceanengine\Api\CampaignGetV2ApiService
     {
         return $this->getService('CampaignGetV2Api', \Oceanengine\Api\CampaignGetV2ApiService::class);
-    }
-
-    public function campaignUpdateStatusV2Api(): \Oceanengine\Api\CampaignUpdateStatusV2ApiService
-    {
-        return $this->getService('CampaignUpdateStatusV2Api', \Oceanengine\Api\CampaignUpdateStatusV2ApiService::class);
-    }
-
-    public function campaignUpdateV2Api(): \Oceanengine\Api\CampaignUpdateV2ApiService
-    {
-        return $this->getService('CampaignUpdateV2Api', \Oceanengine\Api\CampaignUpdateV2ApiService::class);
     }
 
     public function carouselAdGetV2Api(): \Oceanengine\Api\CarouselAdGetV2ApiService
@@ -982,19 +912,24 @@ class Client
         return $this->getService('CgTransferWalletTransferListV30Api', \Oceanengine\Api\CgTransferWalletTransferListV30ApiService::class);
     }
 
+    public function chargeContractListV30Api(): \Oceanengine\Api\ChargeContractListV30ApiService
+    {
+        return $this->getService('ChargeContractListV30Api', \Oceanengine\Api\ChargeContractListV30ApiService::class);
+    }
+
     public function chargeInfoOrderNoGetV30Api(): \Oceanengine\Api\ChargeInfoOrderNoGetV30ApiService
     {
         return $this->getService('ChargeInfoOrderNoGetV30Api', \Oceanengine\Api\ChargeInfoOrderNoGetV30ApiService::class);
     }
 
-    public function chargeInfoPaymentVoucherGetV30Api(): \Oceanengine\Api\ChargeInfoPaymentVoucherGetV30ApiService
-    {
-        return $this->getService('ChargeInfoPaymentVoucherGetV30Api', \Oceanengine\Api\ChargeInfoPaymentVoucherGetV30ApiService::class);
-    }
-
     public function chargeListV30Api(): \Oceanengine\Api\ChargeListV30ApiService
     {
         return $this->getService('ChargeListV30Api', \Oceanengine\Api\ChargeListV30ApiService::class);
+    }
+
+    public function chargeOrderInfoGetV30Api(): \Oceanengine\Api\ChargeOrderInfoGetV30ApiService
+    {
+        return $this->getService('ChargeOrderInfoGetV30Api', \Oceanengine\Api\ChargeOrderInfoGetV30ApiService::class);
     }
 
     public function chargeResultV30Api(): \Oceanengine\Api\ChargeResultV30ApiService
@@ -1160,46 +1095,6 @@ class Client
     public function createStatementV2Api(): \Oceanengine\Api\CreateStatementV2ApiService
     {
         return $this->getService('CreateStatementV2Api', \Oceanengine\Api\CreateStatementV2ApiService::class);
-    }
-
-    public function creativeCustomCreativeCreateV2Api(): \Oceanengine\Api\CreativeCustomCreativeCreateV2ApiService
-    {
-        return $this->getService('CreativeCustomCreativeCreateV2Api', \Oceanengine\Api\CreativeCustomCreativeCreateV2ApiService::class);
-    }
-
-    public function creativeCustomCreativeUpdateV2Api(): \Oceanengine\Api\CreativeCustomCreativeUpdateV2ApiService
-    {
-        return $this->getService('CreativeCustomCreativeUpdateV2Api', \Oceanengine\Api\CreativeCustomCreativeUpdateV2ApiService::class);
-    }
-
-    public function creativeDetailGetV30Api(): \Oceanengine\Api\CreativeDetailGetV30ApiService
-    {
-        return $this->getService('CreativeDetailGetV30Api', \Oceanengine\Api\CreativeDetailGetV30ApiService::class);
-    }
-
-    public function creativeGetV2Api(): \Oceanengine\Api\CreativeGetV2ApiService
-    {
-        return $this->getService('CreativeGetV2Api', \Oceanengine\Api\CreativeGetV2ApiService::class);
-    }
-
-    public function creativeProceduralCreativeCreateV2Api(): \Oceanengine\Api\CreativeProceduralCreativeCreateV2ApiService
-    {
-        return $this->getService('CreativeProceduralCreativeCreateV2Api', \Oceanengine\Api\CreativeProceduralCreativeCreateV2ApiService::class);
-    }
-
-    public function creativeProceduralCreativeUpdateV2Api(): \Oceanengine\Api\CreativeProceduralCreativeUpdateV2ApiService
-    {
-        return $this->getService('CreativeProceduralCreativeUpdateV2Api', \Oceanengine\Api\CreativeProceduralCreativeUpdateV2ApiService::class);
-    }
-
-    public function creativeRejectReasonV2Api(): \Oceanengine\Api\CreativeRejectReasonV2ApiService
-    {
-        return $this->getService('CreativeRejectReasonV2Api', \Oceanengine\Api\CreativeRejectReasonV2ApiService::class);
-    }
-
-    public function creativeStrategyListV2Api(): \Oceanengine\Api\CreativeStrategyListV2ApiService
-    {
-        return $this->getService('CreativeStrategyListV2Api', \Oceanengine\Api\CreativeStrategyListV2ApiService::class);
     }
 
     public function customerCenterAccountListV30Api(): \Oceanengine\Api\CustomerCenterAccountListV30ApiService
@@ -1395,11 +1290,6 @@ class Client
     public function dpaAlbumStatusGetV30Api(): \Oceanengine\Api\DpaAlbumStatusGetV30ApiService
     {
         return $this->getService('DpaAlbumStatusGetV30Api', \Oceanengine\Api\DpaAlbumStatusGetV30ApiService::class);
-    }
-
-    public function dpaAssetV2DetailReadV2Api(): \Oceanengine\Api\DpaAssetV2DetailReadV2ApiService
-    {
-        return $this->getService('DpaAssetV2DetailReadV2Api', \Oceanengine\Api\DpaAssetV2DetailReadV2ApiService::class);
     }
 
     public function dpaAssetV2ListV2Api(): \Oceanengine\Api\DpaAssetV2ListV2ApiService
@@ -1677,11 +1567,6 @@ class Client
         return $this->getService('EventManagerAssetsCreateV2Api', \Oceanengine\Api\EventManagerAssetsCreateV2ApiService::class);
     }
 
-    public function eventManagerAuthAddPublicKeyV2Api(): \Oceanengine\Api\EventManagerAuthAddPublicKeyV2ApiService
-    {
-        return $this->getService('EventManagerAuthAddPublicKeyV2Api', \Oceanengine\Api\EventManagerAuthAddPublicKeyV2ApiService::class);
-    }
-
     public function eventManagerAuthDelPublicKeyV2Api(): \Oceanengine\Api\EventManagerAuthDelPublicKeyV2ApiService
     {
         return $this->getService('EventManagerAuthDelPublicKeyV2Api', \Oceanengine\Api\EventManagerAuthDelPublicKeyV2ApiService::class);
@@ -1692,24 +1577,9 @@ class Client
         return $this->getService('EventManagerAuthDisableV2Api', \Oceanengine\Api\EventManagerAuthDisableV2ApiService::class);
     }
 
-    public function eventManagerAuthEnableV2Api(): \Oceanengine\Api\EventManagerAuthEnableV2ApiService
-    {
-        return $this->getService('EventManagerAuthEnableV2Api', \Oceanengine\Api\EventManagerAuthEnableV2ApiService::class);
-    }
-
-    public function eventManagerAuthGetAllPublicKeysV2Api(): \Oceanengine\Api\EventManagerAuthGetAllPublicKeysV2ApiService
-    {
-        return $this->getService('EventManagerAuthGetAllPublicKeysV2Api', \Oceanengine\Api\EventManagerAuthGetAllPublicKeysV2ApiService::class);
-    }
-
     public function eventManagerAuthGetAuthStatusV2Api(): \Oceanengine\Api\EventManagerAuthGetAuthStatusV2ApiService
     {
         return $this->getService('EventManagerAuthGetAuthStatusV2Api', \Oceanengine\Api\EventManagerAuthGetAuthStatusV2ApiService::class);
-    }
-
-    public function eventManagerAuthGetPublicKeyV2Api(): \Oceanengine\Api\EventManagerAuthGetPublicKeyV2ApiService
-    {
-        return $this->getService('EventManagerAuthGetPublicKeyV2Api', \Oceanengine\Api\EventManagerAuthGetPublicKeyV2ApiService::class);
     }
 
     public function eventManagerAvailableEventsGetV2Api(): \Oceanengine\Api\EventManagerAvailableEventsGetV2ApiService
@@ -2012,11 +1882,6 @@ class Client
         return $this->getService('GoingGlobalUpdateV30Api', \Oceanengine\Api\GoingGlobalUpdateV30ApiService::class);
     }
 
-    public function idTypeGetV10Api(): \Oceanengine\Api\IdTypeGetV10ApiService
-    {
-        return $this->getService('IdTypeGetV10Api', \Oceanengine\Api\IdTypeGetV10ApiService::class);
-    }
-
     public function invoiceApplyOrderCreateV30Api(): \Oceanengine\Api\InvoiceApplyOrderCreateV30ApiService
     {
         return $this->getService('InvoiceApplyOrderCreateV30Api', \Oceanengine\Api\InvoiceApplyOrderCreateV30ApiService::class);
@@ -2047,19 +1912,9 @@ class Client
         return $this->getService('IosAppListV30Api', \Oceanengine\Api\IosAppListV30ApiService::class);
     }
 
-    public function keywordCreateV2V2Api(): \Oceanengine\Api\KeywordCreateV2V2ApiService
-    {
-        return $this->getService('KeywordCreateV2V2Api', \Oceanengine\Api\KeywordCreateV2V2ApiService::class);
-    }
-
     public function keywordCreateV30Api(): \Oceanengine\Api\KeywordCreateV30ApiService
     {
         return $this->getService('KeywordCreateV30Api', \Oceanengine\Api\KeywordCreateV30ApiService::class);
-    }
-
-    public function keywordDeleteV2V2Api(): \Oceanengine\Api\KeywordDeleteV2V2ApiService
-    {
-        return $this->getService('KeywordDeleteV2V2Api', \Oceanengine\Api\KeywordDeleteV2V2ApiService::class);
     }
 
     public function keywordDeleteV30Api(): \Oceanengine\Api\KeywordDeleteV30ApiService
@@ -2080,11 +1935,6 @@ class Client
     public function keywordListV30Api(): \Oceanengine\Api\KeywordListV30ApiService
     {
         return $this->getService('KeywordListV30Api', \Oceanengine\Api\KeywordListV30ApiService::class);
-    }
-
-    public function keywordUpdateV2V2Api(): \Oceanengine\Api\KeywordUpdateV2V2ApiService
-    {
-        return $this->getService('KeywordUpdateV2V2Api', \Oceanengine\Api\KeywordUpdateV2V2ApiService::class);
     }
 
     public function keywordUpdateV30Api(): \Oceanengine\Api\KeywordUpdateV30ApiService
@@ -2147,6 +1997,11 @@ class Client
         return $this->getService('LocalBudgetUpdateV30Api', \Oceanengine\Api\LocalBudgetUpdateV30ApiService::class);
     }
 
+    public function localCarouselUpdateV30Api(): \Oceanengine\Api\LocalCarouselUpdateV30ApiService
+    {
+        return $this->getService('LocalCarouselUpdateV30Api', \Oceanengine\Api\LocalCarouselUpdateV30ApiService::class);
+    }
+
     public function localChargeListV30Api(): \Oceanengine\Api\LocalChargeListV30ApiService
     {
         return $this->getService('LocalChargeListV30Api', \Oceanengine\Api\LocalChargeListV30ApiService::class);
@@ -2162,6 +2017,16 @@ class Client
         return $this->getService('LocalChargeSubmitV30Api', \Oceanengine\Api\LocalChargeSubmitV30ApiService::class);
     }
 
+    public function localCognaGetV30Api(): \Oceanengine\Api\LocalCognaGetV30ApiService
+    {
+        return $this->getService('LocalCognaGetV30Api', \Oceanengine\Api\LocalCognaGetV30ApiService::class);
+    }
+
+    public function localCommonAbilityGetV30Api(): \Oceanengine\Api\LocalCommonAbilityGetV30ApiService
+    {
+        return $this->getService('LocalCommonAbilityGetV30Api', \Oceanengine\Api\LocalCommonAbilityGetV30ApiService::class);
+    }
+
     public function localConsultAwameListGetV30Api(): \Oceanengine\Api\LocalConsultAwameListGetV30ApiService
     {
         return $this->getService('LocalConsultAwameListGetV30Api', \Oceanengine\Api\LocalConsultAwameListGetV30ApiService::class);
@@ -2175,11 +2040,6 @@ class Client
     public function localDeliveryQualificationListV30Api(): \Oceanengine\Api\LocalDeliveryQualificationListV30ApiService
     {
         return $this->getService('LocalDeliveryQualificationListV30Api', \Oceanengine\Api\LocalDeliveryQualificationListV30ApiService::class);
-    }
-
-    public function localDiagnosisResultGetV30Api(): \Oceanengine\Api\LocalDiagnosisResultGetV30ApiService
-    {
-        return $this->getService('LocalDiagnosisResultGetV30Api', \Oceanengine\Api\LocalDiagnosisResultGetV30ApiService::class);
     }
 
     public function localFileCarouselListV30Api(): \Oceanengine\Api\LocalFileCarouselListV30ApiService
@@ -2247,6 +2107,11 @@ class Client
         return $this->getService('LocalImUploadImageV30Api', \Oceanengine\Api\LocalImUploadImageV30ApiService::class);
     }
 
+    public function localImageGetV30Api(): \Oceanengine\Api\LocalImageGetV30ApiService
+    {
+        return $this->getService('LocalImageGetV30Api', \Oceanengine\Api\LocalImageGetV30ApiService::class);
+    }
+
     public function localImageUploadV30Api(): \Oceanengine\Api\LocalImageUploadV30ApiService
     {
         return $this->getService('LocalImageUploadV30Api', \Oceanengine\Api\LocalImageUploadV30ApiService::class);
@@ -2272,6 +2137,16 @@ class Client
         return $this->getService('LocalLifeAdvertiserListV30Api', \Oceanengine\Api\LocalLifeAdvertiserListV30ApiService::class);
     }
 
+    public function localLocalCdpOperatorUpdateV30Api(): \Oceanengine\Api\LocalLocalCdpOperatorUpdateV30ApiService
+    {
+        return $this->getService('LocalLocalCdpOperatorUpdateV30Api', \Oceanengine\Api\LocalLocalCdpOperatorUpdateV30ApiService::class);
+    }
+
+    public function localLocalCdpReaderGetV30Api(): \Oceanengine\Api\LocalLocalCdpReaderGetV30ApiService
+    {
+        return $this->getService('LocalLocalCdpReaderGetV30Api', \Oceanengine\Api\LocalLocalCdpReaderGetV30ApiService::class);
+    }
+
     public function localMarketPageGetV30Api(): \Oceanengine\Api\LocalMarketPageGetV30ApiService
     {
         return $this->getService('LocalMarketPageGetV30Api', \Oceanengine\Api\LocalMarketPageGetV30ApiService::class);
@@ -2292,6 +2167,11 @@ class Client
         return $this->getService('LocalOcMaterialGetV30Api', \Oceanengine\Api\LocalOcMaterialGetV30ApiService::class);
     }
 
+    public function localOcProjectCreateV30Api(): \Oceanengine\Api\LocalOcProjectCreateV30ApiService
+    {
+        return $this->getService('LocalOcProjectCreateV30Api', \Oceanengine\Api\LocalOcProjectCreateV30ApiService::class);
+    }
+
     public function localOcProjectGetV30Api(): \Oceanengine\Api\LocalOcProjectGetV30ApiService
     {
         return $this->getService('LocalOcProjectGetV30Api', \Oceanengine\Api\LocalOcProjectGetV30ApiService::class);
@@ -2300,6 +2180,11 @@ class Client
     public function localOcProjectListV30Api(): \Oceanengine\Api\LocalOcProjectListV30ApiService
     {
         return $this->getService('LocalOcProjectListV30Api', \Oceanengine\Api\LocalOcProjectListV30ApiService::class);
+    }
+
+    public function localOcProjectUpdateV30Api(): \Oceanengine\Api\LocalOcProjectUpdateV30ApiService
+    {
+        return $this->getService('LocalOcProjectUpdateV30Api', \Oceanengine\Api\LocalOcProjectUpdateV30ApiService::class);
     }
 
     public function localPoiGetV30Api(): \Oceanengine\Api\LocalPoiGetV30ApiService
@@ -2397,6 +2282,11 @@ class Client
         return $this->getService('LocalQualificationGetV30Api', \Oceanengine\Api\LocalQualificationGetV30ApiService::class);
     }
 
+    public function localRenderMcpAppGetV30Api(): \Oceanengine\Api\LocalRenderMcpAppGetV30ApiService
+    {
+        return $this->getService('LocalRenderMcpAppGetV30Api', \Oceanengine\Api\LocalRenderMcpAppGetV30ApiService::class);
+    }
+
     public function localReportAccountGetV30Api(): \Oceanengine\Api\LocalReportAccountGetV30ApiService
     {
         return $this->getService('LocalReportAccountGetV30Api', \Oceanengine\Api\LocalReportAccountGetV30ApiService::class);
@@ -2437,9 +2327,24 @@ class Client
         return $this->getService('MajordomoAdvertiserSelectV2Api', \Oceanengine\Api\MajordomoAdvertiserSelectV2ApiService::class);
     }
 
+    public function materialDuplicateRiskGetV30Api(): \Oceanengine\Api\MaterialDuplicateRiskGetV30ApiService
+    {
+        return $this->getService('MaterialDuplicateRiskGetV30Api', \Oceanengine\Api\MaterialDuplicateRiskGetV30ApiService::class);
+    }
+
+    public function materialPackageGetV10Api(): \Oceanengine\Api\MaterialPackageGetV10ApiService
+    {
+        return $this->getService('MaterialPackageGetV10Api', \Oceanengine\Api\MaterialPackageGetV10ApiService::class);
+    }
+
     public function materialStatusUpdateV30Api(): \Oceanengine\Api\MaterialStatusUpdateV30ApiService
     {
         return $this->getService('MaterialStatusUpdateV30Api', \Oceanengine\Api\MaterialStatusUpdateV30ApiService::class);
+    }
+
+    public function materialSubjectCanUseGetV30Api(): \Oceanengine\Api\MaterialSubjectCanUseGetV30ApiService
+    {
+        return $this->getService('MaterialSubjectCanUseGetV30Api', \Oceanengine\Api\MaterialSubjectCanUseGetV30ApiService::class);
     }
 
     public function nativeAnchorCreateV30Api(): \Oceanengine\Api\NativeAnchorCreateV30ApiService
@@ -2495,6 +2400,11 @@ class Client
     public function oauth2RefreshTokenApi(): \Oceanengine\Api\Oauth2RefreshTokenApiService
     {
         return $this->getService('Oauth2RefreshTokenApi', \Oceanengine\Api\Oauth2RefreshTokenApiService::class);
+    }
+
+    public function oauth2RefreshTokenForPublicClientUpdateApi(): \Oceanengine\Api\Oauth2RefreshTokenForPublicClientUpdateApiService
+    {
+        return $this->getService('Oauth2RefreshTokenForPublicClientUpdateApi', \Oceanengine\Api\Oauth2RefreshTokenForPublicClientUpdateApiService::class);
     }
 
     public function oauth2RenewTokenApi(): \Oceanengine\Api\Oauth2RenewTokenApiService
@@ -2622,16 +2532,6 @@ class Client
         return $this->getService('OpenMaterialAuditProSubmitV30Api', \Oceanengine\Api\OpenMaterialAuditProSubmitV30ApiService::class);
     }
 
-    public function paycnt7rStopDecisionGetV10Api(): \Oceanengine\Api\Paycnt7rStopDecisionGetV10ApiService
-    {
-        return $this->getService('Paycnt7rStopDecisionGetV10Api', \Oceanengine\Api\Paycnt7rStopDecisionGetV10ApiService::class);
-    }
-
-    public function paycntStopDecisionGetV10Api(): \Oceanengine\Api\PaycntStopDecisionGetV10ApiService
-    {
-        return $this->getService('PaycntStopDecisionGetV10Api', \Oceanengine\Api\PaycntStopDecisionGetV10ApiService::class);
-    }
-
     public function penaltyTaskGetV30Api(): \Oceanengine\Api\PenaltyTaskGetV30ApiService
     {
         return $this->getService('PenaltyTaskGetV30Api', \Oceanengine\Api\PenaltyTaskGetV30ApiService::class);
@@ -2647,19 +2547,14 @@ class Client
         return $this->getService('PrepayChargeGenerateRemittanceCodeCreateV30Api', \Oceanengine\Api\PrepayChargeGenerateRemittanceCodeCreateV30ApiService::class);
     }
 
-    public function projectAdsListV10Api(): \Oceanengine\Api\ProjectAdsListV10ApiService
-    {
-        return $this->getService('ProjectAdsListV10Api', \Oceanengine\Api\ProjectAdsListV10ApiService::class);
-    }
-
     public function projectBudgetUpdateV30Api(): \Oceanengine\Api\ProjectBudgetUpdateV30ApiService
     {
         return $this->getService('ProjectBudgetUpdateV30Api', \Oceanengine\Api\ProjectBudgetUpdateV30ApiService::class);
     }
 
-    public function projectColdStartDecisionGetV10Api(): \Oceanengine\Api\ProjectColdStartDecisionGetV10ApiService
+    public function projectCostIssueDiagnosisGetV10Api(): \Oceanengine\Api\ProjectCostIssueDiagnosisGetV10ApiService
     {
-        return $this->getService('ProjectColdStartDecisionGetV10Api', \Oceanengine\Api\ProjectColdStartDecisionGetV10ApiService::class);
+        return $this->getService('ProjectCostIssueDiagnosisGetV10Api', \Oceanengine\Api\ProjectCostIssueDiagnosisGetV10ApiService::class);
     }
 
     public function projectCostProtectStatusGetV30Api(): \Oceanengine\Api\ProjectCostProtectStatusGetV30ApiService
@@ -2685,11 +2580,6 @@ class Client
     public function projectDeleteV30Api(): \Oceanengine\Api\ProjectDeleteV30ApiService
     {
         return $this->getService('ProjectDeleteV30Api', \Oceanengine\Api\ProjectDeleteV30ApiService::class);
-    }
-
-    public function projectDeliveryUpdateV10Api(): \Oceanengine\Api\ProjectDeliveryUpdateV10ApiService
-    {
-        return $this->getService('ProjectDeliveryUpdateV10Api', \Oceanengine\Api\ProjectDeliveryUpdateV10ApiService::class);
     }
 
     public function projectListV30Api(): \Oceanengine\Api\ProjectListV30ApiService
@@ -2722,24 +2612,14 @@ class Client
         return $this->getService('ProjectUpdateV30Api', \Oceanengine\Api\ProjectUpdateV30ApiService::class);
     }
 
+    public function projectVolumeDropDiagnosisGetV10Api(): \Oceanengine\Api\ProjectVolumeDropDiagnosisGetV10ApiService
+    {
+        return $this->getService('ProjectVolumeDropDiagnosisGetV10Api', \Oceanengine\Api\ProjectVolumeDropDiagnosisGetV10ApiService::class);
+    }
+
     public function projectWeekScheduleUpdateV30Api(): \Oceanengine\Api\ProjectWeekScheduleUpdateV30ApiService
     {
         return $this->getService('ProjectWeekScheduleUpdateV30Api', \Oceanengine\Api\ProjectWeekScheduleUpdateV30ApiService::class);
-    }
-
-    public function promotionAidGetV30Api(): \Oceanengine\Api\PromotionAidGetV30ApiService
-    {
-        return $this->getService('PromotionAidGetV30Api', \Oceanengine\Api\PromotionAidGetV30ApiService::class);
-    }
-
-    public function promotionAutoGenerateConfigCreateV30Api(): \Oceanengine\Api\PromotionAutoGenerateConfigCreateV30ApiService
-    {
-        return $this->getService('PromotionAutoGenerateConfigCreateV30Api', \Oceanengine\Api\PromotionAutoGenerateConfigCreateV30ApiService::class);
-    }
-
-    public function promotionAutoGenerateConfigGetV30Api(): \Oceanengine\Api\PromotionAutoGenerateConfigGetV30ApiService
-    {
-        return $this->getService('PromotionAutoGenerateConfigGetV30Api', \Oceanengine\Api\PromotionAutoGenerateConfigGetV30ApiService::class);
     }
 
     public function promotionBidUpdateV30Api(): \Oceanengine\Api\PromotionBidUpdateV30ApiService
@@ -2965,6 +2845,11 @@ class Client
     public function qianchuanAudienceDeleteV10Api(): \Oceanengine\Api\QianchuanAudienceDeleteV10ApiService
     {
         return $this->getService('QianchuanAudienceDeleteV10Api', \Oceanengine\Api\QianchuanAudienceDeleteV10ApiService::class);
+    }
+
+    public function qianchuanAudienceDiagnosisGetV10Api(): \Oceanengine\Api\QianchuanAudienceDiagnosisGetV10ApiService
+    {
+        return $this->getService('QianchuanAudienceDiagnosisGetV10Api', \Oceanengine\Api\QianchuanAudienceDiagnosisGetV10ApiService::class);
     }
 
     public function qianchuanAudienceFilePartUploadV10Api(): \Oceanengine\Api\QianchuanAudienceFilePartUploadV10ApiService
@@ -3417,6 +3302,26 @@ class Client
         return $this->getService('QianchuanRoiGoalUpdateV10Api', \Oceanengine\Api\QianchuanRoiGoalUpdateV10ApiService::class);
     }
 
+    public function qianchuanScenarioCreateV10Api(): \Oceanengine\Api\QianchuanScenarioCreateV10ApiService
+    {
+        return $this->getService('QianchuanScenarioCreateV10Api', \Oceanengine\Api\QianchuanScenarioCreateV10ApiService::class);
+    }
+
+    public function qianchuanScenarioExecuteCreateV10Api(): \Oceanengine\Api\QianchuanScenarioExecuteCreateV10ApiService
+    {
+        return $this->getService('QianchuanScenarioExecuteCreateV10Api', \Oceanengine\Api\QianchuanScenarioExecuteCreateV10ApiService::class);
+    }
+
+    public function qianchuanScenarioInputSchemaCreateV10Api(): \Oceanengine\Api\QianchuanScenarioInputSchemaCreateV10ApiService
+    {
+        return $this->getService('QianchuanScenarioInputSchemaCreateV10Api', \Oceanengine\Api\QianchuanScenarioInputSchemaCreateV10ApiService::class);
+    }
+
+    public function qianchuanScenarioKnowledgeCreateV10Api(): \Oceanengine\Api\QianchuanScenarioKnowledgeCreateV10ApiService
+    {
+        return $this->getService('QianchuanScenarioKnowledgeCreateV10Api', \Oceanengine\Api\QianchuanScenarioKnowledgeCreateV10ApiService::class);
+    }
+
     public function qianchuanShopAdvertiserListV10Api(): \Oceanengine\Api\QianchuanShopAdvertiserListV10ApiService
     {
         return $this->getService('QianchuanShopAdvertiserListV10Api', \Oceanengine\Api\QianchuanShopAdvertiserListV10ApiService::class);
@@ -3812,11 +3717,6 @@ class Client
         return $this->getService('RemittanceCodeListV30Api', \Oceanengine\Api\RemittanceCodeListV30ApiService::class);
     }
 
-    public function reportAdGetV2Api(): \Oceanengine\Api\ReportAdGetV2ApiService
-    {
-        return $this->getService('ReportAdGetV2Api', \Oceanengine\Api\ReportAdGetV2ApiService::class);
-    }
-
     public function reportAdvertiserGetV2Api(): \Oceanengine\Api\ReportAdvertiserGetV2ApiService
     {
         return $this->getService('ReportAdvertiserGetV2Api', \Oceanengine\Api\ReportAdvertiserGetV2ApiService::class);
@@ -3825,36 +3725,6 @@ class Client
     public function reportAgentGetV2V2Api(): \Oceanengine\Api\ReportAgentGetV2V2ApiService
     {
         return $this->getService('ReportAgentGetV2V2Api', \Oceanengine\Api\ReportAgentGetV2V2ApiService::class);
-    }
-
-    public function reportAudienceAgeV2Api(): \Oceanengine\Api\ReportAudienceAgeV2ApiService
-    {
-        return $this->getService('ReportAudienceAgeV2Api', \Oceanengine\Api\ReportAudienceAgeV2ApiService::class);
-    }
-
-    public function reportAudienceAwemeListV2Api(): \Oceanengine\Api\ReportAudienceAwemeListV2ApiService
-    {
-        return $this->getService('ReportAudienceAwemeListV2Api', \Oceanengine\Api\ReportAudienceAwemeListV2ApiService::class);
-    }
-
-    public function reportAudienceCityV2Api(): \Oceanengine\Api\ReportAudienceCityV2ApiService
-    {
-        return $this->getService('ReportAudienceCityV2Api', \Oceanengine\Api\ReportAudienceCityV2ApiService::class);
-    }
-
-    public function reportAudienceGenderV2Api(): \Oceanengine\Api\ReportAudienceGenderV2ApiService
-    {
-        return $this->getService('ReportAudienceGenderV2Api', \Oceanengine\Api\ReportAudienceGenderV2ApiService::class);
-    }
-
-    public function reportAudienceInterestActionListV2Api(): \Oceanengine\Api\ReportAudienceInterestActionListV2ApiService
-    {
-        return $this->getService('ReportAudienceInterestActionListV2Api', \Oceanengine\Api\ReportAudienceInterestActionListV2ApiService::class);
-    }
-
-    public function reportAudienceProvinceV2Api(): \Oceanengine\Api\ReportAudienceProvinceV2ApiService
-    {
-        return $this->getService('ReportAudienceProvinceV2Api', \Oceanengine\Api\ReportAudienceProvinceV2ApiService::class);
     }
 
     public function reportBrandAdGetV30Api(): \Oceanengine\Api\ReportBrandAdGetV30ApiService
@@ -3890,16 +3760,6 @@ class Client
     public function reportBusinessPlatformStardeliveryTaskVideoDataGetV30Api(): \Oceanengine\Api\ReportBusinessPlatformStardeliveryTaskVideoDataGetV30ApiService
     {
         return $this->getService('ReportBusinessPlatformStardeliveryTaskVideoDataGetV30Api', \Oceanengine\Api\ReportBusinessPlatformStardeliveryTaskVideoDataGetV30ApiService::class);
-    }
-
-    public function reportCampaignGetV2Api(): \Oceanengine\Api\ReportCampaignGetV2ApiService
-    {
-        return $this->getService('ReportCampaignGetV2Api', \Oceanengine\Api\ReportCampaignGetV2ApiService::class);
-    }
-
-    public function reportCreativeGetV2Api(): \Oceanengine\Api\ReportCreativeGetV2ApiService
-    {
-        return $this->getService('ReportCreativeGetV2Api', \Oceanengine\Api\ReportCreativeGetV2ApiService::class);
     }
 
     public function reportCustomAsyncTaskCreateV30Api(): \Oceanengine\Api\ReportCustomAsyncTaskCreateV30ApiService
@@ -3997,16 +3857,6 @@ class Client
         return $this->getService('ReportRtaGetV2Api', \Oceanengine\Api\ReportRtaGetV2ApiService::class);
     }
 
-    public function reportRubeexGetV2Api(): \Oceanengine\Api\ReportRubeexGetV2ApiService
-    {
-        return $this->getService('ReportRubeexGetV2Api', \Oceanengine\Api\ReportRubeexGetV2ApiService::class);
-    }
-
-    public function reportSitePageV2Api(): \Oceanengine\Api\ReportSitePageV2ApiService
-    {
-        return $this->getService('ReportSitePageV2Api', \Oceanengine\Api\ReportSitePageV2ApiService::class);
-    }
-
     public function reportStardeliveryTaskDataGetV30Api(): \Oceanengine\Api\ReportStardeliveryTaskDataGetV30ApiService
     {
         return $this->getService('ReportStardeliveryTaskDataGetV30Api', \Oceanengine\Api\ReportStardeliveryTaskDataGetV30ApiService::class);
@@ -4015,11 +3865,6 @@ class Client
     public function reportStardeliveryTaskVideoDataGetV30Api(): \Oceanengine\Api\ReportStardeliveryTaskVideoDataGetV30ApiService
     {
         return $this->getService('ReportStardeliveryTaskVideoDataGetV30Api', \Oceanengine\Api\ReportStardeliveryTaskVideoDataGetV30ApiService::class);
-    }
-
-    public function reportVideoFrameGetV2Api(): \Oceanengine\Api\ReportVideoFrameGetV2ApiService
-    {
-        return $this->getService('ReportVideoFrameGetV2Api', \Oceanengine\Api\ReportVideoFrameGetV2ApiService::class);
     }
 
     public function scheduleResultGetV30Api(): \Oceanengine\Api\ScheduleResultGetV30ApiService
@@ -4200,16 +4045,6 @@ class Client
     public function starAttributeUserInfoFeedbackV2Api(): \Oceanengine\Api\StarAttributeUserInfoFeedbackV2ApiService
     {
         return $this->getService('StarAttributeUserInfoFeedbackV2Api', \Oceanengine\Api\StarAttributeUserInfoFeedbackV2ApiService::class);
-    }
-
-    public function starBillGetPendingV2Api(): \Oceanengine\Api\StarBillGetPendingV2ApiService
-    {
-        return $this->getService('StarBillGetPendingV2Api', \Oceanengine\Api\StarBillGetPendingV2ApiService::class);
-    }
-
-    public function starBillPayV2Api(): \Oceanengine\Api\StarBillPayV2ApiService
-    {
-        return $this->getService('StarBillPayV2Api', \Oceanengine\Api\StarBillPayV2ApiService::class);
     }
 
     public function starBrandCategoryListV2Api(): \Oceanengine\Api\StarBrandCategoryListV2ApiService
@@ -4572,16 +4407,6 @@ class Client
         return $this->getService('StarMcnRecuritProviderGetTaskOrderListGetV2Api', \Oceanengine\Api\StarMcnRecuritProviderGetTaskOrderListGetV2ApiService::class);
     }
 
-    public function starOrderApproveResourceV2Api(): \Oceanengine\Api\StarOrderApproveResourceV2ApiService
-    {
-        return $this->getService('StarOrderApproveResourceV2Api', \Oceanengine\Api\StarOrderApproveResourceV2ApiService::class);
-    }
-
-    public function starOrderDemanderCancelV2Api(): \Oceanengine\Api\StarOrderDemanderCancelV2ApiService
-    {
-        return $this->getService('StarOrderDemanderCancelV2Api', \Oceanengine\Api\StarOrderDemanderCancelV2ApiService::class);
-    }
-
     public function starOrderDetailV2Api(): \Oceanengine\Api\StarOrderDetailV2ApiService
     {
         return $this->getService('StarOrderDetailV2Api', \Oceanengine\Api\StarOrderDetailV2ApiService::class);
@@ -4590,11 +4415,6 @@ class Client
     public function starOrderFinishV2Api(): \Oceanengine\Api\StarOrderFinishV2ApiService
     {
         return $this->getService('StarOrderFinishV2Api', \Oceanengine\Api\StarOrderFinishV2ApiService::class);
-    }
-
-    public function starOrderGetCancelAmountV2Api(): \Oceanengine\Api\StarOrderGetCancelAmountV2ApiService
-    {
-        return $this->getService('StarOrderGetCancelAmountV2Api', \Oceanengine\Api\StarOrderGetCancelAmountV2ApiService::class);
     }
 
     public function starOrderGetComponentV2Api(): \Oceanengine\Api\StarOrderGetComponentV2ApiService
@@ -4627,6 +4447,11 @@ class Client
         return $this->getService('StarOrderListByCampaignV2Api', \Oceanengine\Api\StarOrderListByCampaignV2ApiService::class);
     }
 
+    public function starOrderPicGetV2Api(): \Oceanengine\Api\StarOrderPicGetV2ApiService
+    {
+        return $this->getService('StarOrderPicGetV2Api', \Oceanengine\Api\StarOrderPicGetV2ApiService::class);
+    }
+
     public function starOrderPublishResourceV2Api(): \Oceanengine\Api\StarOrderPublishResourceV2ApiService
     {
         return $this->getService('StarOrderPublishResourceV2Api', \Oceanengine\Api\StarOrderPublishResourceV2ApiService::class);
@@ -4635,16 +4460,6 @@ class Client
     public function starOrderPushResourceV2Api(): \Oceanengine\Api\StarOrderPushResourceV2ApiService
     {
         return $this->getService('StarOrderPushResourceV2Api', \Oceanengine\Api\StarOrderPushResourceV2ApiService::class);
-    }
-
-    public function starOrderRejectResourceV2Api(): \Oceanengine\Api\StarOrderRejectResourceV2ApiService
-    {
-        return $this->getService('StarOrderRejectResourceV2Api', \Oceanengine\Api\StarOrderRejectResourceV2ApiService::class);
-    }
-
-    public function starOrderReplyAuthorCancelV2Api(): \Oceanengine\Api\StarOrderReplyAuthorCancelV2ApiService
-    {
-        return $this->getService('StarOrderReplyAuthorCancelV2Api', \Oceanengine\Api\StarOrderReplyAuthorCancelV2ApiService::class);
     }
 
     public function starOrderUpdateV2Api(): \Oceanengine\Api\StarOrderUpdateV2ApiService
@@ -4742,11 +4557,6 @@ class Client
         return $this->getService('StarVasAppendOrderToBoostItemGroupV2Api', \Oceanengine\Api\StarVasAppendOrderToBoostItemGroupV2ApiService::class);
     }
 
-    public function starVasCancelBoostItemGroupV2Api(): \Oceanengine\Api\StarVasCancelBoostItemGroupV2ApiService
-    {
-        return $this->getService('StarVasCancelBoostItemGroupV2Api', \Oceanengine\Api\StarVasCancelBoostItemGroupV2ApiService::class);
-    }
-
     public function starVasCreateBoostItemGroupV2Api(): \Oceanengine\Api\StarVasCreateBoostItemGroupV2ApiService
     {
         return $this->getService('StarVasCreateBoostItemGroupV2Api', \Oceanengine\Api\StarVasCreateBoostItemGroupV2ApiService::class);
@@ -4767,21 +4577,6 @@ class Client
         return $this->getService('StarVasGetBoostItemGroupDetailV2Api', \Oceanengine\Api\StarVasGetBoostItemGroupDetailV2ApiService::class);
     }
 
-    public function starVasGetCommonAuthorPackageListV2Api(): \Oceanengine\Api\StarVasGetCommonAuthorPackageListV2ApiService
-    {
-        return $this->getService('StarVasGetCommonAuthorPackageListV2Api', \Oceanengine\Api\StarVasGetCommonAuthorPackageListV2ApiService::class);
-    }
-
-    public function starVasGetExportBoostItemGroupResultV2Api(): \Oceanengine\Api\StarVasGetExportBoostItemGroupResultV2ApiService
-    {
-        return $this->getService('StarVasGetExportBoostItemGroupResultV2Api', \Oceanengine\Api\StarVasGetExportBoostItemGroupResultV2ApiService::class);
-    }
-
-    public function starVasSubmitExportBoostItemGroupDataV2Api(): \Oceanengine\Api\StarVasSubmitExportBoostItemGroupDataV2ApiService
-    {
-        return $this->getService('StarVasSubmitExportBoostItemGroupDataV2Api', \Oceanengine\Api\StarVasSubmitExportBoostItemGroupDataV2ApiService::class);
-    }
-
     public function stardeliveryTaskAuthorDetailV30Api(): \Oceanengine\Api\StardeliveryTaskAuthorDetailV30ApiService
     {
         return $this->getService('StardeliveryTaskAuthorDetailV30Api', \Oceanengine\Api\StardeliveryTaskAuthorDetailV30ApiService::class);
@@ -4797,16 +4592,6 @@ class Client
         return $this->getService('StardeliveryTaskAuthorVideoDetailV30Api', \Oceanengine\Api\StardeliveryTaskAuthorVideoDetailV30ApiService::class);
     }
 
-    public function stardeliveryTaskBudgetUpdateV30Api(): \Oceanengine\Api\StardeliveryTaskBudgetUpdateV30ApiService
-    {
-        return $this->getService('StardeliveryTaskBudgetUpdateV30Api', \Oceanengine\Api\StardeliveryTaskBudgetUpdateV30ApiService::class);
-    }
-
-    public function stardeliveryTaskCancelV30Api(): \Oceanengine\Api\StardeliveryTaskCancelV30ApiService
-    {
-        return $this->getService('StardeliveryTaskCancelV30Api', \Oceanengine\Api\StardeliveryTaskCancelV30ApiService::class);
-    }
-
     public function stardeliveryTaskDetailV30Api(): \Oceanengine\Api\StardeliveryTaskDetailV30ApiService
     {
         return $this->getService('StardeliveryTaskDetailV30Api', \Oceanengine\Api\StardeliveryTaskDetailV30ApiService::class);
@@ -4815,11 +4600,6 @@ class Client
     public function stardeliveryTaskListV30Api(): \Oceanengine\Api\StardeliveryTaskListV30ApiService
     {
         return $this->getService('StardeliveryTaskListV30Api', \Oceanengine\Api\StardeliveryTaskListV30ApiService::class);
-    }
-
-    public function stardeliveryTaskPostEndTimeUpdateV30Api(): \Oceanengine\Api\StardeliveryTaskPostEndTimeUpdateV30ApiService
-    {
-        return $this->getService('StardeliveryTaskPostEndTimeUpdateV30Api', \Oceanengine\Api\StardeliveryTaskPostEndTimeUpdateV30ApiService::class);
     }
 
     public function stardeliveryTaskShareV30Api(): \Oceanengine\Api\StardeliveryTaskShareV30ApiService
@@ -4852,9 +4632,24 @@ class Client
         return $this->getService('StdProjectListV30Api', \Oceanengine\Api\StdProjectListV30ApiService::class);
     }
 
+    public function stdProjectPrecheckCreateV30Api(): \Oceanengine\Api\StdProjectPrecheckCreateV30ApiService
+    {
+        return $this->getService('StdProjectPrecheckCreateV30Api', \Oceanengine\Api\StdProjectPrecheckCreateV30ApiService::class);
+    }
+
+    public function stdProjectPrecheckDiagnosisGetV30Api(): \Oceanengine\Api\StdProjectPrecheckDiagnosisGetV30ApiService
+    {
+        return $this->getService('StdProjectPrecheckDiagnosisGetV30Api', \Oceanengine\Api\StdProjectPrecheckDiagnosisGetV30ApiService::class);
+    }
+
     public function stdProjectUpdateV30Api(): \Oceanengine\Api\StdProjectUpdateV30ApiService
     {
         return $this->getService('StdProjectUpdateV30Api', \Oceanengine\Api\StdProjectUpdateV30ApiService::class);
+    }
+
+    public function subjectBankInfoGetV30Api(): \Oceanengine\Api\SubjectBankInfoGetV30ApiService
+    {
+        return $this->getService('SubjectBankInfoGetV30Api', \Oceanengine\Api\SubjectBankInfoGetV30ApiService::class);
     }
 
     public function subscribeAccountsAddV30Api(): \Oceanengine\Api\SubscribeAccountsAddV30ApiService
@@ -4930,21 +4725,6 @@ class Client
     public function toolsAigcMaterialGetV2Api(): \Oceanengine\Api\ToolsAigcMaterialGetV2ApiService
     {
         return $this->getService('ToolsAigcMaterialGetV2Api', \Oceanengine\Api\ToolsAigcMaterialGetV2ApiService::class);
-    }
-
-    public function toolsAipThirdSiteCreateV2Api(): \Oceanengine\Api\ToolsAipThirdSiteCreateV2ApiService
-    {
-        return $this->getService('ToolsAipThirdSiteCreateV2Api', \Oceanengine\Api\ToolsAipThirdSiteCreateV2ApiService::class);
-    }
-
-    public function toolsAipThirdSiteGetV2Api(): \Oceanengine\Api\ToolsAipThirdSiteGetV2ApiService
-    {
-        return $this->getService('ToolsAipThirdSiteGetV2Api', \Oceanengine\Api\ToolsAipThirdSiteGetV2ApiService::class);
-    }
-
-    public function toolsAipThirdSiteUpdateV2Api(): \Oceanengine\Api\ToolsAipThirdSiteUpdateV2ApiService
-    {
-        return $this->getService('ToolsAipThirdSiteUpdateV2Api', \Oceanengine\Api\ToolsAipThirdSiteUpdateV2ApiService::class);
     }
 
     public function toolsAppIosListV2Api(): \Oceanengine\Api\ToolsAppIosListV2ApiService
@@ -5347,11 +5127,6 @@ class Client
         return $this->getService('ToolsCommentReplyV30Api', \Oceanengine\Api\ToolsCommentReplyV30ApiService::class);
     }
 
-    public function toolsCommentStickOnTopV30Api(): \Oceanengine\Api\ToolsCommentStickOnTopV30ApiService
-    {
-        return $this->getService('ToolsCommentStickOnTopV30Api', \Oceanengine\Api\ToolsCommentStickOnTopV30ApiService::class);
-    }
-
     public function toolsCommentTermsBannedAddV30Api(): \Oceanengine\Api\ToolsCommentTermsBannedAddV30ApiService
     {
         return $this->getService('ToolsCommentTermsBannedAddV30Api', \Oceanengine\Api\ToolsCommentTermsBannedAddV30ApiService::class);
@@ -5395,6 +5170,21 @@ class Client
     public function toolsDownloadPackageParseV2Api(): \Oceanengine\Api\ToolsDownloadPackageParseV2ApiService
     {
         return $this->getService('ToolsDownloadPackageParseV2Api', \Oceanengine\Api\ToolsDownloadPackageParseV2ApiService::class);
+    }
+
+    public function toolsEbpAiInteractiveDeleteV30Api(): \Oceanengine\Api\ToolsEbpAiInteractiveDeleteV30ApiService
+    {
+        return $this->getService('ToolsEbpAiInteractiveDeleteV30Api', \Oceanengine\Api\ToolsEbpAiInteractiveDeleteV30ApiService::class);
+    }
+
+    public function toolsEbpAiInteractiveListV30Api(): \Oceanengine\Api\ToolsEbpAiInteractiveListV30ApiService
+    {
+        return $this->getService('ToolsEbpAiInteractiveListV30Api', \Oceanengine\Api\ToolsEbpAiInteractiveListV30ApiService::class);
+    }
+
+    public function toolsEbpAiInteractiveUploadV30Api(): \Oceanengine\Api\ToolsEbpAiInteractiveUploadV30ApiService
+    {
+        return $this->getService('ToolsEbpAiInteractiveUploadV30Api', \Oceanengine\Api\ToolsEbpAiInteractiveUploadV30ApiService::class);
     }
 
     public function toolsEbpAppDetailV30Api(): \Oceanengine\Api\ToolsEbpAppDetailV30ApiService
@@ -5565,6 +5355,16 @@ class Client
     public function toolsEbpVideoDeleteV30Api(): \Oceanengine\Api\ToolsEbpVideoDeleteV30ApiService
     {
         return $this->getService('ToolsEbpVideoDeleteV30Api', \Oceanengine\Api\ToolsEbpVideoDeleteV30ApiService::class);
+    }
+
+    public function toolsEbpVideoTagsListV30Api(): \Oceanengine\Api\ToolsEbpVideoTagsListV30ApiService
+    {
+        return $this->getService('ToolsEbpVideoTagsListV30Api', \Oceanengine\Api\ToolsEbpVideoTagsListV30ApiService::class);
+    }
+
+    public function toolsEbpVideoTagsUpdateV30Api(): \Oceanengine\Api\ToolsEbpVideoTagsUpdateV30ApiService
+    {
+        return $this->getService('ToolsEbpVideoTagsUpdateV30Api', \Oceanengine\Api\ToolsEbpVideoTagsUpdateV30ApiService::class);
     }
 
     public function toolsEbpVideoUpdateV30Api(): \Oceanengine\Api\ToolsEbpVideoUpdateV30ApiService
@@ -5867,11 +5667,6 @@ class Client
         return $this->getService('ToolsPioneerProgramAttachmentUploadV2Api', \Oceanengine\Api\ToolsPioneerProgramAttachmentUploadV2ApiService::class);
     }
 
-    public function toolsPlayableCloudGameListV2Api(): \Oceanengine\Api\ToolsPlayableCloudGameListV2ApiService
-    {
-        return $this->getService('ToolsPlayableCloudGameListV2Api', \Oceanengine\Api\ToolsPlayableCloudGameListV2ApiService::class);
-    }
-
     public function toolsPlayableCreateV2Api(): \Oceanengine\Api\ToolsPlayableCreateV2ApiService
     {
         return $this->getService('ToolsPlayableCreateV2Api', \Oceanengine\Api\ToolsPlayableCreateV2ApiService::class);
@@ -6122,31 +5917,6 @@ class Client
         return $this->getService('ToolsSiteReadV2Api', \Oceanengine\Api\ToolsSiteReadV2ApiService::class);
     }
 
-    public function toolsSiteTemplateCreateV2Api(): \Oceanengine\Api\ToolsSiteTemplateCreateV2ApiService
-    {
-        return $this->getService('ToolsSiteTemplateCreateV2Api', \Oceanengine\Api\ToolsSiteTemplateCreateV2ApiService::class);
-    }
-
-    public function toolsSiteTemplateGetV2Api(): \Oceanengine\Api\ToolsSiteTemplateGetV2ApiService
-    {
-        return $this->getService('ToolsSiteTemplateGetV2Api', \Oceanengine\Api\ToolsSiteTemplateGetV2ApiService::class);
-    }
-
-    public function toolsSiteTemplatePicUrlGetV2Api(): \Oceanengine\Api\ToolsSiteTemplatePicUrlGetV2ApiService
-    {
-        return $this->getService('ToolsSiteTemplatePicUrlGetV2Api', \Oceanengine\Api\ToolsSiteTemplatePicUrlGetV2ApiService::class);
-    }
-
-    public function toolsSiteTemplatePreviewV2Api(): \Oceanengine\Api\ToolsSiteTemplatePreviewV2ApiService
-    {
-        return $this->getService('ToolsSiteTemplatePreviewV2Api', \Oceanengine\Api\ToolsSiteTemplatePreviewV2ApiService::class);
-    }
-
-    public function toolsSiteTemplateSiteCreateV2Api(): \Oceanengine\Api\ToolsSiteTemplateSiteCreateV2ApiService
-    {
-        return $this->getService('ToolsSiteTemplateSiteCreateV2Api', \Oceanengine\Api\ToolsSiteTemplateSiteCreateV2ApiService::class);
-    }
-
     public function toolsSiteUpdateStatusV2Api(): \Oceanengine\Api\ToolsSiteUpdateStatusV2ApiService
     {
         return $this->getService('ToolsSiteUpdateStatusV2Api', \Oceanengine\Api\ToolsSiteUpdateStatusV2ApiService::class);
@@ -6157,14 +5927,9 @@ class Client
         return $this->getService('ToolsSiteUpdateV2Api', \Oceanengine\Api\ToolsSiteUpdateV2ApiService::class);
     }
 
-    public function toolsStarTaskSettlementConfigV2Api(): \Oceanengine\Api\ToolsStarTaskSettlementConfigV2ApiService
+    public function toolsStdSettingTemplateGetV30Api(): \Oceanengine\Api\ToolsStdSettingTemplateGetV30ApiService
     {
-        return $this->getService('ToolsStarTaskSettlementConfigV2Api', \Oceanengine\Api\ToolsStarTaskSettlementConfigV2ApiService::class);
-    }
-
-    public function toolsStarTaskTitleTopicGetV2Api(): \Oceanengine\Api\ToolsStarTaskTitleTopicGetV2ApiService
-    {
-        return $this->getService('ToolsStarTaskTitleTopicGetV2Api', \Oceanengine\Api\ToolsStarTaskTitleTopicGetV2ApiService::class);
+        return $this->getService('ToolsStdSettingTemplateGetV30Api', \Oceanengine\Api\ToolsStdSettingTemplateGetV30ApiService::class);
     }
 
     public function toolsSuggestBudgetGetV30Api(): \Oceanengine\Api\ToolsSuggestBudgetGetV30ApiService
@@ -6290,31 +6055,6 @@ class Client
     public function toolsWechatGameListV30Api(): \Oceanengine\Api\ToolsWechatGameListV30ApiService
     {
         return $this->getService('ToolsWechatGameListV30Api', \Oceanengine\Api\ToolsWechatGameListV30ApiService::class);
-    }
-
-    public function ubaToolAdCreateCreateV10Api(): \Oceanengine\Api\UbaToolAdCreateCreateV10ApiService
-    {
-        return $this->getService('UbaToolAdCreateCreateV10Api', \Oceanengine\Api\UbaToolAdCreateCreateV10ApiService::class);
-    }
-
-    public function ubaToolMidAdListV10Api(): \Oceanengine\Api\UbaToolMidAdListV10ApiService
-    {
-        return $this->getService('UbaToolMidAdListV10Api', \Oceanengine\Api\UbaToolMidAdListV10ApiService::class);
-    }
-
-    public function ubaToolPredUpdateV10Api(): \Oceanengine\Api\UbaToolPredUpdateV10ApiService
-    {
-        return $this->getService('UbaToolPredUpdateV10Api', \Oceanengine\Api\UbaToolPredUpdateV10ApiService::class);
-    }
-
-    public function ubaToolRitUpdateV10Api(): \Oceanengine\Api\UbaToolRitUpdateV10ApiService
-    {
-        return $this->getService('UbaToolRitUpdateV10Api', \Oceanengine\Api\UbaToolRitUpdateV10ApiService::class);
-    }
-
-    public function ubaToolStopUpdateV10Api(): \Oceanengine\Api\UbaToolStopUpdateV10ApiService
-    {
-        return $this->getService('UbaToolStopUpdateV10Api', \Oceanengine\Api\UbaToolStopUpdateV10ApiService::class);
     }
 
     public function uniProjectAwemeAuthorizedGetV30Api(): \Oceanengine\Api\UniProjectAwemeAuthorizedGetV30ApiService

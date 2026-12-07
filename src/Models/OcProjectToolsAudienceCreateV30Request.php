@@ -25,6 +25,17 @@ class OcProjectToolsAudienceCreateV30Request implements \JsonSerializable
     protected ?array $audienceType = null;
 
     /**
+     * 调控任务预算，单位元。budget_mode=BUDGET_MODE_SET 时必填，最多两位小数，至少100元，不超过项目预算；项目/账户不限预算时上限999999元，且不低于最终调控出价及深度转化出价。不限模式忽略此金额。
+     * @var float
+     */
+    protected ?float $budget = null;
+
+    /**
+     * @var \Oceanengine\Models\OcProjectToolsAudienceCreateV30BudgetMode
+     */
+    protected ?string $budgetMode = null;
+
+    /**
      * @var \Oceanengine\Models\OcProjectToolsAudienceCreateV30RequestDeliverySetting
      */
     protected ?\Oceanengine\Models\OcProjectToolsAudienceCreateV30RequestDeliverySetting $deliverySetting = null;
@@ -108,6 +119,44 @@ class OcProjectToolsAudienceCreateV30Request implements \JsonSerializable
     public function setAudienceType(?array $audienceType): self
     {
         $this->audienceType = $audienceType;
+        return $this;
+    }
+
+    /**
+     * 调控任务预算，单位元。budget_mode=BUDGET_MODE_SET 时必填，最多两位小数，至少100元，不超过项目预算；项目/账户不限预算时上限999999元，且不低于最终调控出价及深度转化出价。不限模式忽略此金额。
+     * @return float
+     */
+    public function getBudget(): ?float
+    {
+        return $this->budget;
+    }
+
+    /**
+     * 调控任务预算，单位元。budget_mode=BUDGET_MODE_SET 时必填，最多两位小数，至少100元，不超过项目预算；项目/账户不限预算时上限999999元，且不低于最终调控出价及深度转化出价。不限模式忽略此金额。
+     * @param float $budget
+     * @return self
+     */
+    public function setBudget(?float $budget): self
+    {
+        $this->budget = $budget;
+        return $this;
+    }
+
+    /**
+     * @return \Oceanengine\Models\OcProjectToolsAudienceCreateV30BudgetMode
+     */
+    public function getBudgetMode(): ?string
+    {
+        return $this->budgetMode;
+    }
+
+    /**
+     * @param \Oceanengine\Models\OcProjectToolsAudienceCreateV30BudgetMode $budgetMode
+     * @return self
+     */
+    public function setBudgetMode(?string $budgetMode): self
+    {
+        $this->budgetMode = $budgetMode;
         return $this;
     }
 
@@ -221,6 +270,12 @@ class OcProjectToolsAudienceCreateV30Request implements \JsonSerializable
         if ($this->audienceType !== null) {
             $result['audience_type'] = $this->audienceType;
         }
+        if ($this->budget !== null) {
+            $result['budget'] = $this->budget;
+        }
+        if ($this->budgetMode !== null) {
+            $result['budget_mode'] = $this->budgetMode;
+        }
         if ($this->deliverySetting !== null) {
             $result['delivery_setting'] = $this->deliverySetting;
         }
@@ -250,6 +305,12 @@ class OcProjectToolsAudienceCreateV30Request implements \JsonSerializable
         }
         if (($v = $data['audience_type'] ?? null) !== null && is_array($v)) {
             $obj->audienceType = $v;
+        }
+        if (($v = $data['budget'] ?? null) !== null) {
+            $obj->budget = (float) $v;
+        }
+        if (($v = $data['budget_mode'] ?? null) !== null) {
+            $obj->budgetMode = (string) $v;
         }
         if (($v = $data['delivery_setting'] ?? null) !== null && is_array($v)) {
             $obj->deliverySetting = \Oceanengine\Models\OcProjectToolsAudienceCreateV30RequestDeliverySetting::fromArray($v);

@@ -19,13 +19,18 @@ class StarDemandCreateAssignV2RequestOrderItemInfoAuthorListInner implements \Js
     protected ?int $cnt = null;
 
     /**
+     * @var \Oceanengine\Models\StarDemandCreateAssignV2RequestOrderItemInfoAuthorListInnerMktApiAuthorOrderCustomizedItem
+     */
+    protected ?\Oceanengine\Models\StarDemandCreateAssignV2RequestOrderItemInfoAuthorListInnerMktApiAuthorOrderCustomizedItem $mktApiAuthorOrderCustomizedItem = null;
+
+    /**
      * 任务时长，直播任务使用
      * @var int
      */
     protected ?int $orderTimeSpan = null;
 
     /**
-     * 任务类型枚举  [video_type]仅限以下 (1)：1-20s视频； (2)：21-60s视频； (71)：60s+视频
+     * 任务类型枚举：1=1-20s视频；2=21-60s视频；71=60s以上视频；130=抖音图文
      * @var int
      */
     protected ?int $videoType = null;
@@ -71,6 +76,24 @@ class StarDemandCreateAssignV2RequestOrderItemInfoAuthorListInner implements \Js
     }
 
     /**
+     * @return \Oceanengine\Models\StarDemandCreateAssignV2RequestOrderItemInfoAuthorListInnerMktApiAuthorOrderCustomizedItem
+     */
+    public function getMktApiAuthorOrderCustomizedItem(): ?\Oceanengine\Models\StarDemandCreateAssignV2RequestOrderItemInfoAuthorListInnerMktApiAuthorOrderCustomizedItem
+    {
+        return $this->mktApiAuthorOrderCustomizedItem;
+    }
+
+    /**
+     * @param \Oceanengine\Models\StarDemandCreateAssignV2RequestOrderItemInfoAuthorListInnerMktApiAuthorOrderCustomizedItem $mktApiAuthorOrderCustomizedItem
+     * @return self
+     */
+    public function setMktApiAuthorOrderCustomizedItem(?\Oceanengine\Models\StarDemandCreateAssignV2RequestOrderItemInfoAuthorListInnerMktApiAuthorOrderCustomizedItem $mktApiAuthorOrderCustomizedItem): self
+    {
+        $this->mktApiAuthorOrderCustomizedItem = $mktApiAuthorOrderCustomizedItem;
+        return $this;
+    }
+
+    /**
      * 任务时长，直播任务使用
      * @return int
      */
@@ -91,7 +114,7 @@ class StarDemandCreateAssignV2RequestOrderItemInfoAuthorListInner implements \Js
     }
 
     /**
-     * 任务类型枚举  [video_type]仅限以下 (1)：1-20s视频； (2)：21-60s视频； (71)：60s+视频
+     * 任务类型枚举：1=1-20s视频；2=21-60s视频；71=60s以上视频；130=抖音图文
      * @return int
      */
     public function getVideoType(): ?int
@@ -100,7 +123,7 @@ class StarDemandCreateAssignV2RequestOrderItemInfoAuthorListInner implements \Js
     }
 
     /**
-     * 任务类型枚举  [video_type]仅限以下 (1)：1-20s视频； (2)：21-60s视频； (71)：60s+视频
+     * 任务类型枚举：1=1-20s视频；2=21-60s视频；71=60s以上视频；130=抖音图文
      * @param int $videoType
      * @return self
      */
@@ -123,6 +146,9 @@ class StarDemandCreateAssignV2RequestOrderItemInfoAuthorListInner implements \Js
         if ($this->cnt !== null) {
             $result['cnt'] = $this->cnt;
         }
+        if ($this->mktApiAuthorOrderCustomizedItem !== null) {
+            $result['mkt_api_author_order_customized_item'] = $this->mktApiAuthorOrderCustomizedItem;
+        }
         if ($this->orderTimeSpan !== null) {
             $result['order_time_span'] = $this->orderTimeSpan;
         }
@@ -140,6 +166,9 @@ class StarDemandCreateAssignV2RequestOrderItemInfoAuthorListInner implements \Js
         }
         if (($v = $data['cnt'] ?? null) !== null) {
             $obj->cnt = (int) $v;
+        }
+        if (($v = $data['mkt_api_author_order_customized_item'] ?? null) !== null && is_array($v)) {
+            $obj->mktApiAuthorOrderCustomizedItem = \Oceanengine\Models\StarDemandCreateAssignV2RequestOrderItemInfoAuthorListInnerMktApiAuthorOrderCustomizedItem::fromArray($v);
         }
         if (($v = $data['order_time_span'] ?? null) !== null) {
             $obj->orderTimeSpan = (int) $v;

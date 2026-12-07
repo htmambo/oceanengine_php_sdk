@@ -213,6 +213,11 @@ class ProjectCreateV30RequestAudience implements \JsonSerializable
     protected ?array $platform = null;
 
     /**
+     * @var \Oceanengine\Models\ProjectCreateV30AudienceReactivationSwitch
+     */
+    protected ?string $reactivationSwitch = null;
+
+    /**
      * @var \Oceanengine\Models\ProjectCreateV30AudienceRegionRecommend
      */
     protected ?string $regionRecommend = null;
@@ -989,6 +994,24 @@ class ProjectCreateV30RequestAudience implements \JsonSerializable
     }
 
     /**
+     * @return \Oceanengine\Models\ProjectCreateV30AudienceReactivationSwitch
+     */
+    public function getReactivationSwitch(): ?string
+    {
+        return $this->reactivationSwitch;
+    }
+
+    /**
+     * @param \Oceanengine\Models\ProjectCreateV30AudienceReactivationSwitch $reactivationSwitch
+     * @return self
+     */
+    public function setReactivationSwitch(?string $reactivationSwitch): self
+    {
+        $this->reactivationSwitch = $reactivationSwitch;
+        return $this;
+    }
+
+    /**
      * @return \Oceanengine\Models\ProjectCreateV30AudienceRegionRecommend
      */
     public function getRegionRecommend(): ?string
@@ -1246,6 +1269,9 @@ class ProjectCreateV30RequestAudience implements \JsonSerializable
         if ($this->platform !== null) {
             $result['platform'] = $this->platform;
         }
+        if ($this->reactivationSwitch !== null) {
+            $result['reactivation_switch'] = $this->reactivationSwitch;
+        }
         if ($this->regionRecommend !== null) {
             $result['region_recommend'] = $this->regionRecommend;
         }
@@ -1395,6 +1421,9 @@ class ProjectCreateV30RequestAudience implements \JsonSerializable
         }
         if (($v = $data['platform'] ?? null) !== null && is_array($v)) {
             $obj->platform = $v;
+        }
+        if (($v = $data['reactivation_switch'] ?? null) !== null) {
+            $obj->reactivationSwitch = (string) $v;
         }
         if (($v = $data['region_recommend'] ?? null) !== null) {
             $obj->regionRecommend = (string) $v;

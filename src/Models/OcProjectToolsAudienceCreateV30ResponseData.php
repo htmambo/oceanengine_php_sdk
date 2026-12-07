@@ -7,16 +7,19 @@ namespace Oceanengine\Models;
 class OcProjectToolsAudienceCreateV30ResponseData implements \JsonSerializable
 {
     /**
+     * 定向调控任务名称
      * @var string
      */
     protected ?string $name = null;
 
     /**
+     * 定向调控任务ID
      * @var int
      */
     protected ?int $scheduleId = null;
 
     /**
+     * 定向调控任务名称
      * @return string
      */
     public function getName(): ?string
@@ -25,6 +28,7 @@ class OcProjectToolsAudienceCreateV30ResponseData implements \JsonSerializable
     }
 
     /**
+     * 定向调控任务名称
      * @param string $name
      * @return self
      */
@@ -35,6 +39,7 @@ class OcProjectToolsAudienceCreateV30ResponseData implements \JsonSerializable
     }
 
     /**
+     * 定向调控任务ID
      * @return int
      */
     public function getScheduleId(): ?int
@@ -43,6 +48,7 @@ class OcProjectToolsAudienceCreateV30ResponseData implements \JsonSerializable
     }
 
     /**
+     * 定向调控任务ID
      * @param int $scheduleId
      * @return self
      */

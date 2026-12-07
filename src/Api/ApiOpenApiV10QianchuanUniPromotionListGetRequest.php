@@ -16,14 +16,14 @@ class ApiOpenApiV10QianchuanUniPromotionListGetRequest
     private \Oceanengine\ApiClient $apiClient;
 
     private ?int $advertiserId = null;
+    private ?string $marketingGoal = null;
     private ?string $startTime = null;
     private ?string $endTime = null;
-    private ?string $marketingGoal = null;
-    private ?array $fields = null;
     /** @var \Oceanengine\Models\QianchuanUniPromotionListV10Filtering 过滤器 */
     private ?\Oceanengine\Models\QianchuanUniPromotionListV10Filtering $filtering = null;
     /** @var bool 是否获取成本保障信息 */
     private ?bool $needCompensateInfo = null;
+    private ?array $fields = null;
     private ?string $orderType = null;
     private ?string $orderField = null;
     private ?int $page = null;
@@ -48,6 +48,12 @@ class ApiOpenApiV10QianchuanUniPromotionListGetRequest
         return $this;
     }
 
+    public function marketingGoal(string $marketingGoal): self
+    {
+        $this->marketingGoal = $marketingGoal;
+        return $this;
+    }
+
     public function startTime(string $startTime): self
     {
         $this->startTime = $startTime;
@@ -57,18 +63,6 @@ class ApiOpenApiV10QianchuanUniPromotionListGetRequest
     public function endTime(string $endTime): self
     {
         $this->endTime = $endTime;
-        return $this;
-    }
-
-    public function marketingGoal(string $marketingGoal): self
-    {
-        $this->marketingGoal = $marketingGoal;
-        return $this;
-    }
-
-    public function fields(array $fields): self
-    {
-        $this->fields = $fields;
         return $this;
     }
 
@@ -87,6 +81,12 @@ class ApiOpenApiV10QianchuanUniPromotionListGetRequest
     public function needCompensateInfo(bool $needCompensateInfo): self
     {
         $this->needCompensateInfo = $needCompensateInfo;
+        return $this;
+    }
+
+    public function fields(array $fields): self
+    {
+        $this->fields = $fields;
         return $this;
     }
 
@@ -150,25 +150,20 @@ class ApiOpenApiV10QianchuanUniPromotionListGetRequest
         if ($this->advertiserId === null) {
             throw new \InvalidArgumentException('advertiserId is required and must be specified');
         }
-        if ($this->startTime === null) {
-            throw new \InvalidArgumentException('startTime is required and must be specified');
-        }
-        if ($this->endTime === null) {
-            throw new \InvalidArgumentException('endTime is required and must be specified');
-        }
         if ($this->marketingGoal === null) {
             throw new \InvalidArgumentException('marketingGoal is required and must be specified');
-        }
-        if ($this->fields === null) {
-            throw new \InvalidArgumentException('fields is required and must be specified');
         }
         $queryParams = [];
         $formParams = [];
         $files = [];
         $headers = [];
         $queryParams['advertiser_id'] = $this->advertiserId;
-        $queryParams['start_time'] = $this->startTime;
-        $queryParams['end_time'] = $this->endTime;
+        if ($this->startTime !== null) {
+            $queryParams['start_time'] = $this->startTime;
+        }
+        if ($this->endTime !== null) {
+            $queryParams['end_time'] = $this->endTime;
+        }
         $queryParams['marketing_goal'] = $this->marketingGoal;
         if ($this->filtering !== null) {
             $__encoded0 = json_encode($this->filtering);
@@ -180,7 +175,9 @@ class ApiOpenApiV10QianchuanUniPromotionListGetRequest
         if ($this->needCompensateInfo !== null) {
             $queryParams['need_compensate_info'] = $this->needCompensateInfo;
         }
-        $queryParams['fields'] = $this->fields;
+        if ($this->fields !== null) {
+            $queryParams['fields'] = $this->fields;
+        }
         if ($this->orderType !== null) {
             $queryParams['order_type'] = $this->orderType;
         }

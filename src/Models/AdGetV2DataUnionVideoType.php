@@ -6,14 +6,14 @@ namespace Oceanengine\Models;
 
 final class AdGetV2DataUnionVideoType
 {
+    public const SPLASH_VIDEO_AdGetV2DataUnionVideoType = 'SPLASH_VIDEO';
     public const ORIGINAL_VIDEO_AdGetV2DataUnionVideoType = 'ORIGINAL_VIDEO';
     public const REWARDED_VIDEO_AdGetV2DataUnionVideoType = 'REWARDED_VIDEO';
-    public const SPLASH_VIDEO_AdGetV2DataUnionVideoType = 'SPLASH_VIDEO';
 
     public const ALLOWED_VALUES = [
+        self::SPLASH_VIDEO_AdGetV2DataUnionVideoType,
         self::ORIGINAL_VIDEO_AdGetV2DataUnionVideoType,
         self::REWARDED_VIDEO_AdGetV2DataUnionVideoType,
-        self::SPLASH_VIDEO_AdGetV2DataUnionVideoType,
     ];
 
     public static function isValid(string $value): bool

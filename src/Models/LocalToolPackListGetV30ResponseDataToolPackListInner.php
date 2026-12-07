@@ -13,12 +13,6 @@ class LocalToolPackListGetV30ResponseDataToolPackListInner implements \JsonSeria
     protected ?bool $enable = null;
 
     /**
-     * 是否支持智能优选
-     * @var bool
-     */
-    protected ?bool $enableIntelligentSelection = null;
-
-    /**
      * 留资组件组id
      * @var int
      */
@@ -53,26 +47,6 @@ class LocalToolPackListGetV30ResponseDataToolPackListInner implements \JsonSeria
     public function setEnable(?bool $enable): self
     {
         $this->enable = $enable;
-        return $this;
-    }
-
-    /**
-     * 是否支持智能优选
-     * @return bool
-     */
-    public function getEnableIntelligentSelection(): ?bool
-    {
-        return $this->enableIntelligentSelection;
-    }
-
-    /**
-     * 是否支持智能优选
-     * @param bool $enableIntelligentSelection
-     * @return self
-     */
-    public function setEnableIntelligentSelection(?bool $enableIntelligentSelection): self
-    {
-        $this->enableIntelligentSelection = $enableIntelligentSelection;
         return $this;
     }
 
@@ -146,9 +120,6 @@ class LocalToolPackListGetV30ResponseDataToolPackListInner implements \JsonSeria
         if ($this->enable !== null) {
             $result['enable'] = $this->enable;
         }
-        if ($this->enableIntelligentSelection !== null) {
-            $result['enable_intelligent_selection'] = $this->enableIntelligentSelection;
-        }
         if ($this->toolPackId !== null) {
             $result['tool_pack_id'] = $this->toolPackId;
         }
@@ -166,9 +137,6 @@ class LocalToolPackListGetV30ResponseDataToolPackListInner implements \JsonSeria
         $obj = new self();
         if (($v = $data['enable'] ?? null) !== null) {
             $obj->enable = (bool) $v;
-        }
-        if (($v = $data['enable_intelligent_selection'] ?? null) !== null) {
-            $obj->enableIntelligentSelection = (bool) $v;
         }
         if (($v = $data['tool_pack_id'] ?? null) !== null) {
             $obj->toolPackId = (int) $v;

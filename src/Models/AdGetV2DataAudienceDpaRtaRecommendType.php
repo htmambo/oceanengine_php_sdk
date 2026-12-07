@@ -6,12 +6,12 @@ namespace Oceanengine\Models;
 
 final class AdGetV2DataAudienceDpaRtaRecommendType
 {
-    public const MORE_AdGetV2DataAudienceDpaRtaRecommendType = 'MORE';
     public const ONLY_AdGetV2DataAudienceDpaRtaRecommendType = 'ONLY';
+    public const MORE_AdGetV2DataAudienceDpaRtaRecommendType = 'MORE';
 
     public const ALLOWED_VALUES = [
-        self::MORE_AdGetV2DataAudienceDpaRtaRecommendType,
         self::ONLY_AdGetV2DataAudienceDpaRtaRecommendType,
+        self::MORE_AdGetV2DataAudienceDpaRtaRecommendType,
     ];
 
     public static function isValid(string $value): bool

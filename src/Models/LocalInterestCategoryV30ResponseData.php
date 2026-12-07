@@ -7,11 +7,13 @@ namespace Oceanengine\Models;
 class LocalInterestCategoryV30ResponseData implements \JsonSerializable
 {
     /**
+     * 兴趣类目列表
      * @var \Oceanengine\Models\LocalInterestCategoryV30ResponseDataCategoryInner[]
      */
     protected ?array $category = null;
 
     /**
+     * 兴趣类目列表
      * @return \Oceanengine\Models\LocalInterestCategoryV30ResponseDataCategoryInner[]
      */
     public function getCategory(): ?array
@@ -20,6 +22,7 @@ class LocalInterestCategoryV30ResponseData implements \JsonSerializable
     }
 
     /**
+     * 兴趣类目列表
      * @param \Oceanengine\Models\LocalInterestCategoryV30ResponseDataCategoryInner[] $category
      * @return self
      */

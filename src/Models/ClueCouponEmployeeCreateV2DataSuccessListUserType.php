@@ -6,12 +6,12 @@ namespace Oceanengine\Models;
 
 final class ClueCouponEmployeeCreateV2DataSuccessListUserType
 {
-    public const TOUTIAO_ClueCouponEmployeeCreateV2DataSuccessListUserType = 'TOUTIAO';
     public const DOUYIN_ClueCouponEmployeeCreateV2DataSuccessListUserType = 'DOUYIN';
+    public const TOUTIAO_ClueCouponEmployeeCreateV2DataSuccessListUserType = 'TOUTIAO';
 
     public const ALLOWED_VALUES = [
-        self::TOUTIAO_ClueCouponEmployeeCreateV2DataSuccessListUserType,
         self::DOUYIN_ClueCouponEmployeeCreateV2DataSuccessListUserType,
+        self::TOUTIAO_ClueCouponEmployeeCreateV2DataSuccessListUserType,
     ];
 
     public static function isValid(string $value): bool

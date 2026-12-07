@@ -6,12 +6,12 @@ namespace Oceanengine\Models;
 
 final class DpaAssetsDetailReadV2DataListSource
 {
-    public const MANUAL_DpaAssetsDetailReadV2DataListSource = 'MANUAL';
     public const AUTO_DpaAssetsDetailReadV2DataListSource = 'AUTO';
+    public const MANUAL_DpaAssetsDetailReadV2DataListSource = 'MANUAL';
 
     public const ALLOWED_VALUES = [
-        self::MANUAL_DpaAssetsDetailReadV2DataListSource,
         self::AUTO_DpaAssetsDetailReadV2DataListSource,
+        self::MANUAL_DpaAssetsDetailReadV2DataListSource,
     ];
 
     public static function isValid(string $value): bool

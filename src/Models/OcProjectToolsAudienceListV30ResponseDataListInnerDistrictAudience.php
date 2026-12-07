@@ -29,6 +29,7 @@ class OcProjectToolsAudienceListV30ResponseDataListInnerDistrictAudience impleme
     protected ?string $locationType = null;
 
     /**
+     * 地域版本
      * @var string
      */
     protected ?string $regionVersion = null;
@@ -110,6 +111,7 @@ class OcProjectToolsAudienceListV30ResponseDataListInnerDistrictAudience impleme
     }
 
     /**
+     * 地域版本
      * @return string
      */
     public function getRegionVersion(): ?string
@@ -118,6 +120,7 @@ class OcProjectToolsAudienceListV30ResponseDataListInnerDistrictAudience impleme
     }
 
     /**
+     * 地域版本
      * @param string $regionVersion
      * @return self
      */

@@ -6,14 +6,14 @@ namespace Oceanengine\Models;
 
 final class ReportAdvertiserGetV2DataListRealRecallMatchType
 {
-    public const EXTENSIVE_ReportAdvertiserGetV2DataListRealRecallMatchType = 'EXTENSIVE';
-    public const PRECISION_ReportAdvertiserGetV2DataListRealRecallMatchType = 'PRECISION';
     public const PHRASE_ReportAdvertiserGetV2DataListRealRecallMatchType = 'PHRASE';
+    public const PRECISION_ReportAdvertiserGetV2DataListRealRecallMatchType = 'PRECISION';
+    public const EXTENSIVE_ReportAdvertiserGetV2DataListRealRecallMatchType = 'EXTENSIVE';
 
     public const ALLOWED_VALUES = [
-        self::EXTENSIVE_ReportAdvertiserGetV2DataListRealRecallMatchType,
-        self::PRECISION_ReportAdvertiserGetV2DataListRealRecallMatchType,
         self::PHRASE_ReportAdvertiserGetV2DataListRealRecallMatchType,
+        self::PRECISION_ReportAdvertiserGetV2DataListRealRecallMatchType,
+        self::EXTENSIVE_ReportAdvertiserGetV2DataListRealRecallMatchType,
     ];
 
     public static function isValid(string $value): bool

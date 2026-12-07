@@ -6,12 +6,12 @@ namespace Oceanengine\Models;
 
 final class CampaignGetV2DataListDedicateType
 {
-    public const UNSET_CampaignGetV2DataListDedicateType = 'UNSET';
     public const DEDICATED_CampaignGetV2DataListDedicateType = 'DEDICATED';
+    public const UNSET_CampaignGetV2DataListDedicateType = 'UNSET';
 
     public const ALLOWED_VALUES = [
-        self::UNSET_CampaignGetV2DataListDedicateType,
         self::DEDICATED_CampaignGetV2DataListDedicateType,
+        self::UNSET_CampaignGetV2DataListDedicateType,
     ];
 
     public static function isValid(string $value): bool

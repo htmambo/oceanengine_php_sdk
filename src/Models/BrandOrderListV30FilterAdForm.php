@@ -15,7 +15,9 @@ final class BrandOrderListV30FilterAdForm
     public const FEEDSLIVE_BrandOrderListV30FilterAdForm = 'FEEDSLIVE';
     public const FEEDSLIVE_AD_BrandOrderListV30FilterAdForm = 'FEEDSLIVE_AD';
     public const FEEDSLIVE_SERVICE_BrandOrderListV30FilterAdForm = 'FEEDSLIVE_SERVICE';
+    public const FIRSTLIVE_BrandOrderListV30FilterAdForm = 'FIRSTLIVE';
     public const LITE_FEED_BrandOrderListV30FilterAdForm = 'LITE_FEED';
+    public const MINI_DRAMA_MID_ROLL_BrandOrderListV30FilterAdForm = 'MINI_DRAMA_MID_ROLL';
     public const NEW_PLANT_GRASS_BrandOrderListV30FilterAdForm = 'NEW_PLANT_GRASS';
     public const SEARCH_BrandOrderListV30FilterAdForm = 'SEARCH';
     public const SPLASH_BrandOrderListV30FilterAdForm = 'SPLASH';
@@ -32,7 +34,9 @@ final class BrandOrderListV30FilterAdForm
         self::FEEDSLIVE_BrandOrderListV30FilterAdForm,
         self::FEEDSLIVE_AD_BrandOrderListV30FilterAdForm,
         self::FEEDSLIVE_SERVICE_BrandOrderListV30FilterAdForm,
+        self::FIRSTLIVE_BrandOrderListV30FilterAdForm,
         self::LITE_FEED_BrandOrderListV30FilterAdForm,
+        self::MINI_DRAMA_MID_ROLL_BrandOrderListV30FilterAdForm,
         self::NEW_PLANT_GRASS_BrandOrderListV30FilterAdForm,
         self::SEARCH_BrandOrderListV30FilterAdForm,
         self::SPLASH_BrandOrderListV30FilterAdForm,

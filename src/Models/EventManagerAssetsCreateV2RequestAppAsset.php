@@ -23,13 +23,13 @@ class EventManagerAssetsCreateV2RequestAppAsset implements \JsonSerializable
     protected ?string $appType = null;
 
     /**
-     * 应用下载链接，IOS、Android应用必填
+     * 应用下载链接，IOS、Android、Harmony应用必填
      * @var string
      */
     protected ?string $downloadUrl = null;
 
     /**
-     * 应用名称，长度限制为125，一个字符长度为1，IOS、Android应用必填
+     * 应用名称，长度限制为125，一个字符长度为1，IOS、Android、Harmony应用必填
      * @var string
      */
     protected ?string $name = null;
@@ -41,7 +41,7 @@ class EventManagerAssetsCreateV2RequestAppAsset implements \JsonSerializable
     protected ?string $packageId = null;
 
     /**
-     * 应用包名，长度限制为140，IOS、Android应用必填
+     * 应用包名，长度限制为140，IOS、Android、Harmony应用必填
      * @var string
      */
     protected ?string $packageName = null;
@@ -103,7 +103,7 @@ class EventManagerAssetsCreateV2RequestAppAsset implements \JsonSerializable
     }
 
     /**
-     * 应用下载链接，IOS、Android应用必填
+     * 应用下载链接，IOS、Android、Harmony应用必填
      * @return string
      */
     public function getDownloadUrl(): ?string
@@ -112,7 +112,7 @@ class EventManagerAssetsCreateV2RequestAppAsset implements \JsonSerializable
     }
 
     /**
-     * 应用下载链接，IOS、Android应用必填
+     * 应用下载链接，IOS、Android、Harmony应用必填
      * @param string $downloadUrl
      * @return self
      */
@@ -123,7 +123,7 @@ class EventManagerAssetsCreateV2RequestAppAsset implements \JsonSerializable
     }
 
     /**
-     * 应用名称，长度限制为125，一个字符长度为1，IOS、Android应用必填
+     * 应用名称，长度限制为125，一个字符长度为1，IOS、Android、Harmony应用必填
      * @return string
      */
     public function getName(): ?string
@@ -132,7 +132,7 @@ class EventManagerAssetsCreateV2RequestAppAsset implements \JsonSerializable
     }
 
     /**
-     * 应用名称，长度限制为125，一个字符长度为1，IOS、Android应用必填
+     * 应用名称，长度限制为125，一个字符长度为1，IOS、Android、Harmony应用必填
      * @param string $name
      * @return self
      */
@@ -163,7 +163,7 @@ class EventManagerAssetsCreateV2RequestAppAsset implements \JsonSerializable
     }
 
     /**
-     * 应用包名，长度限制为140，IOS、Android应用必填
+     * 应用包名，长度限制为140，IOS、Android、Harmony应用必填
      * @return string
      */
     public function getPackageName(): ?string
@@ -172,7 +172,7 @@ class EventManagerAssetsCreateV2RequestAppAsset implements \JsonSerializable
     }
 
     /**
-     * 应用包名，长度限制为140，IOS、Android应用必填
+     * 应用包名，长度限制为140，IOS、Android、Harmony应用必填
      * @param string $packageName
      * @return self
      */

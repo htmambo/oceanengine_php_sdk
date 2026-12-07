@@ -70,6 +70,7 @@ final class EventManagerDeepBidTypeGetV30DeepExternalAction
     public const AD_CONVERT_TYPE_INAPP_NEXT_DAY_OPEN_EventManagerDeepBidTypeGetV30DeepExternalAction = 'AD_CONVERT_TYPE_INAPP_NEXT_DAY_OPEN';
     public const AD_CONVERT_TYPE_INAPP_ROI_EventManagerDeepBidTypeGetV30DeepExternalAction = 'AD_CONVERT_TYPE_INAPP_ROI';
     public const AD_CONVERT_TYPE_INSTALL_FINISH_EventManagerDeepBidTypeGetV30DeepExternalAction = 'AD_CONVERT_TYPE_INSTALL_FINISH';
+    public const AD_CONVERT_TYPE_INSURANCE_PAY_EventManagerDeepBidTypeGetV30DeepExternalAction = 'AD_CONVERT_TYPE_INSURANCE_PAY';
     public const AD_CONVERT_TYPE_INTELLIGENT_SERVICE_OPEN_EventManagerDeepBidTypeGetV30DeepExternalAction = 'AD_CONVERT_TYPE_INTELLIGENT_SERVICE_OPEN';
     public const AD_CONVERT_TYPE_INTENTION_CLUE_EventManagerDeepBidTypeGetV30DeepExternalAction = 'AD_CONVERT_TYPE_INTENTION_CLUE';
     public const AD_CONVERT_TYPE_INTERACTION_EventManagerDeepBidTypeGetV30DeepExternalAction = 'AD_CONVERT_TYPE_INTERACTION';
@@ -103,6 +104,7 @@ final class EventManagerDeepBidTypeGetV30DeepExternalAction
     public const AD_CONVERT_TYPE_LTV_ROI_SEVEN_EventManagerDeepBidTypeGetV30DeepExternalAction = 'AD_CONVERT_TYPE_LTV_ROI_SEVEN';
     public const AD_CONVERT_TYPE_LTV_ROI_THIRTY_EventManagerDeepBidTypeGetV30DeepExternalAction = 'AD_CONVERT_TYPE_LTV_ROI_THIRTY';
     public const AD_CONVERT_TYPE_LT_ROI_EventManagerDeepBidTypeGetV30DeepExternalAction = 'AD_CONVERT_TYPE_LT_ROI';
+    public const AD_CONVERT_TYPE_LT_ROI_14_D_EventManagerDeepBidTypeGetV30DeepExternalAction = 'AD_CONVERT_TYPE_LT_ROI_14D';
     public const AD_CONVERT_TYPE_M2_SURRENDER_EventManagerDeepBidTypeGetV30DeepExternalAction = 'AD_CONVERT_TYPE_M2SURRENDER';
     public const AD_CONVERT_TYPE_MAP_SEARCH_EventManagerDeepBidTypeGetV30DeepExternalAction = 'AD_CONVERT_TYPE_MAP_SEARCH';
     public const AD_CONVERT_TYPE_MESSAGE_EventManagerDeepBidTypeGetV30DeepExternalAction = 'AD_CONVERT_TYPE_MESSAGE';
@@ -236,6 +238,7 @@ final class EventManagerDeepBidTypeGetV30DeepExternalAction
         self::AD_CONVERT_TYPE_INAPP_NEXT_DAY_OPEN_EventManagerDeepBidTypeGetV30DeepExternalAction,
         self::AD_CONVERT_TYPE_INAPP_ROI_EventManagerDeepBidTypeGetV30DeepExternalAction,
         self::AD_CONVERT_TYPE_INSTALL_FINISH_EventManagerDeepBidTypeGetV30DeepExternalAction,
+        self::AD_CONVERT_TYPE_INSURANCE_PAY_EventManagerDeepBidTypeGetV30DeepExternalAction,
         self::AD_CONVERT_TYPE_INTELLIGENT_SERVICE_OPEN_EventManagerDeepBidTypeGetV30DeepExternalAction,
         self::AD_CONVERT_TYPE_INTENTION_CLUE_EventManagerDeepBidTypeGetV30DeepExternalAction,
         self::AD_CONVERT_TYPE_INTERACTION_EventManagerDeepBidTypeGetV30DeepExternalAction,
@@ -269,6 +272,7 @@ final class EventManagerDeepBidTypeGetV30DeepExternalAction
         self::AD_CONVERT_TYPE_LTV_ROI_SEVEN_EventManagerDeepBidTypeGetV30DeepExternalAction,
         self::AD_CONVERT_TYPE_LTV_ROI_THIRTY_EventManagerDeepBidTypeGetV30DeepExternalAction,
         self::AD_CONVERT_TYPE_LT_ROI_EventManagerDeepBidTypeGetV30DeepExternalAction,
+        self::AD_CONVERT_TYPE_LT_ROI_14_D_EventManagerDeepBidTypeGetV30DeepExternalAction,
         self::AD_CONVERT_TYPE_M2_SURRENDER_EventManagerDeepBidTypeGetV30DeepExternalAction,
         self::AD_CONVERT_TYPE_MAP_SEARCH_EventManagerDeepBidTypeGetV30DeepExternalAction,
         self::AD_CONVERT_TYPE_MESSAGE_EventManagerDeepBidTypeGetV30DeepExternalAction,

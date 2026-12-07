@@ -7,41 +7,49 @@ namespace Oceanengine\Models;
 class OcProjectToolsAudienceListV30ResponseDataListInnerDeliverySetting implements \JsonSerializable
 {
     /**
+     * 调控转化出价
      * @var float
      */
     protected ?float $cpaBid = null;
 
     /**
+     * 转化出价调整比例
      * @var float
      */
     protected ?float $cpaBidRate = null;
 
     /**
+     * 调控深度转化出价
      * @var float
      */
     protected ?float $deepBid = null;
 
     /**
+     * 深度转化出价调整比例
      * @var float
      */
     protected ?float $deepBidRate = null;
 
     /**
+     * 调控首日ROI目标
      * @var float
      */
     protected ?float $firstRoiGoal = null;
 
     /**
+     * 首日ROI目标调整比例
      * @var float
      */
     protected ?float $firstRoiGoalRate = null;
 
     /**
+     * 调控ROI目标
      * @var float
      */
     protected ?float $roiGoal = null;
 
     /**
+     * ROI目标调整比例
      * @var float
      */
     protected ?float $roiGoalRate = null;
@@ -52,16 +60,19 @@ class OcProjectToolsAudienceListV30ResponseDataListInnerDeliverySetting implemen
     protected ?string $settingType = null;
 
     /**
+     * 调控7日ROI目标
      * @var float
      */
     protected ?float $sevenRoiGoal = null;
 
     /**
+     * 7日ROI目标调整比例
      * @var float
      */
     protected ?float $sevenRoiGoalRate = null;
 
     /**
+     * 调控转化出价
      * @return float
      */
     public function getCpaBid(): ?float
@@ -70,6 +81,7 @@ class OcProjectToolsAudienceListV30ResponseDataListInnerDeliverySetting implemen
     }
 
     /**
+     * 调控转化出价
      * @param float $cpaBid
      * @return self
      */
@@ -80,6 +92,7 @@ class OcProjectToolsAudienceListV30ResponseDataListInnerDeliverySetting implemen
     }
 
     /**
+     * 转化出价调整比例
      * @return float
      */
     public function getCpaBidRate(): ?float
@@ -88,6 +101,7 @@ class OcProjectToolsAudienceListV30ResponseDataListInnerDeliverySetting implemen
     }
 
     /**
+     * 转化出价调整比例
      * @param float $cpaBidRate
      * @return self
      */
@@ -98,6 +112,7 @@ class OcProjectToolsAudienceListV30ResponseDataListInnerDeliverySetting implemen
     }
 
     /**
+     * 调控深度转化出价
      * @return float
      */
     public function getDeepBid(): ?float
@@ -106,6 +121,7 @@ class OcProjectToolsAudienceListV30ResponseDataListInnerDeliverySetting implemen
     }
 
     /**
+     * 调控深度转化出价
      * @param float $deepBid
      * @return self
      */
@@ -116,6 +132,7 @@ class OcProjectToolsAudienceListV30ResponseDataListInnerDeliverySetting implemen
     }
 
     /**
+     * 深度转化出价调整比例
      * @return float
      */
     public function getDeepBidRate(): ?float
@@ -124,6 +141,7 @@ class OcProjectToolsAudienceListV30ResponseDataListInnerDeliverySetting implemen
     }
 
     /**
+     * 深度转化出价调整比例
      * @param float $deepBidRate
      * @return self
      */
@@ -134,6 +152,7 @@ class OcProjectToolsAudienceListV30ResponseDataListInnerDeliverySetting implemen
     }
 
     /**
+     * 调控首日ROI目标
      * @return float
      */
     public function getFirstRoiGoal(): ?float
@@ -142,6 +161,7 @@ class OcProjectToolsAudienceListV30ResponseDataListInnerDeliverySetting implemen
     }
 
     /**
+     * 调控首日ROI目标
      * @param float $firstRoiGoal
      * @return self
      */
@@ -152,6 +172,7 @@ class OcProjectToolsAudienceListV30ResponseDataListInnerDeliverySetting implemen
     }
 
     /**
+     * 首日ROI目标调整比例
      * @return float
      */
     public function getFirstRoiGoalRate(): ?float
@@ -160,6 +181,7 @@ class OcProjectToolsAudienceListV30ResponseDataListInnerDeliverySetting implemen
     }
 
     /**
+     * 首日ROI目标调整比例
      * @param float $firstRoiGoalRate
      * @return self
      */
@@ -170,6 +192,7 @@ class OcProjectToolsAudienceListV30ResponseDataListInnerDeliverySetting implemen
     }
 
     /**
+     * 调控ROI目标
      * @return float
      */
     public function getRoiGoal(): ?float
@@ -178,6 +201,7 @@ class OcProjectToolsAudienceListV30ResponseDataListInnerDeliverySetting implemen
     }
 
     /**
+     * 调控ROI目标
      * @param float $roiGoal
      * @return self
      */
@@ -188,6 +212,7 @@ class OcProjectToolsAudienceListV30ResponseDataListInnerDeliverySetting implemen
     }
 
     /**
+     * ROI目标调整比例
      * @return float
      */
     public function getRoiGoalRate(): ?float
@@ -196,6 +221,7 @@ class OcProjectToolsAudienceListV30ResponseDataListInnerDeliverySetting implemen
     }
 
     /**
+     * ROI目标调整比例
      * @param float $roiGoalRate
      * @return self
      */
@@ -224,6 +250,7 @@ class OcProjectToolsAudienceListV30ResponseDataListInnerDeliverySetting implemen
     }
 
     /**
+     * 调控7日ROI目标
      * @return float
      */
     public function getSevenRoiGoal(): ?float
@@ -232,6 +259,7 @@ class OcProjectToolsAudienceListV30ResponseDataListInnerDeliverySetting implemen
     }
 
     /**
+     * 调控7日ROI目标
      * @param float $sevenRoiGoal
      * @return self
      */
@@ -242,6 +270,7 @@ class OcProjectToolsAudienceListV30ResponseDataListInnerDeliverySetting implemen
     }
 
     /**
+     * 7日ROI目标调整比例
      * @return float
      */
     public function getSevenRoiGoalRate(): ?float
@@ -250,6 +279,7 @@ class OcProjectToolsAudienceListV30ResponseDataListInnerDeliverySetting implemen
     }
 
     /**
+     * 7日ROI目标调整比例
      * @param float $sevenRoiGoalRate
      * @return self
      */

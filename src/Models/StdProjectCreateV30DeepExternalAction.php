@@ -107,6 +107,7 @@ final class StdProjectCreateV30DeepExternalAction
     public const AD_CONVERT_TYPE_LTV_ROI_SEVEN_StdProjectCreateV30DeepExternalAction = 'AD_CONVERT_TYPE_LTV_ROI_SEVEN';
     public const AD_CONVERT_TYPE_LTV_ROI_THIRTY_StdProjectCreateV30DeepExternalAction = 'AD_CONVERT_TYPE_LTV_ROI_THIRTY';
     public const AD_CONVERT_TYPE_LT_ROI_StdProjectCreateV30DeepExternalAction = 'AD_CONVERT_TYPE_LT_ROI';
+    public const AD_CONVERT_TYPE_LT_ROI_14_D_StdProjectCreateV30DeepExternalAction = 'AD_CONVERT_TYPE_LT_ROI_14D';
     public const AD_CONVERT_TYPE_M2_SURRENDER_StdProjectCreateV30DeepExternalAction = 'AD_CONVERT_TYPE_M2SURRENDER';
     public const AD_CONVERT_TYPE_MAP_SEARCH_StdProjectCreateV30DeepExternalAction = 'AD_CONVERT_TYPE_MAP_SEARCH';
     public const AD_CONVERT_TYPE_MESSAGE_StdProjectCreateV30DeepExternalAction = 'AD_CONVERT_TYPE_MESSAGE';
@@ -179,6 +180,7 @@ final class StdProjectCreateV30DeepExternalAction
     public const AD_CONVERT_TYPE_WECHAT_REGISTER_StdProjectCreateV30DeepExternalAction = 'AD_CONVERT_TYPE_WECHAT_REGISTER';
     public const AD_CONVERT_TYPE_WECHAT_WECOM_ADD_StdProjectCreateV30DeepExternalAction = 'AD_CONVERT_TYPE_WECHAT_WECOM_ADD';
     public const AD_CONVERT_TYPE_XPATH_StdProjectCreateV30DeepExternalAction = 'AD_CONVERT_TYPE_XPATH';
+    public const AD_CONVERT_TYPE_INSURANCE_PAY_StdProjectCreateV30DeepExternalAction = 'AD_CONVERT_TYPE_INSURANCE_PAY';
 
     public const ALLOWED_VALUES = [
         self::AD_CONVERT_ADD_TO_CART_StdProjectCreateV30DeepExternalAction,
@@ -282,6 +284,7 @@ final class StdProjectCreateV30DeepExternalAction
         self::AD_CONVERT_TYPE_LTV_ROI_SEVEN_StdProjectCreateV30DeepExternalAction,
         self::AD_CONVERT_TYPE_LTV_ROI_THIRTY_StdProjectCreateV30DeepExternalAction,
         self::AD_CONVERT_TYPE_LT_ROI_StdProjectCreateV30DeepExternalAction,
+        self::AD_CONVERT_TYPE_LT_ROI_14_D_StdProjectCreateV30DeepExternalAction,
         self::AD_CONVERT_TYPE_M2_SURRENDER_StdProjectCreateV30DeepExternalAction,
         self::AD_CONVERT_TYPE_MAP_SEARCH_StdProjectCreateV30DeepExternalAction,
         self::AD_CONVERT_TYPE_MESSAGE_StdProjectCreateV30DeepExternalAction,
@@ -354,6 +357,7 @@ final class StdProjectCreateV30DeepExternalAction
         self::AD_CONVERT_TYPE_WECHAT_REGISTER_StdProjectCreateV30DeepExternalAction,
         self::AD_CONVERT_TYPE_WECHAT_WECOM_ADD_StdProjectCreateV30DeepExternalAction,
         self::AD_CONVERT_TYPE_XPATH_StdProjectCreateV30DeepExternalAction,
+        self::AD_CONVERT_TYPE_INSURANCE_PAY_StdProjectCreateV30DeepExternalAction,
     ];
 
     public static function isValid(string $value): bool

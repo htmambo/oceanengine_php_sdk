@@ -25,6 +25,12 @@ class ClueCaUpdateV2Request implements \JsonSerializable
     protected ?string $name = null;
 
     /**
+     * 优先分配参数
+     * @var bool
+     */
+    protected ?bool $usePriorityOption = null;
+
+    /**
      * 客服user_id列表
      * @var string[]
      */
@@ -91,6 +97,26 @@ class ClueCaUpdateV2Request implements \JsonSerializable
     }
 
     /**
+     * 优先分配参数
+     * @return bool
+     */
+    public function getUsePriorityOption(): ?bool
+    {
+        return $this->usePriorityOption;
+    }
+
+    /**
+     * 优先分配参数
+     * @param bool $usePriorityOption
+     * @return self
+     */
+    public function setUsePriorityOption(?bool $usePriorityOption): self
+    {
+        $this->usePriorityOption = $usePriorityOption;
+        return $this;
+    }
+
+    /**
      * 客服user_id列表
      * @return string[]
      */
@@ -126,6 +152,9 @@ class ClueCaUpdateV2Request implements \JsonSerializable
         if ($this->name !== null) {
             $result['name'] = $this->name;
         }
+        if ($this->usePriorityOption !== null) {
+            $result['use_priority_option'] = $this->usePriorityOption;
+        }
         if ($this->userIds !== null) {
             $result['user_ids'] = $this->userIds;
         }
@@ -143,6 +172,9 @@ class ClueCaUpdateV2Request implements \JsonSerializable
         }
         if (($v = $data['name'] ?? null) !== null) {
             $obj->name = (string) $v;
+        }
+        if (($v = $data['use_priority_option'] ?? null) !== null) {
+            $obj->usePriorityOption = (bool) $v;
         }
         if (($v = $data['user_ids'] ?? null) !== null && is_array($v)) {
             $obj->userIds = $v;

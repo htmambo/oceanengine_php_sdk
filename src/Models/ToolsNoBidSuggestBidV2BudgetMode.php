@@ -6,14 +6,14 @@ namespace Oceanengine\Models;
 
 final class ToolsNoBidSuggestBidV2BudgetMode
 {
-    public const BUDGET_MODE_TOTAL_ToolsNoBidSuggestBidV2BudgetMode = 'BUDGET_MODE_TOTAL';
-    public const BUDGET_MODE_INFINITE_ToolsNoBidSuggestBidV2BudgetMode = 'BUDGET_MODE_INFINITE';
     public const BUDGET_MODE_DAY_ToolsNoBidSuggestBidV2BudgetMode = 'BUDGET_MODE_DAY';
+    public const BUDGET_MODE_INFINITE_ToolsNoBidSuggestBidV2BudgetMode = 'BUDGET_MODE_INFINITE';
+    public const BUDGET_MODE_TOTAL_ToolsNoBidSuggestBidV2BudgetMode = 'BUDGET_MODE_TOTAL';
 
     public const ALLOWED_VALUES = [
-        self::BUDGET_MODE_TOTAL_ToolsNoBidSuggestBidV2BudgetMode,
-        self::BUDGET_MODE_INFINITE_ToolsNoBidSuggestBidV2BudgetMode,
         self::BUDGET_MODE_DAY_ToolsNoBidSuggestBidV2BudgetMode,
+        self::BUDGET_MODE_INFINITE_ToolsNoBidSuggestBidV2BudgetMode,
+        self::BUDGET_MODE_TOTAL_ToolsNoBidSuggestBidV2BudgetMode,
     ];
 
     public static function isValid(string $value): bool

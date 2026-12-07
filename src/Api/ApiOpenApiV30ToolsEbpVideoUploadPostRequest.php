@@ -17,11 +17,14 @@ class ApiOpenApiV30ToolsEbpVideoUploadPostRequest
 
     private ?int $accountId = null;
     private ?string $accountType = null;
+    /** @var string[] 自定义标签 */
+    private ?array $customTagNames = null;
     /** @var string 素材的文件名，可自定义素材名，不传择默认取文件名，最长255个字符 注：若同一素材已进行上传，重新上传不会改名 */
     private ?string $fileName = null;
     /** @var bool 视频素材是否为AIGC生成 */
     private ?bool $isAigc = null;
-    private ?array $labels = null;
+    /** @var string[] 系统标签 */
+    private ?array $systemTagNames = null;
     private ?string $uploadType = null;
     /** @var \Oceanengine\FormFileInfo 视频文件 允许格式：mp4、mpeg、3gp、avi（10s超时限制） upload_type为UPLOAD_BY_File必填 */
     private ?\Oceanengine\FormFileInfo $videoFile = null;
@@ -53,6 +56,15 @@ class ApiOpenApiV30ToolsEbpVideoUploadPostRequest
     }
 
     /**
+     * 自定义标签
+     */
+    public function customTagNames(array $customTagNames): self
+    {
+        $this->customTagNames = $customTagNames;
+        return $this;
+    }
+
+    /**
      * 素材的文件名，可自定义素材名，不传择默认取文件名，最长255个字符 注：若同一素材已进行上传，重新上传不会改名
      */
     public function fileName(string $fileName): self
@@ -70,9 +82,12 @@ class ApiOpenApiV30ToolsEbpVideoUploadPostRequest
         return $this;
     }
 
-    public function labels(array $labels): self
+    /**
+     * 系统标签
+     */
+    public function systemTagNames(array $systemTagNames): self
     {
-        $this->labels = $labels;
+        $this->systemTagNames = $systemTagNames;
         return $this;
     }
 
@@ -138,14 +153,17 @@ class ApiOpenApiV30ToolsEbpVideoUploadPostRequest
         if ($this->accountType !== null) {
             $formParams['account_type'] = $this->accountType;
         }
+        if ($this->customTagNames !== null) {
+            $formParams['custom_tag_names'] = $this->customTagNames;
+        }
         if ($this->fileName !== null) {
             $formParams['file_name'] = $this->fileName;
         }
         if ($this->isAigc !== null) {
             $formParams['is_aigc'] = $this->isAigc;
         }
-        if ($this->labels !== null) {
-            $formParams['labels'] = $this->labels;
+        if ($this->systemTagNames !== null) {
+            $formParams['system_tag_names'] = $this->systemTagNames;
         }
         if ($this->uploadType !== null) {
             $formParams['upload_type'] = $this->uploadType;

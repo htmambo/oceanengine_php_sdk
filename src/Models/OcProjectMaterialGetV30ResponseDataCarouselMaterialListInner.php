@@ -23,6 +23,11 @@ class OcProjectMaterialGetV30ResponseDataCarouselMaterialListInner implements \J
     protected ?int $itemId = null;
 
     /**
+     * @var string
+     */
+    protected ?string $materialCreateTime = null;
+
+    /**
      * @var \Oceanengine\Models\OcProjectMaterialGetV30DataCarouselMaterialListMaterialStatusFrist
      */
     protected ?string $materialStatusFrist = null;
@@ -90,6 +95,24 @@ class OcProjectMaterialGetV30ResponseDataCarouselMaterialListInner implements \J
     public function setItemId(?int $itemId): self
     {
         $this->itemId = $itemId;
+        return $this;
+    }
+
+    /**
+     * @return string
+     */
+    public function getMaterialCreateTime(): ?string
+    {
+        return $this->materialCreateTime;
+    }
+
+    /**
+     * @param string $materialCreateTime
+     * @return self
+     */
+    public function setMaterialCreateTime(?string $materialCreateTime): self
+    {
+        $this->materialCreateTime = $materialCreateTime;
         return $this;
     }
 
@@ -163,6 +186,9 @@ class OcProjectMaterialGetV30ResponseDataCarouselMaterialListInner implements \J
         if ($this->itemId !== null) {
             $result['item_id'] = $this->itemId;
         }
+        if ($this->materialCreateTime !== null) {
+            $result['material_create_time'] = $this->materialCreateTime;
+        }
         if ($this->materialStatusFrist !== null) {
             $result['material_status_frist'] = $this->materialStatusFrist;
         }
@@ -186,6 +212,9 @@ class OcProjectMaterialGetV30ResponseDataCarouselMaterialListInner implements \J
         }
         if (($v = $data['item_id'] ?? null) !== null) {
             $obj->itemId = (int) $v;
+        }
+        if (($v = $data['material_create_time'] ?? null) !== null) {
+            $obj->materialCreateTime = (string) $v;
         }
         if (($v = $data['material_status_frist'] ?? null) !== null) {
             $obj->materialStatusFrist = (string) $v;

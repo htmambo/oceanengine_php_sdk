@@ -15,9 +15,10 @@ final class EventManagerDbtGetV30DataDeepBidType
     public const DEEP_BID_TYPE_RETENTION_DAYS_EventManagerDbtGetV30DataDeepBidType = 'DEEP_BID_TYPE_RETENTION_DAYS';
     public const FIRST_AND_SEVEN_PAY_ROI_EventManagerDbtGetV30DataDeepBidType = 'FIRST_AND_SEVEN_PAY_ROI';
     public const FORM_BID_EventManagerDbtGetV30DataDeepBidType = 'FORM_BID';
+    public const FOURTEEN_ROI_EventManagerDbtGetV30DataDeepBidType = 'FOURTEEN_ROI';
     public const IAAP_ROI_24_H_AND_7_D_EventManagerDbtGetV30DataDeepBidType = 'IAAP_ROI_24H_AND_7D';
     public const IAAP_SEVEN_ROI_COEFFICIENT_EventManagerDbtGetV30DataDeepBidType = 'IAAP_SEVEN_ROI_COEFFICIENT';
-    public const LAYER_ROI_EventManagerDbtGetV30DataDeepBidType = 'LAYER_ROI';
+    public const INSURANCE_PAY_ROI_EventManagerDbtGetV30DataDeepBidType = 'INSURANCE_PAY_ROI';
     public const LOAN_ROI_EventManagerDbtGetV30DataDeepBidType = 'LOAN_ROI';
     public const MIN_SECOND_STAGE_EventManagerDbtGetV30DataDeepBidType = 'MIN_SECOND_STAGE';
     public const NET_ORDER_EventManagerDbtGetV30DataDeepBidType = 'NET_ORDER';
@@ -45,9 +46,10 @@ final class EventManagerDbtGetV30DataDeepBidType
         self::DEEP_BID_TYPE_RETENTION_DAYS_EventManagerDbtGetV30DataDeepBidType,
         self::FIRST_AND_SEVEN_PAY_ROI_EventManagerDbtGetV30DataDeepBidType,
         self::FORM_BID_EventManagerDbtGetV30DataDeepBidType,
+        self::FOURTEEN_ROI_EventManagerDbtGetV30DataDeepBidType,
         self::IAAP_ROI_24_H_AND_7_D_EventManagerDbtGetV30DataDeepBidType,
         self::IAAP_SEVEN_ROI_COEFFICIENT_EventManagerDbtGetV30DataDeepBidType,
-        self::LAYER_ROI_EventManagerDbtGetV30DataDeepBidType,
+        self::INSURANCE_PAY_ROI_EventManagerDbtGetV30DataDeepBidType,
         self::LOAN_ROI_EventManagerDbtGetV30DataDeepBidType,
         self::MIN_SECOND_STAGE_EventManagerDbtGetV30DataDeepBidType,
         self::NET_ORDER_EventManagerDbtGetV30DataDeepBidType,

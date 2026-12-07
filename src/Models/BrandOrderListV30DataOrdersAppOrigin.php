@@ -7,11 +7,19 @@ namespace Oceanengine\Models;
 final class BrandOrderListV30DataOrdersAppOrigin
 {
     public const AWEME_BrandOrderListV30DataOrdersAppOrigin = 'AWEME';
+    public const AWEME_JINGXUAN_BrandOrderListV30DataOrdersAppOrigin = 'AWEME_JINGXUAN';
+    public const CROSS_APPS_BrandOrderListV30DataOrdersAppOrigin = 'CrossApps';
+    public const NOVEL_BrandOrderListV30DataOrdersAppOrigin = 'Novel';
+    public const SHORT_DRAMA_BrandOrderListV30DataOrdersAppOrigin = 'ShortDrama';
     public const TOUTIAO_BrandOrderListV30DataOrdersAppOrigin = 'TOUTIAO';
     public const XIGUA_BrandOrderListV30DataOrdersAppOrigin = 'XIGUA';
 
     public const ALLOWED_VALUES = [
         self::AWEME_BrandOrderListV30DataOrdersAppOrigin,
+        self::AWEME_JINGXUAN_BrandOrderListV30DataOrdersAppOrigin,
+        self::CROSS_APPS_BrandOrderListV30DataOrdersAppOrigin,
+        self::NOVEL_BrandOrderListV30DataOrdersAppOrigin,
+        self::SHORT_DRAMA_BrandOrderListV30DataOrdersAppOrigin,
         self::TOUTIAO_BrandOrderListV30DataOrdersAppOrigin,
         self::XIGUA_BrandOrderListV30DataOrdersAppOrigin,
     ];

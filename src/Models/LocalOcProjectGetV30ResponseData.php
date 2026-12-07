@@ -34,9 +34,9 @@ class LocalOcProjectGetV30ResponseData implements \JsonSerializable
 
     /**
      * 出价
-     * @var int
+     * @var string
      */
-    protected ?int $bid = null;
+    protected ?string $bid = null;
 
     /**
      * @var \Oceanengine\Models\LocalOcProjectGetV30DataBidType
@@ -45,9 +45,9 @@ class LocalOcProjectGetV30ResponseData implements \JsonSerializable
 
     /**
      * 项目预算
-     * @var int
+     * @var string
      */
-    protected ?int $budget = null;
+    protected ?string $budget = null;
 
     /**
      * @var \Oceanengine\Models\LocalOcProjectGetV30DataBudgetMode
@@ -77,10 +77,10 @@ class LocalOcProjectGetV30ResponseData implements \JsonSerializable
     protected ?string $deliveryPoiMode = null;
 
     /**
-     * 结束投放时间
-     * @var int
+     * 结束投放时间，格式yyyy-MM-dd
+     * @var string
      */
-    protected ?int $endTime = null;
+    protected ?string $endTime = null;
 
     /**
      * @var \Oceanengine\Models\LocalOcProjectGetV30DataExternalAction
@@ -110,10 +110,10 @@ class LocalOcProjectGetV30ResponseData implements \JsonSerializable
     protected ?string $marketingGoal = null;
 
     /**
-     * 推门店ID列表,需通过【根据多门店id查门店列表】接口查询门店列表。 delivery_poi_mode=Part时传入
+     * 多门店id；当投放多门店时返回，可通过【根据多门店id查门店列表】接口查询门店列表
      * @var int
      */
-    protected ?int $multiPoiIds = null;
+    protected ?int $multiPoiId = null;
 
     /**
      * 项目名
@@ -150,10 +150,10 @@ class LocalOcProjectGetV30ResponseData implements \JsonSerializable
     protected ?string $scheduleType = null;
 
     /**
-     * 开始投放时间
-     * @var int
+     * 开始投放时间，格式yyyy-MM-dd
+     * @var string
      */
-    protected ?int $startTime = null;
+    protected ?string $startTime = null;
 
     /**
      * 留资组件ID
@@ -260,19 +260,19 @@ class LocalOcProjectGetV30ResponseData implements \JsonSerializable
 
     /**
      * 出价
-     * @return int
+     * @return string
      */
-    public function getBid(): ?int
+    public function getBid(): ?string
     {
         return $this->bid;
     }
 
     /**
      * 出价
-     * @param int $bid
+     * @param string $bid
      * @return self
      */
-    public function setBid(?int $bid): self
+    public function setBid(?string $bid): self
     {
         $this->bid = $bid;
         return $this;
@@ -298,19 +298,19 @@ class LocalOcProjectGetV30ResponseData implements \JsonSerializable
 
     /**
      * 项目预算
-     * @return int
+     * @return string
      */
-    public function getBudget(): ?int
+    public function getBudget(): ?string
     {
         return $this->budget;
     }
 
     /**
      * 项目预算
-     * @param int $budget
+     * @param string $budget
      * @return self
      */
-    public function setBudget(?int $budget): self
+    public function setBudget(?string $budget): self
     {
         $this->budget = $budget;
         return $this;
@@ -411,20 +411,20 @@ class LocalOcProjectGetV30ResponseData implements \JsonSerializable
     }
 
     /**
-     * 结束投放时间
-     * @return int
+     * 结束投放时间，格式yyyy-MM-dd
+     * @return string
      */
-    public function getEndTime(): ?int
+    public function getEndTime(): ?string
     {
         return $this->endTime;
     }
 
     /**
-     * 结束投放时间
-     * @param int $endTime
+     * 结束投放时间，格式yyyy-MM-dd
+     * @param string $endTime
      * @return self
      */
-    public function setEndTime(?int $endTime): self
+    public function setEndTime(?string $endTime): self
     {
         $this->endTime = $endTime;
         return $this;
@@ -525,22 +525,22 @@ class LocalOcProjectGetV30ResponseData implements \JsonSerializable
     }
 
     /**
-     * 推门店ID列表,需通过【根据多门店id查门店列表】接口查询门店列表。 delivery_poi_mode=Part时传入
+     * 多门店id；当投放多门店时返回，可通过【根据多门店id查门店列表】接口查询门店列表
      * @return int
      */
-    public function getMultiPoiIds(): ?int
+    public function getMultiPoiId(): ?int
     {
-        return $this->multiPoiIds;
+        return $this->multiPoiId;
     }
 
     /**
-     * 推门店ID列表,需通过【根据多门店id查门店列表】接口查询门店列表。 delivery_poi_mode=Part时传入
-     * @param int $multiPoiIds
+     * 多门店id；当投放多门店时返回，可通过【根据多门店id查门店列表】接口查询门店列表
+     * @param int $multiPoiId
      * @return self
      */
-    public function setMultiPoiIds(?int $multiPoiIds): self
+    public function setMultiPoiId(?int $multiPoiId): self
     {
-        $this->multiPoiIds = $multiPoiIds;
+        $this->multiPoiId = $multiPoiId;
         return $this;
     }
 
@@ -661,20 +661,20 @@ class LocalOcProjectGetV30ResponseData implements \JsonSerializable
     }
 
     /**
-     * 开始投放时间
-     * @return int
+     * 开始投放时间，格式yyyy-MM-dd
+     * @return string
      */
-    public function getStartTime(): ?int
+    public function getStartTime(): ?string
     {
         return $this->startTime;
     }
 
     /**
-     * 开始投放时间
-     * @param int $startTime
+     * 开始投放时间，格式yyyy-MM-dd
+     * @param string $startTime
      * @return self
      */
-    public function setStartTime(?int $startTime): self
+    public function setStartTime(?string $startTime): self
     {
         $this->startTime = $startTime;
         return $this;
@@ -782,8 +782,8 @@ class LocalOcProjectGetV30ResponseData implements \JsonSerializable
         if ($this->marketingGoal !== null) {
             $result['marketing_goal'] = $this->marketingGoal;
         }
-        if ($this->multiPoiIds !== null) {
-            $result['multi_poi_ids'] = $this->multiPoiIds;
+        if ($this->multiPoiId !== null) {
+            $result['multi_poi_id'] = $this->multiPoiId;
         }
         if ($this->name !== null) {
             $result['name'] = $this->name;
@@ -834,13 +834,13 @@ class LocalOcProjectGetV30ResponseData implements \JsonSerializable
             $obj->awemeId = (int) $v;
         }
         if (($v = $data['bid'] ?? null) !== null) {
-            $obj->bid = (int) $v;
+            $obj->bid = (string) $v;
         }
         if (($v = $data['bid_type'] ?? null) !== null) {
             $obj->bidType = (string) $v;
         }
         if (($v = $data['budget'] ?? null) !== null) {
-            $obj->budget = (int) $v;
+            $obj->budget = (string) $v;
         }
         if (($v = $data['budget_mode'] ?? null) !== null) {
             $obj->budgetMode = (string) $v;
@@ -858,7 +858,7 @@ class LocalOcProjectGetV30ResponseData implements \JsonSerializable
             $obj->deliveryPoiMode = (string) $v;
         }
         if (($v = $data['end_time'] ?? null) !== null) {
-            $obj->endTime = (int) $v;
+            $obj->endTime = (string) $v;
         }
         if (($v = $data['external_action'] ?? null) !== null) {
             $obj->externalAction = (string) $v;
@@ -875,8 +875,8 @@ class LocalOcProjectGetV30ResponseData implements \JsonSerializable
         if (($v = $data['marketing_goal'] ?? null) !== null) {
             $obj->marketingGoal = (string) $v;
         }
-        if (($v = $data['multi_poi_ids'] ?? null) !== null) {
-            $obj->multiPoiIds = (int) $v;
+        if (($v = $data['multi_poi_id'] ?? null) !== null) {
+            $obj->multiPoiId = (int) $v;
         }
         if (($v = $data['name'] ?? null) !== null) {
             $obj->name = (string) $v;
@@ -897,7 +897,7 @@ class LocalOcProjectGetV30ResponseData implements \JsonSerializable
             $obj->scheduleType = (string) $v;
         }
         if (($v = $data['start_time'] ?? null) !== null) {
-            $obj->startTime = (int) $v;
+            $obj->startTime = (string) $v;
         }
         if (($v = $data['tool_pack_id'] ?? null) !== null) {
             $obj->toolPackId = (int) $v;

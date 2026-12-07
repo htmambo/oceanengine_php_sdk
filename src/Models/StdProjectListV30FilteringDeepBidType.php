@@ -15,8 +15,10 @@ final class StdProjectListV30FilteringDeepBidType
     public const DEEP_BID_TYPE_RETENTION_DAYS_StdProjectListV30FilteringDeepBidType = 'DEEP_BID_TYPE_RETENTION_DAYS';
     public const FIRST_AND_SEVEN_PAY_ROI_StdProjectListV30FilteringDeepBidType = 'FIRST_AND_SEVEN_PAY_ROI';
     public const FORM_BID_StdProjectListV30FilteringDeepBidType = 'FORM_BID';
+    public const FOURTEEN_ROI_StdProjectListV30FilteringDeepBidType = 'FOURTEEN_ROI';
     public const IAAP_ROI_24_H_AND_7_D_StdProjectListV30FilteringDeepBidType = 'IAAP_ROI_24H_AND_7D';
     public const IAAP_SEVEN_ROI_COEFFICIENT_StdProjectListV30FilteringDeepBidType = 'IAAP_SEVEN_ROI_COEFFICIENT';
+    public const INSURANCE_PAY_ROI_StdProjectListV30FilteringDeepBidType = 'INSURANCE_PAY_ROI';
     public const LOAN_ROI_StdProjectListV30FilteringDeepBidType = 'LOAN_ROI';
     public const MIN_SECOND_STAGE_StdProjectListV30FilteringDeepBidType = 'MIN_SECOND_STAGE';
     public const NET_ORDER_StdProjectListV30FilteringDeepBidType = 'NET_ORDER';
@@ -44,8 +46,10 @@ final class StdProjectListV30FilteringDeepBidType
         self::DEEP_BID_TYPE_RETENTION_DAYS_StdProjectListV30FilteringDeepBidType,
         self::FIRST_AND_SEVEN_PAY_ROI_StdProjectListV30FilteringDeepBidType,
         self::FORM_BID_StdProjectListV30FilteringDeepBidType,
+        self::FOURTEEN_ROI_StdProjectListV30FilteringDeepBidType,
         self::IAAP_ROI_24_H_AND_7_D_StdProjectListV30FilteringDeepBidType,
         self::IAAP_SEVEN_ROI_COEFFICIENT_StdProjectListV30FilteringDeepBidType,
+        self::INSURANCE_PAY_ROI_StdProjectListV30FilteringDeepBidType,
         self::LOAN_ROI_StdProjectListV30FilteringDeepBidType,
         self::MIN_SECOND_STAGE_StdProjectListV30FilteringDeepBidType,
         self::NET_ORDER_StdProjectListV30FilteringDeepBidType,

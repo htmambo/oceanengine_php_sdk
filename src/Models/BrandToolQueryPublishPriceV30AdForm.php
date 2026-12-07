@@ -11,6 +11,7 @@ final class BrandToolQueryPublishPriceV30AdForm
     public const CONTENTSERVICE_BrandToolQueryPublishPriceV30AdForm = 'CONTENTSERVICE';
     public const CONTENTSERVICE_NO_GRASS_BrandToolQueryPublishPriceV30AdForm = 'CONTENTSERVICE_NO_GRASS';
     public const FEED_BrandToolQueryPublishPriceV30AdForm = 'FEED';
+    public const FIRSTLIVE_BrandToolQueryPublishPriceV30AdForm = 'FIRSTLIVE';
     public const NEW_PLANT_GRASS_BrandToolQueryPublishPriceV30AdForm = 'NEW_PLANT_GRASS';
 
     public const ALLOWED_VALUES = [
@@ -19,6 +20,7 @@ final class BrandToolQueryPublishPriceV30AdForm
         self::CONTENTSERVICE_BrandToolQueryPublishPriceV30AdForm,
         self::CONTENTSERVICE_NO_GRASS_BrandToolQueryPublishPriceV30AdForm,
         self::FEED_BrandToolQueryPublishPriceV30AdForm,
+        self::FIRSTLIVE_BrandToolQueryPublishPriceV30AdForm,
         self::NEW_PLANT_GRASS_BrandToolQueryPublishPriceV30AdForm,
     ];
 

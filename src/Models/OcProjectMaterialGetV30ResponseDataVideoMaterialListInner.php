@@ -22,6 +22,11 @@ class OcProjectMaterialGetV30ResponseDataVideoMaterialListInner implements \Json
     protected ?int $itemId = null;
 
     /**
+     * @var string
+     */
+    protected ?string $materialCreateTime = null;
+
+    /**
      * @var int
      */
     protected ?int $materialId = null;
@@ -30,6 +35,11 @@ class OcProjectMaterialGetV30ResponseDataVideoMaterialListInner implements \Json
      * @var string
      */
     protected ?string $materialOptStatus = null;
+
+    /**
+     * @var \Oceanengine\Models\OcProjectMaterialGetV30DataVideoMaterialListMaterialProperties[]
+     */
+    protected ?array $materialProperties = null;
 
     /**
      * @var \Oceanengine\Models\OcProjectMaterialGetV30DataVideoMaterialListMaterialStatusFrist
@@ -111,6 +121,24 @@ class OcProjectMaterialGetV30ResponseDataVideoMaterialListInner implements \Json
     }
 
     /**
+     * @return string
+     */
+    public function getMaterialCreateTime(): ?string
+    {
+        return $this->materialCreateTime;
+    }
+
+    /**
+     * @param string $materialCreateTime
+     * @return self
+     */
+    public function setMaterialCreateTime(?string $materialCreateTime): self
+    {
+        $this->materialCreateTime = $materialCreateTime;
+        return $this;
+    }
+
+    /**
      * @return int
      */
     public function getMaterialId(): ?int
@@ -143,6 +171,24 @@ class OcProjectMaterialGetV30ResponseDataVideoMaterialListInner implements \Json
     public function setMaterialOptStatus(?string $materialOptStatus): self
     {
         $this->materialOptStatus = $materialOptStatus;
+        return $this;
+    }
+
+    /**
+     * @return \Oceanengine\Models\OcProjectMaterialGetV30DataVideoMaterialListMaterialProperties[]
+     */
+    public function getMaterialProperties(): ?array
+    {
+        return $this->materialProperties;
+    }
+
+    /**
+     * @param \Oceanengine\Models\OcProjectMaterialGetV30DataVideoMaterialListMaterialProperties[] $materialProperties
+     * @return self
+     */
+    public function setMaterialProperties(?array $materialProperties): self
+    {
+        $this->materialProperties = $materialProperties;
         return $this;
     }
 
@@ -252,11 +298,17 @@ class OcProjectMaterialGetV30ResponseDataVideoMaterialListInner implements \Json
         if ($this->itemId !== null) {
             $result['item_id'] = $this->itemId;
         }
+        if ($this->materialCreateTime !== null) {
+            $result['material_create_time'] = $this->materialCreateTime;
+        }
         if ($this->materialId !== null) {
             $result['material_id'] = $this->materialId;
         }
         if ($this->materialOptStatus !== null) {
             $result['material_opt_status'] = $this->materialOptStatus;
+        }
+        if ($this->materialProperties !== null) {
+            $result['material_properties'] = $this->materialProperties;
         }
         if ($this->materialStatusFrist !== null) {
             $result['material_status_frist'] = $this->materialStatusFrist;
@@ -288,11 +340,17 @@ class OcProjectMaterialGetV30ResponseDataVideoMaterialListInner implements \Json
         if (($v = $data['item_id'] ?? null) !== null) {
             $obj->itemId = (int) $v;
         }
+        if (($v = $data['material_create_time'] ?? null) !== null) {
+            $obj->materialCreateTime = (string) $v;
+        }
         if (($v = $data['material_id'] ?? null) !== null) {
             $obj->materialId = (int) $v;
         }
         if (($v = $data['material_opt_status'] ?? null) !== null) {
             $obj->materialOptStatus = (string) $v;
+        }
+        if (($v = $data['material_properties'] ?? null) !== null && is_array($v)) {
+            $obj->materialProperties = $v;
         }
         if (($v = $data['material_status_frist'] ?? null) !== null) {
             $obj->materialStatusFrist = (string) $v;

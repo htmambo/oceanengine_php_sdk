@@ -132,10 +132,28 @@ class StarDemandCreateChallengeV2RequestDemandInfo implements \JsonSerializable
     protected ?int $projectId = null;
 
     /**
+     * 任务优化指标目标值，与 promotion_indicator_type 对应
+     * @var int
+     */
+    protected ?int $promotionIndicatorTargetCnt = null;
+
+    /**
+     * 任务核心指标。枚举值 1 曝光量，2 组件点击量，3 销售量，4 应用下载量，5 应用激活量，6 应用付费数，7 线索留资量，8 店铺进店量（废弃），9 互动量，10 a3人群增长，11 影视付费金额，12 看后搜，13 广告消耗金额，14 进店人数，15 销售额，16 流水金额，17 泛进店
+     * @var int
+     */
+    protected ?int $promotionIndicatorType = null;
+
+    /**
      * 营销目标 为以下之一 品牌传播 应用下载 电商卖货 影视宣传 门店推广 线索收集 破圈种草
      * @var string
      */
     protected ?string $promotionTarget = null;
+
+    /**
+     * 任务次要指标。枚举值 1 曝光量，2 组件点击量，3 销售量，4 应用下载量，5 应用激活量，6 应用付费数，7 线索留资量，8 店铺进店量（废弃），9 互动量，10 a3人群增长，11 影视付费金额，12 看后搜，13 广告消耗金额，14 进店人数，15 销售额，16 流水金额，17 泛进店
+     * @var int
+     */
+    protected ?int $secondPromotionIndicatorType = null;
 
     /**
      * @return \Oceanengine\Models\StarDemandCreateChallengeV2RequestDemandInfoAdSyncConf
@@ -564,6 +582,46 @@ class StarDemandCreateChallengeV2RequestDemandInfo implements \JsonSerializable
     }
 
     /**
+     * 任务优化指标目标值，与 promotion_indicator_type 对应
+     * @return int
+     */
+    public function getPromotionIndicatorTargetCnt(): ?int
+    {
+        return $this->promotionIndicatorTargetCnt;
+    }
+
+    /**
+     * 任务优化指标目标值，与 promotion_indicator_type 对应
+     * @param int $promotionIndicatorTargetCnt
+     * @return self
+     */
+    public function setPromotionIndicatorTargetCnt(?int $promotionIndicatorTargetCnt): self
+    {
+        $this->promotionIndicatorTargetCnt = $promotionIndicatorTargetCnt;
+        return $this;
+    }
+
+    /**
+     * 任务核心指标。枚举值 1 曝光量，2 组件点击量，3 销售量，4 应用下载量，5 应用激活量，6 应用付费数，7 线索留资量，8 店铺进店量（废弃），9 互动量，10 a3人群增长，11 影视付费金额，12 看后搜，13 广告消耗金额，14 进店人数，15 销售额，16 流水金额，17 泛进店
+     * @return int
+     */
+    public function getPromotionIndicatorType(): ?int
+    {
+        return $this->promotionIndicatorType;
+    }
+
+    /**
+     * 任务核心指标。枚举值 1 曝光量，2 组件点击量，3 销售量，4 应用下载量，5 应用激活量，6 应用付费数，7 线索留资量，8 店铺进店量（废弃），9 互动量，10 a3人群增长，11 影视付费金额，12 看后搜，13 广告消耗金额，14 进店人数，15 销售额，16 流水金额，17 泛进店
+     * @param int $promotionIndicatorType
+     * @return self
+     */
+    public function setPromotionIndicatorType(?int $promotionIndicatorType): self
+    {
+        $this->promotionIndicatorType = $promotionIndicatorType;
+        return $this;
+    }
+
+    /**
      * 营销目标 为以下之一 品牌传播 应用下载 电商卖货 影视宣传 门店推广 线索收集 破圈种草
      * @return string
      */
@@ -580,6 +638,26 @@ class StarDemandCreateChallengeV2RequestDemandInfo implements \JsonSerializable
     public function setPromotionTarget(?string $promotionTarget): self
     {
         $this->promotionTarget = $promotionTarget;
+        return $this;
+    }
+
+    /**
+     * 任务次要指标。枚举值 1 曝光量，2 组件点击量，3 销售量，4 应用下载量，5 应用激活量，6 应用付费数，7 线索留资量，8 店铺进店量（废弃），9 互动量，10 a3人群增长，11 影视付费金额，12 看后搜，13 广告消耗金额，14 进店人数，15 销售额，16 流水金额，17 泛进店
+     * @return int
+     */
+    public function getSecondPromotionIndicatorType(): ?int
+    {
+        return $this->secondPromotionIndicatorType;
+    }
+
+    /**
+     * 任务次要指标。枚举值 1 曝光量，2 组件点击量，3 销售量，4 应用下载量，5 应用激活量，6 应用付费数，7 线索留资量，8 店铺进店量（废弃），9 互动量，10 a3人群增长，11 影视付费金额，12 看后搜，13 广告消耗金额，14 进店人数，15 销售额，16 流水金额，17 泛进店
+     * @param int $secondPromotionIndicatorType
+     * @return self
+     */
+    public function setSecondPromotionIndicatorType(?int $secondPromotionIndicatorType): self
+    {
+        $this->secondPromotionIndicatorType = $secondPromotionIndicatorType;
         return $this;
     }
 
@@ -656,8 +734,17 @@ class StarDemandCreateChallengeV2RequestDemandInfo implements \JsonSerializable
         if ($this->projectId !== null) {
             $result['project_id'] = $this->projectId;
         }
+        if ($this->promotionIndicatorTargetCnt !== null) {
+            $result['promotion_indicator_target_cnt'] = $this->promotionIndicatorTargetCnt;
+        }
+        if ($this->promotionIndicatorType !== null) {
+            $result['promotion_indicator_type'] = $this->promotionIndicatorType;
+        }
         if ($this->promotionTarget !== null) {
             $result['promotion_target'] = $this->promotionTarget;
+        }
+        if ($this->secondPromotionIndicatorType !== null) {
+            $result['second_promotion_indicator_type'] = $this->secondPromotionIndicatorType;
         }
         return $result;
     }
@@ -731,8 +818,17 @@ class StarDemandCreateChallengeV2RequestDemandInfo implements \JsonSerializable
         if (($v = $data['project_id'] ?? null) !== null) {
             $obj->projectId = (int) $v;
         }
+        if (($v = $data['promotion_indicator_target_cnt'] ?? null) !== null) {
+            $obj->promotionIndicatorTargetCnt = (int) $v;
+        }
+        if (($v = $data['promotion_indicator_type'] ?? null) !== null) {
+            $obj->promotionIndicatorType = (int) $v;
+        }
         if (($v = $data['promotion_target'] ?? null) !== null) {
             $obj->promotionTarget = (string) $v;
+        }
+        if (($v = $data['second_promotion_indicator_type'] ?? null) !== null) {
+            $obj->secondPromotionIndicatorType = (int) $v;
         }
         return $obj;
     }

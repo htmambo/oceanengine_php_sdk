@@ -7,11 +7,13 @@ namespace Oceanengine\Models;
 class LocalPromotionRejectReasonGetV30ResponseData implements \JsonSerializable
 {
     /**
+     * 广告审核建议列表
      * @var \Oceanengine\Models\LocalPromotionRejectReasonGetV30ResponseDataListInner[]
      */
     protected ?array $list = null;
 
     /**
+     * 广告审核建议列表
      * @return \Oceanengine\Models\LocalPromotionRejectReasonGetV30ResponseDataListInner[]
      */
     public function getList(): ?array
@@ -20,6 +22,7 @@ class LocalPromotionRejectReasonGetV30ResponseData implements \JsonSerializable
     }
 
     /**
+     * 广告审核建议列表
      * @param \Oceanengine\Models\LocalPromotionRejectReasonGetV30ResponseDataListInner[] $list
      * @return self
      */

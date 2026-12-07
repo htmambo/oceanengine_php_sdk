@@ -168,6 +168,11 @@ class StdProjectListV30ResponseDataListInnerAudience implements \JsonSerializabl
     protected ?array $platform = null;
 
     /**
+     * @var \Oceanengine\Models\StdProjectListV30DataListAudienceReactivationSwitch
+     */
+    protected ?string $reactivationSwitch = null;
+
+    /**
      * @var string
      */
     protected ?string $regionVersion = null;
@@ -772,6 +777,24 @@ class StdProjectListV30ResponseDataListInnerAudience implements \JsonSerializabl
     }
 
     /**
+     * @return \Oceanengine\Models\StdProjectListV30DataListAudienceReactivationSwitch
+     */
+    public function getReactivationSwitch(): ?string
+    {
+        return $this->reactivationSwitch;
+    }
+
+    /**
+     * @param \Oceanengine\Models\StdProjectListV30DataListAudienceReactivationSwitch $reactivationSwitch
+     * @return self
+     */
+    public function setReactivationSwitch(?string $reactivationSwitch): self
+    {
+        $this->reactivationSwitch = $reactivationSwitch;
+        return $this;
+    }
+
+    /**
      * @return string
      */
     public function getRegionVersion(): ?string
@@ -966,6 +989,9 @@ class StdProjectListV30ResponseDataListInnerAudience implements \JsonSerializabl
         if ($this->platform !== null) {
             $result['platform'] = $this->platform;
         }
+        if ($this->reactivationSwitch !== null) {
+            $result['reactivation_switch'] = $this->reactivationSwitch;
+        }
         if ($this->regionVersion !== null) {
             $result['region_version'] = $this->regionVersion;
         }
@@ -1082,6 +1108,9 @@ class StdProjectListV30ResponseDataListInnerAudience implements \JsonSerializabl
         }
         if (($v = $data['platform'] ?? null) !== null && is_array($v)) {
             $obj->platform = $v;
+        }
+        if (($v = $data['reactivation_switch'] ?? null) !== null) {
+            $obj->reactivationSwitch = (string) $v;
         }
         if (($v = $data['region_version'] ?? null) !== null) {
             $obj->regionVersion = (string) $v;

@@ -6,12 +6,12 @@ namespace Oceanengine\Models;
 
 final class ToolsBidSuggestV2DpaRtaRecommendType
 {
-    public const MORE_ToolsBidSuggestV2DpaRtaRecommendType = 'MORE';
     public const ONLY_ToolsBidSuggestV2DpaRtaRecommendType = 'ONLY';
+    public const MORE_ToolsBidSuggestV2DpaRtaRecommendType = 'MORE';
 
     public const ALLOWED_VALUES = [
-        self::MORE_ToolsBidSuggestV2DpaRtaRecommendType,
         self::ONLY_ToolsBidSuggestV2DpaRtaRecommendType,
+        self::MORE_ToolsBidSuggestV2DpaRtaRecommendType,
     ];
 
     public static function isValid(string $value): bool

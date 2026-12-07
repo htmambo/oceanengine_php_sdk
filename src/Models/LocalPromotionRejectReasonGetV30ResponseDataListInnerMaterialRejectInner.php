@@ -18,6 +18,7 @@ class LocalPromotionRejectReasonGetV30ResponseDataListInnerMaterialRejectInner i
     protected ?string $content = null;
 
     /**
+     * 审核拒绝图片素材
      * @var \Oceanengine\Models\LocalPromotionRejectReasonGetV30ResponseDataListInnerMaterialRejectInnerImageMaterialInner[]
      */
     protected ?array $imageMaterial = null;
@@ -83,6 +84,7 @@ class LocalPromotionRejectReasonGetV30ResponseDataListInnerMaterialRejectInner i
     }
 
     /**
+     * 审核拒绝图片素材
      * @return \Oceanengine\Models\LocalPromotionRejectReasonGetV30ResponseDataListInnerMaterialRejectInnerImageMaterialInner[]
      */
     public function getImageMaterial(): ?array
@@ -91,6 +93,7 @@ class LocalPromotionRejectReasonGetV30ResponseDataListInnerMaterialRejectInner i
     }
 
     /**
+     * 审核拒绝图片素材
      * @param \Oceanengine\Models\LocalPromotionRejectReasonGetV30ResponseDataListInnerMaterialRejectInnerImageMaterialInner[] $imageMaterial
      * @return self
      */

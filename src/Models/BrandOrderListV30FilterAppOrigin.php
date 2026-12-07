@@ -8,12 +8,20 @@ final class BrandOrderListV30FilterAppOrigin
 {
     public const AWEME_BrandOrderListV30FilterAppOrigin = 'AWEME';
     public const AWEME_AND_LITE_BrandOrderListV30FilterAppOrigin = 'AWEME_AND_LITE';
+    public const AWEME_JINGXUAN_BrandOrderListV30FilterAppOrigin = 'AWEME_JINGXUAN';
+    public const CROSS_APPS_BrandOrderListV30FilterAppOrigin = 'CrossApps';
+    public const NOVEL_BrandOrderListV30FilterAppOrigin = 'Novel';
+    public const SHORT_DRAMA_BrandOrderListV30FilterAppOrigin = 'ShortDrama';
     public const TOUTIAO_BrandOrderListV30FilterAppOrigin = 'TOUTIAO';
     public const XIGUA_BrandOrderListV30FilterAppOrigin = 'XIGUA';
 
     public const ALLOWED_VALUES = [
         self::AWEME_BrandOrderListV30FilterAppOrigin,
         self::AWEME_AND_LITE_BrandOrderListV30FilterAppOrigin,
+        self::AWEME_JINGXUAN_BrandOrderListV30FilterAppOrigin,
+        self::CROSS_APPS_BrandOrderListV30FilterAppOrigin,
+        self::NOVEL_BrandOrderListV30FilterAppOrigin,
+        self::SHORT_DRAMA_BrandOrderListV30FilterAppOrigin,
         self::TOUTIAO_BrandOrderListV30FilterAppOrigin,
         self::XIGUA_BrandOrderListV30FilterAppOrigin,
     ];

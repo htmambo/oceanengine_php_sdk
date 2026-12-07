@@ -6,12 +6,12 @@ namespace Oceanengine\Models;
 
 final class ToolsAppManagementShareAccountListV2SearchType
 {
-    public const OTHER_ToolsAppManagementShareAccountListV2SearchType = 'OTHER';
     public const ORGANIZATION_SHARE_ToolsAppManagementShareAccountListV2SearchType = 'ORGANIZATION_SHARE';
+    public const OTHER_ToolsAppManagementShareAccountListV2SearchType = 'OTHER';
 
     public const ALLOWED_VALUES = [
-        self::OTHER_ToolsAppManagementShareAccountListV2SearchType,
         self::ORGANIZATION_SHARE_ToolsAppManagementShareAccountListV2SearchType,
+        self::OTHER_ToolsAppManagementShareAccountListV2SearchType,
     ];
 
     public static function isValid(string $value): bool

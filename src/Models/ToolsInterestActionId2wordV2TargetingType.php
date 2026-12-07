@@ -6,12 +6,12 @@ namespace Oceanengine\Models;
 
 final class ToolsInterestActionId2wordV2TargetingType
 {
-    public const ACTION_ToolsInterestActionId2wordV2TargetingType = 'ACTION';
     public const INTEREST_ToolsInterestActionId2wordV2TargetingType = 'INTEREST';
+    public const ACTION_ToolsInterestActionId2wordV2TargetingType = 'ACTION';
 
     public const ALLOWED_VALUES = [
-        self::ACTION_ToolsInterestActionId2wordV2TargetingType,
         self::INTEREST_ToolsInterestActionId2wordV2TargetingType,
+        self::ACTION_ToolsInterestActionId2wordV2TargetingType,
     ];
 
     public static function isValid(string $value): bool

@@ -247,6 +247,11 @@ class StdProjectCreateV30Request implements \JsonSerializable
     protected ?int $productPlatformId = null;
 
     /**
+     * @var string
+     */
+    protected ?string $productQualId = null;
+
+    /**
      * @var \Oceanengine\Models\StdProjectCreateV30RequestProjectMaterials
      */
     protected ?\Oceanengine\Models\StdProjectCreateV30RequestProjectMaterials $projectMaterials = null;
@@ -1186,6 +1191,24 @@ class StdProjectCreateV30Request implements \JsonSerializable
     }
 
     /**
+     * @return string
+     */
+    public function getProductQualId(): ?string
+    {
+        return $this->productQualId;
+    }
+
+    /**
+     * @param string $productQualId
+     * @return self
+     */
+    public function setProductQualId(?string $productQualId): self
+    {
+        $this->productQualId = $productQualId;
+        return $this;
+    }
+
+    /**
      * @return \Oceanengine\Models\StdProjectCreateV30RequestProjectMaterials
      */
     public function getProjectMaterials(): ?\Oceanengine\Models\StdProjectCreateV30RequestProjectMaterials
@@ -1606,6 +1629,9 @@ class StdProjectCreateV30Request implements \JsonSerializable
         if ($this->productPlatformId !== null) {
             $result['product_platform_id'] = $this->productPlatformId;
         }
+        if ($this->productQualId !== null) {
+            $result['product_qual_id'] = $this->productQualId;
+        }
         if ($this->projectMaterials !== null) {
             $result['project_materials'] = $this->projectMaterials;
         }
@@ -1800,6 +1826,9 @@ class StdProjectCreateV30Request implements \JsonSerializable
         }
         if (($v = $data['product_platform_id'] ?? null) !== null) {
             $obj->productPlatformId = (int) $v;
+        }
+        if (($v = $data['product_qual_id'] ?? null) !== null) {
+            $obj->productQualId = (string) $v;
         }
         if (($v = $data['project_materials'] ?? null) !== null && is_array($v)) {
             $obj->projectMaterials = \Oceanengine\Models\StdProjectCreateV30RequestProjectMaterials::fromArray($v);

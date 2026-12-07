@@ -36,6 +36,8 @@ class ApiOpenApiV30BrandMaMaterialListGetRequest
     /** @var string 抖音号ID */
     private ?string $iesCoreUserId = null;
     private ?\Oceanengine\Models\BrandMaMaterialListV30OrderFilter $orderFilter = null;
+    /** @var \Oceanengine\Models\BrandMaMaterialListV30MaterialNameMatch 创意名称查询 */
+    private ?\Oceanengine\Models\BrandMaMaterialListV30MaterialNameMatch $materialNameMatch = null;
 
     /** @var string|null Access-Token */
     private ?string $accessToken = null;
@@ -143,6 +145,15 @@ class ApiOpenApiV30BrandMaMaterialListGetRequest
         return $this;
     }
 
+    /**
+     * 创意名称查询
+     */
+    public function materialNameMatch(\Oceanengine\Models\BrandMaMaterialListV30MaterialNameMatch $materialNameMatch): self
+    {
+        $this->materialNameMatch = $materialNameMatch;
+        return $this;
+    }
+
     public function accessToken(string $accessToken): self
     {
         $this->accessToken = $accessToken;
@@ -206,6 +217,13 @@ class ApiOpenApiV30BrandMaMaterialListGetRequest
                 throw new \RuntimeException('Failed to encode parameter: orderFilter');
             }
             $queryParams['order_filter'] = $__encoded1;
+        }
+        if ($this->materialNameMatch !== null) {
+            $__encoded2 = json_encode($this->materialNameMatch);
+            if ($__encoded2 === false) {
+                throw new \RuntimeException('Failed to encode parameter: materialNameMatch');
+            }
+            $queryParams['material_name_match'] = $__encoded2;
         }
         $body = null;
 

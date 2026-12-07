@@ -7,15 +7,15 @@ namespace Oceanengine\Models;
 final class AdGetV2DataSmartBidType
 {
     public const SMART_BID_NO_BID_AdGetV2DataSmartBidType = 'SMART_BID_NO_BID';
+    public const SMART_BID_CONSERVATIVE_AdGetV2DataSmartBidType = 'SMART_BID_CONSERVATIVE';
     public const SMART_BID_RADICAL_AdGetV2DataSmartBidType = 'SMART_BID_RADICAL';
     public const SMART_BID_CUSTOM_AdGetV2DataSmartBidType = 'SMART_BID_CUSTOM';
-    public const SMART_BID_CONSERVATIVE_AdGetV2DataSmartBidType = 'SMART_BID_CONSERVATIVE';
 
     public const ALLOWED_VALUES = [
         self::SMART_BID_NO_BID_AdGetV2DataSmartBidType,
+        self::SMART_BID_CONSERVATIVE_AdGetV2DataSmartBidType,
         self::SMART_BID_RADICAL_AdGetV2DataSmartBidType,
         self::SMART_BID_CUSTOM_AdGetV2DataSmartBidType,
-        self::SMART_BID_CONSERVATIVE_AdGetV2DataSmartBidType,
     ];
 
     public static function isValid(string $value): bool

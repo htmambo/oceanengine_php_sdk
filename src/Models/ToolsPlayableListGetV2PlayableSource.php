@@ -6,12 +6,12 @@ namespace Oceanengine\Models;
 
 final class ToolsPlayableListGetV2PlayableSource
 {
-    public const EXCLUDE_DIRECT_ToolsPlayableListGetV2PlayableSource = 'EXCLUDE_DIRECT';
     public const DIRECT_PLAYABLE_ToolsPlayableListGetV2PlayableSource = 'DIRECT_PLAYABLE';
+    public const EXCLUDE_DIRECT_ToolsPlayableListGetV2PlayableSource = 'EXCLUDE_DIRECT';
 
     public const ALLOWED_VALUES = [
-        self::EXCLUDE_DIRECT_ToolsPlayableListGetV2PlayableSource,
         self::DIRECT_PLAYABLE_ToolsPlayableListGetV2PlayableSource,
+        self::EXCLUDE_DIRECT_ToolsPlayableListGetV2PlayableSource,
     ];
 
     public static function isValid(string $value): bool

@@ -10,7 +10,7 @@
 
 - **上游是唯一事实来源**：巨量引擎 OpenAPI 的模型、接口、字段定义全部由官方 Go SDK 维护，
   PHP SDK 不自己定义业务语义。
-- **上游迭代很快**：Go SDK 按周迭代（当前版本 `1.1.97`，仓库中以 `v1.1.x` tag 发布），
+- **上游迭代很快**：Go SDK 按周迭代（当前版本 `1.1.99`，仓库中以 `v1.1.x` tag 发布），
   新接口、新字段、新枚举值都会先出现在 Go SDK 里。
 - **PHP 侧不手改生成代码**：`src/Models/`、`src/Api/`、`src/Client.php` 全部由
   `tools/go2php/` 下的 Python 转译器从 Go 源码机械生成。
@@ -209,7 +209,7 @@ CI 配置在 `.github/workflows/sync-upstream.yml`，包含两个触发方式：
 ## 6. 版本与发布
 
 - **版本单一来源**：上游 `ad_open_sdk_go/config/configuration.go` 中的
-  `const Version = "1.1.97"` 是唯一事实来源。
+  `const Version = "1.1.99"` 是唯一事实来源。
 - **PHP 侧版本自动写入**：生成器会写出 `src/Version.php`，其中包含
   `VERSION`（上游版本号）、`UPSTREAM_REPO`、`UPSTREAM_COMMIT`（同步时的上游提交）、
   `SYNCED_AT`（同步时间）等常量；`composer.json` 的 `extra.upstream` 记录同样的同步信息

@@ -7,11 +7,13 @@ namespace Oceanengine\Models;
 final class BrandMaterialListV30OrderFilterAppOrigin
 {
     public const AWEME_BrandMaterialListV30OrderFilterAppOrigin = 'AWEME';
+    public const AWEME_JINGXUAN_BrandMaterialListV30OrderFilterAppOrigin = 'AWEME_JINGXUAN';
     public const TOUTIAO_BrandMaterialListV30OrderFilterAppOrigin = 'TOUTIAO';
     public const XIGUA_BrandMaterialListV30OrderFilterAppOrigin = 'XIGUA';
 
     public const ALLOWED_VALUES = [
         self::AWEME_BrandMaterialListV30OrderFilterAppOrigin,
+        self::AWEME_JINGXUAN_BrandMaterialListV30OrderFilterAppOrigin,
         self::TOUTIAO_BrandMaterialListV30OrderFilterAppOrigin,
         self::XIGUA_BrandMaterialListV30OrderFilterAppOrigin,
     ];

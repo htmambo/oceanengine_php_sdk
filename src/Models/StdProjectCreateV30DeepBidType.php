@@ -15,6 +15,7 @@ final class StdProjectCreateV30DeepBidType
     public const DEEP_BID_TYPE_RETENTION_DAYS_StdProjectCreateV30DeepBidType = 'DEEP_BID_TYPE_RETENTION_DAYS';
     public const FIRST_AND_SEVEN_PAY_ROI_StdProjectCreateV30DeepBidType = 'FIRST_AND_SEVEN_PAY_ROI';
     public const FORM_BID_StdProjectCreateV30DeepBidType = 'FORM_BID';
+    public const FOURTEEN_ROI_StdProjectCreateV30DeepBidType = 'FOURTEEN_ROI';
     public const IAAP_ROI_24_H_AND_7_D_StdProjectCreateV30DeepBidType = 'IAAP_ROI_24H_AND_7D';
     public const IAAP_SEVEN_ROI_COEFFICIENT_StdProjectCreateV30DeepBidType = 'IAAP_SEVEN_ROI_COEFFICIENT';
     public const LOAN_ROI_StdProjectCreateV30DeepBidType = 'LOAN_ROI';
@@ -33,6 +34,7 @@ final class StdProjectCreateV30DeepBidType
     public const SMARTBID_StdProjectCreateV30DeepBidType = 'SMARTBID';
     public const SOCIAL_ROI_StdProjectCreateV30DeepBidType = 'SOCIAL_ROI';
     public const THIRTY_ROI_COEFFICIENT_StdProjectCreateV30DeepBidType = 'THIRTY_ROI_COEFFICIENT';
+    public const INSURANCE_PAY_ROI_StdProjectCreateV30DeepBidType = 'INSURANCE_PAY_ROI';
 
     public const ALLOWED_VALUES = [
         self::ALI_FL_StdProjectCreateV30DeepBidType,
@@ -44,6 +46,7 @@ final class StdProjectCreateV30DeepBidType
         self::DEEP_BID_TYPE_RETENTION_DAYS_StdProjectCreateV30DeepBidType,
         self::FIRST_AND_SEVEN_PAY_ROI_StdProjectCreateV30DeepBidType,
         self::FORM_BID_StdProjectCreateV30DeepBidType,
+        self::FOURTEEN_ROI_StdProjectCreateV30DeepBidType,
         self::IAAP_ROI_24_H_AND_7_D_StdProjectCreateV30DeepBidType,
         self::IAAP_SEVEN_ROI_COEFFICIENT_StdProjectCreateV30DeepBidType,
         self::LOAN_ROI_StdProjectCreateV30DeepBidType,
@@ -62,6 +65,7 @@ final class StdProjectCreateV30DeepBidType
         self::SMARTBID_StdProjectCreateV30DeepBidType,
         self::SOCIAL_ROI_StdProjectCreateV30DeepBidType,
         self::THIRTY_ROI_COEFFICIENT_StdProjectCreateV30DeepBidType,
+        self::INSURANCE_PAY_ROI_StdProjectCreateV30DeepBidType,
     ];
 
     public static function isValid(string $value): bool

@@ -25,6 +25,12 @@ class StarDemandCreateChallengeV2RequestDemandInfoChallengeRequirement implement
     protected ?int $broadcastNum = null;
 
     /**
+     * 非空时替代旧要求字段，保留顺序和同名分类
+     * @var \Oceanengine\Models\StarDemandCreateChallengeV2RequestDemandInfoChallengeRequirementContentRequirementsInner[]
+     */
+    protected ?array $contentRequirements = null;
+
+    /**
      * 补充要求
      * @var string
      */
@@ -128,6 +134,26 @@ class StarDemandCreateChallengeV2RequestDemandInfoChallengeRequirement implement
     public function setBroadcastNum(?int $broadcastNum): self
     {
         $this->broadcastNum = $broadcastNum;
+        return $this;
+    }
+
+    /**
+     * 非空时替代旧要求字段，保留顺序和同名分类
+     * @return \Oceanengine\Models\StarDemandCreateChallengeV2RequestDemandInfoChallengeRequirementContentRequirementsInner[]
+     */
+    public function getContentRequirements(): ?array
+    {
+        return $this->contentRequirements;
+    }
+
+    /**
+     * 非空时替代旧要求字段，保留顺序和同名分类
+     * @param \Oceanengine\Models\StarDemandCreateChallengeV2RequestDemandInfoChallengeRequirementContentRequirementsInner[] $contentRequirements
+     * @return self
+     */
+    public function setContentRequirements(?array $contentRequirements): self
+    {
+        $this->contentRequirements = $contentRequirements;
         return $this;
     }
 
@@ -305,6 +331,9 @@ class StarDemandCreateChallengeV2RequestDemandInfoChallengeRequirement implement
         if ($this->broadcastNum !== null) {
             $result['broadcast_num'] = $this->broadcastNum;
         }
+        if ($this->contentRequirements !== null) {
+            $result['content_requirements'] = $this->contentRequirements;
+        }
         if ($this->extraDemand !== null) {
             $result['extra_demand'] = $this->extraDemand;
         }
@@ -343,6 +372,9 @@ class StarDemandCreateChallengeV2RequestDemandInfoChallengeRequirement implement
         }
         if (($v = $data['broadcast_num'] ?? null) !== null) {
             $obj->broadcastNum = (int) $v;
+        }
+        if (($v = $data['content_requirements'] ?? null) !== null && is_array($v)) {
+            $obj->contentRequirements = array_map(fn ($vv) => \Oceanengine\Models\StarDemandCreateChallengeV2RequestDemandInfoChallengeRequirementContentRequirementsInner::fromArray($vv), $v);
         }
         if (($v = $data['extra_demand'] ?? null) !== null) {
             $obj->extraDemand = (string) $v;

@@ -86,11 +86,13 @@ class ToolsCommentGetV30ResponseDataCommentListInner implements \JsonSerializabl
     protected ?int $likeCount = null;
 
     /**
+     * 素材 ID
      * @var int
      */
     protected ?int $materialId = null;
 
     /**
+     * 项目 ID
      * @var int
      */
     protected ?int $projectId = null;
@@ -384,6 +386,7 @@ class ToolsCommentGetV30ResponseDataCommentListInner implements \JsonSerializabl
     }
 
     /**
+     * 素材 ID
      * @return int
      */
     public function getMaterialId(): ?int
@@ -392,6 +395,7 @@ class ToolsCommentGetV30ResponseDataCommentListInner implements \JsonSerializabl
     }
 
     /**
+     * 素材 ID
      * @param int $materialId
      * @return self
      */
@@ -402,6 +406,7 @@ class ToolsCommentGetV30ResponseDataCommentListInner implements \JsonSerializabl
     }
 
     /**
+     * 项目 ID
      * @return int
      */
     public function getProjectId(): ?int
@@ -410,6 +415,7 @@ class ToolsCommentGetV30ResponseDataCommentListInner implements \JsonSerializabl
     }
 
     /**
+     * 项目 ID
      * @param int $projectId
      * @return self
      */

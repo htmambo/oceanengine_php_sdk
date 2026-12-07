@@ -6,12 +6,12 @@ namespace Oceanengine\Models;
 
 final class ClueFormUpdateV2ExtendInfoCountConfigCountType
 {
-    public const COUNT_TYPE_INCREMENT_ClueFormUpdateV2ExtendInfoCountConfigCountType = 'COUNT_TYPE_INCREMENT';
     public const COUNT_TYPE_DECREMENT_ClueFormUpdateV2ExtendInfoCountConfigCountType = 'COUNT_TYPE_DECREMENT';
+    public const COUNT_TYPE_INCREMENT_ClueFormUpdateV2ExtendInfoCountConfigCountType = 'COUNT_TYPE_INCREMENT';
 
     public const ALLOWED_VALUES = [
-        self::COUNT_TYPE_INCREMENT_ClueFormUpdateV2ExtendInfoCountConfigCountType,
         self::COUNT_TYPE_DECREMENT_ClueFormUpdateV2ExtendInfoCountConfigCountType,
+        self::COUNT_TYPE_INCREMENT_ClueFormUpdateV2ExtendInfoCountConfigCountType,
     ];
 
     public static function isValid(string $value): bool

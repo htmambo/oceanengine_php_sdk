@@ -61,6 +61,11 @@ class BrandMaMaterialListV30OrderFilter implements \JsonSerializable
     protected ?string $orderName = null;
 
     /**
+     * @var \Oceanengine\Models\BrandMaMaterialListV30OrderFilterOrderNameMatch
+     */
+    protected ?\Oceanengine\Models\BrandMaMaterialListV30OrderFilterOrderNameMatch $orderNameMatch = null;
+
+    /**
      * 预订单投放开始时间
      * @var string
      */
@@ -259,6 +264,24 @@ class BrandMaMaterialListV30OrderFilter implements \JsonSerializable
     }
 
     /**
+     * @return \Oceanengine\Models\BrandMaMaterialListV30OrderFilterOrderNameMatch
+     */
+    public function getOrderNameMatch(): ?\Oceanengine\Models\BrandMaMaterialListV30OrderFilterOrderNameMatch
+    {
+        return $this->orderNameMatch;
+    }
+
+    /**
+     * @param \Oceanengine\Models\BrandMaMaterialListV30OrderFilterOrderNameMatch $orderNameMatch
+     * @return self
+     */
+    public function setOrderNameMatch(?\Oceanengine\Models\BrandMaMaterialListV30OrderFilterOrderNameMatch $orderNameMatch): self
+    {
+        $this->orderNameMatch = $orderNameMatch;
+        return $this;
+    }
+
+    /**
      * 预订单投放开始时间
      * @return string
      */
@@ -352,6 +375,9 @@ class BrandMaMaterialListV30OrderFilter implements \JsonSerializable
         if ($this->orderName !== null) {
             $result['order_name'] = $this->orderName;
         }
+        if ($this->orderNameMatch !== null) {
+            $result['order_name_match'] = $this->orderNameMatch;
+        }
         if ($this->orderStartTime !== null) {
             $result['order_start_time'] = $this->orderStartTime;
         }
@@ -393,6 +419,9 @@ class BrandMaMaterialListV30OrderFilter implements \JsonSerializable
         }
         if (($v = $data['order_name'] ?? null) !== null) {
             $obj->orderName = (string) $v;
+        }
+        if (($v = $data['order_name_match'] ?? null) !== null && is_array($v)) {
+            $obj->orderNameMatch = \Oceanengine\Models\BrandMaMaterialListV30OrderFilterOrderNameMatch::fromArray($v);
         }
         if (($v = $data['order_start_time'] ?? null) !== null) {
             $obj->orderStartTime = (string) $v;

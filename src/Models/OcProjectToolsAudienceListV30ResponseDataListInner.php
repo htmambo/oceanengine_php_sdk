@@ -18,6 +18,17 @@ class OcProjectToolsAudienceListV30ResponseDataListInner implements \JsonSeriali
     protected ?string $audienceType = null;
 
     /**
+     * 调控任务预算金额，单位元；不限或存量无任务预算时为空，不使用项目预算填充。
+     * @var float
+     */
+    protected ?float $budget = null;
+
+    /**
+     * @var \Oceanengine\Models\OcProjectToolsAudienceListV30DataListBudgetMode
+     */
+    protected ?string $budgetMode = null;
+
+    /**
      * 创建时间
      * @var string
      */
@@ -108,6 +119,44 @@ class OcProjectToolsAudienceListV30ResponseDataListInner implements \JsonSeriali
     public function setAudienceType(?string $audienceType): self
     {
         $this->audienceType = $audienceType;
+        return $this;
+    }
+
+    /**
+     * 调控任务预算金额，单位元；不限或存量无任务预算时为空，不使用项目预算填充。
+     * @return float
+     */
+    public function getBudget(): ?float
+    {
+        return $this->budget;
+    }
+
+    /**
+     * 调控任务预算金额，单位元；不限或存量无任务预算时为空，不使用项目预算填充。
+     * @param float $budget
+     * @return self
+     */
+    public function setBudget(?float $budget): self
+    {
+        $this->budget = $budget;
+        return $this;
+    }
+
+    /**
+     * @return \Oceanengine\Models\OcProjectToolsAudienceListV30DataListBudgetMode
+     */
+    public function getBudgetMode(): ?string
+    {
+        return $this->budgetMode;
+    }
+
+    /**
+     * @param \Oceanengine\Models\OcProjectToolsAudienceListV30DataListBudgetMode $budgetMode
+     * @return self
+     */
+    public function setBudgetMode(?string $budgetMode): self
+    {
+        $this->budgetMode = $budgetMode;
         return $this;
     }
 
@@ -316,6 +365,12 @@ class OcProjectToolsAudienceListV30ResponseDataListInner implements \JsonSeriali
         if ($this->audienceType !== null) {
             $result['audience_type'] = $this->audienceType;
         }
+        if ($this->budget !== null) {
+            $result['budget'] = $this->budget;
+        }
+        if ($this->budgetMode !== null) {
+            $result['budget_mode'] = $this->budgetMode;
+        }
         if ($this->createTime !== null) {
             $result['create_time'] = $this->createTime;
         }
@@ -357,6 +412,12 @@ class OcProjectToolsAudienceListV30ResponseDataListInner implements \JsonSeriali
         }
         if (($v = $data['audience_type'] ?? null) !== null) {
             $obj->audienceType = (string) $v;
+        }
+        if (($v = $data['budget'] ?? null) !== null) {
+            $obj->budget = (float) $v;
+        }
+        if (($v = $data['budget_mode'] ?? null) !== null) {
+            $obj->budgetMode = (string) $v;
         }
         if (($v = $data['create_time'] ?? null) !== null) {
             $obj->createTime = (string) $v;

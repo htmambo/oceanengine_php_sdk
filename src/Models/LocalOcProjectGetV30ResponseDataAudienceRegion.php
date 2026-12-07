@@ -18,9 +18,9 @@ class LocalOcProjectGetV30ResponseDataAudienceRegion implements \JsonSerializabl
     protected ?string $cityDivide = null;
 
     /**
-     * @var \Oceanengine\Models\LocalOcProjectGetV30DataAudienceRegionLocationTpe
+     * @var \Oceanengine\Models\LocalOcProjectGetV30DataAudienceRegionLocationType
      */
-    protected ?string $locationTpe = null;
+    protected ?string $locationType = null;
 
     /**
      * 行政区域版本号
@@ -67,20 +67,20 @@ class LocalOcProjectGetV30ResponseDataAudienceRegion implements \JsonSerializabl
     }
 
     /**
-     * @return \Oceanengine\Models\LocalOcProjectGetV30DataAudienceRegionLocationTpe
+     * @return \Oceanengine\Models\LocalOcProjectGetV30DataAudienceRegionLocationType
      */
-    public function getLocationTpe(): ?string
+    public function getLocationType(): ?string
     {
-        return $this->locationTpe;
+        return $this->locationType;
     }
 
     /**
-     * @param \Oceanengine\Models\LocalOcProjectGetV30DataAudienceRegionLocationTpe $locationTpe
+     * @param \Oceanengine\Models\LocalOcProjectGetV30DataAudienceRegionLocationType $locationType
      * @return self
      */
-    public function setLocationTpe(?string $locationTpe): self
+    public function setLocationType(?string $locationType): self
     {
-        $this->locationTpe = $locationTpe;
+        $this->locationType = $locationType;
         return $this;
     }
 
@@ -117,8 +117,8 @@ class LocalOcProjectGetV30ResponseDataAudienceRegion implements \JsonSerializabl
         if ($this->cityDivide !== null) {
             $result['city_divide'] = $this->cityDivide;
         }
-        if ($this->locationTpe !== null) {
-            $result['location_tpe'] = $this->locationTpe;
+        if ($this->locationType !== null) {
+            $result['location_type'] = $this->locationType;
         }
         if ($this->regionVer !== null) {
             $result['region_ver'] = $this->regionVer;
@@ -135,8 +135,8 @@ class LocalOcProjectGetV30ResponseDataAudienceRegion implements \JsonSerializabl
         if (($v = $data['city_divide'] ?? null) !== null) {
             $obj->cityDivide = (string) $v;
         }
-        if (($v = $data['location_tpe'] ?? null) !== null) {
-            $obj->locationTpe = (string) $v;
+        if (($v = $data['location_type'] ?? null) !== null) {
+            $obj->locationType = (string) $v;
         }
         if (($v = $data['region_ver'] ?? null) !== null) {
             $obj->regionVer = (string) $v;

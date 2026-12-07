@@ -70,6 +70,7 @@ final class EventManagerOptimizedGoalGetV2V30DataGoalsDeepGoalsDeepExternalActio
     public const AD_CONVERT_TYPE_INAPP_NEXT_DAY_OPEN_EventManagerOptimizedGoalGetV2V30DataGoalsDeepGoalsDeepExternalAction = 'AD_CONVERT_TYPE_INAPP_NEXT_DAY_OPEN';
     public const AD_CONVERT_TYPE_INAPP_ROI_EventManagerOptimizedGoalGetV2V30DataGoalsDeepGoalsDeepExternalAction = 'AD_CONVERT_TYPE_INAPP_ROI';
     public const AD_CONVERT_TYPE_INSTALL_FINISH_EventManagerOptimizedGoalGetV2V30DataGoalsDeepGoalsDeepExternalAction = 'AD_CONVERT_TYPE_INSTALL_FINISH';
+    public const AD_CONVERT_TYPE_INSURANCE_PAY_EventManagerOptimizedGoalGetV2V30DataGoalsDeepGoalsDeepExternalAction = 'AD_CONVERT_TYPE_INSURANCE_PAY';
     public const AD_CONVERT_TYPE_INTELLIGENT_SERVICE_OPEN_EventManagerOptimizedGoalGetV2V30DataGoalsDeepGoalsDeepExternalAction = 'AD_CONVERT_TYPE_INTELLIGENT_SERVICE_OPEN';
     public const AD_CONVERT_TYPE_INTENTION_CLUE_EventManagerOptimizedGoalGetV2V30DataGoalsDeepGoalsDeepExternalAction = 'AD_CONVERT_TYPE_INTENTION_CLUE';
     public const AD_CONVERT_TYPE_INTERACTION_EventManagerOptimizedGoalGetV2V30DataGoalsDeepGoalsDeepExternalAction = 'AD_CONVERT_TYPE_INTERACTION';
@@ -103,6 +104,7 @@ final class EventManagerOptimizedGoalGetV2V30DataGoalsDeepGoalsDeepExternalActio
     public const AD_CONVERT_TYPE_LTV_ROI_SEVEN_EventManagerOptimizedGoalGetV2V30DataGoalsDeepGoalsDeepExternalAction = 'AD_CONVERT_TYPE_LTV_ROI_SEVEN';
     public const AD_CONVERT_TYPE_LTV_ROI_THIRTY_EventManagerOptimizedGoalGetV2V30DataGoalsDeepGoalsDeepExternalAction = 'AD_CONVERT_TYPE_LTV_ROI_THIRTY';
     public const AD_CONVERT_TYPE_LT_ROI_EventManagerOptimizedGoalGetV2V30DataGoalsDeepGoalsDeepExternalAction = 'AD_CONVERT_TYPE_LT_ROI';
+    public const AD_CONVERT_TYPE_LT_ROI_14_D_EventManagerOptimizedGoalGetV2V30DataGoalsDeepGoalsDeepExternalAction = 'AD_CONVERT_TYPE_LT_ROI_14D';
     public const AD_CONVERT_TYPE_M2_SURRENDER_EventManagerOptimizedGoalGetV2V30DataGoalsDeepGoalsDeepExternalAction = 'AD_CONVERT_TYPE_M2SURRENDER';
     public const AD_CONVERT_TYPE_MAP_SEARCH_EventManagerOptimizedGoalGetV2V30DataGoalsDeepGoalsDeepExternalAction = 'AD_CONVERT_TYPE_MAP_SEARCH';
     public const AD_CONVERT_TYPE_MESSAGE_EventManagerOptimizedGoalGetV2V30DataGoalsDeepGoalsDeepExternalAction = 'AD_CONVERT_TYPE_MESSAGE';
@@ -238,6 +240,7 @@ final class EventManagerOptimizedGoalGetV2V30DataGoalsDeepGoalsDeepExternalActio
         self::AD_CONVERT_TYPE_INAPP_NEXT_DAY_OPEN_EventManagerOptimizedGoalGetV2V30DataGoalsDeepGoalsDeepExternalAction,
         self::AD_CONVERT_TYPE_INAPP_ROI_EventManagerOptimizedGoalGetV2V30DataGoalsDeepGoalsDeepExternalAction,
         self::AD_CONVERT_TYPE_INSTALL_FINISH_EventManagerOptimizedGoalGetV2V30DataGoalsDeepGoalsDeepExternalAction,
+        self::AD_CONVERT_TYPE_INSURANCE_PAY_EventManagerOptimizedGoalGetV2V30DataGoalsDeepGoalsDeepExternalAction,
         self::AD_CONVERT_TYPE_INTELLIGENT_SERVICE_OPEN_EventManagerOptimizedGoalGetV2V30DataGoalsDeepGoalsDeepExternalAction,
         self::AD_CONVERT_TYPE_INTENTION_CLUE_EventManagerOptimizedGoalGetV2V30DataGoalsDeepGoalsDeepExternalAction,
         self::AD_CONVERT_TYPE_INTERACTION_EventManagerOptimizedGoalGetV2V30DataGoalsDeepGoalsDeepExternalAction,
@@ -271,6 +274,7 @@ final class EventManagerOptimizedGoalGetV2V30DataGoalsDeepGoalsDeepExternalActio
         self::AD_CONVERT_TYPE_LTV_ROI_SEVEN_EventManagerOptimizedGoalGetV2V30DataGoalsDeepGoalsDeepExternalAction,
         self::AD_CONVERT_TYPE_LTV_ROI_THIRTY_EventManagerOptimizedGoalGetV2V30DataGoalsDeepGoalsDeepExternalAction,
         self::AD_CONVERT_TYPE_LT_ROI_EventManagerOptimizedGoalGetV2V30DataGoalsDeepGoalsDeepExternalAction,
+        self::AD_CONVERT_TYPE_LT_ROI_14_D_EventManagerOptimizedGoalGetV2V30DataGoalsDeepGoalsDeepExternalAction,
         self::AD_CONVERT_TYPE_M2_SURRENDER_EventManagerOptimizedGoalGetV2V30DataGoalsDeepGoalsDeepExternalAction,
         self::AD_CONVERT_TYPE_MAP_SEARCH_EventManagerOptimizedGoalGetV2V30DataGoalsDeepGoalsDeepExternalAction,
         self::AD_CONVERT_TYPE_MESSAGE_EventManagerOptimizedGoalGetV2V30DataGoalsDeepGoalsDeepExternalAction,

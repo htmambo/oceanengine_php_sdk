@@ -63,6 +63,12 @@ class StdProjectListV30ResponseDataListInner implements \JsonSerializable
     protected ?array $blueFlowKeywordName = null;
 
     /**
+     * 小说类书籍id
+     * @var string
+     */
+    protected ?string $bookId = null;
+
+    /**
      * @var int
      */
     protected ?int $brandId = null;
@@ -275,6 +281,11 @@ class StdProjectListV30ResponseDataListInner implements \JsonSerializable
     /**
      * @var string
      */
+    protected ?string $productQualId = null;
+
+    /**
+     * @var string
+     */
     protected ?string $projectCreateTime = null;
 
     /**
@@ -282,6 +293,11 @@ class StdProjectListV30ResponseDataListInner implements \JsonSerializable
      * @var int
      */
     protected ?int $projectId = null;
+
+    /**
+     * @var \Oceanengine\Models\StdProjectListV30DataListProjectMaterialSource[]
+     */
+    protected ?array $projectMaterialSource = null;
 
     /**
      * @var string
@@ -580,6 +596,26 @@ class StdProjectListV30ResponseDataListInner implements \JsonSerializable
     public function setBlueFlowKeywordName(?array $blueFlowKeywordName): self
     {
         $this->blueFlowKeywordName = $blueFlowKeywordName;
+        return $this;
+    }
+
+    /**
+     * 小说类书籍id
+     * @return string
+     */
+    public function getBookId(): ?string
+    {
+        return $this->bookId;
+    }
+
+    /**
+     * 小说类书籍id
+     * @param string $bookId
+     * @return self
+     */
+    public function setBookId(?string $bookId): self
+    {
+        $this->bookId = $bookId;
         return $this;
     }
 
@@ -1326,6 +1362,24 @@ class StdProjectListV30ResponseDataListInner implements \JsonSerializable
     /**
      * @return string
      */
+    public function getProductQualId(): ?string
+    {
+        return $this->productQualId;
+    }
+
+    /**
+     * @param string $productQualId
+     * @return self
+     */
+    public function setProductQualId(?string $productQualId): self
+    {
+        $this->productQualId = $productQualId;
+        return $this;
+    }
+
+    /**
+     * @return string
+     */
     public function getProjectCreateTime(): ?string
     {
         return $this->projectCreateTime;
@@ -1358,6 +1412,24 @@ class StdProjectListV30ResponseDataListInner implements \JsonSerializable
     public function setProjectId(?int $projectId): self
     {
         $this->projectId = $projectId;
+        return $this;
+    }
+
+    /**
+     * @return \Oceanengine\Models\StdProjectListV30DataListProjectMaterialSource[]
+     */
+    public function getProjectMaterialSource(): ?array
+    {
+        return $this->projectMaterialSource;
+    }
+
+    /**
+     * @param \Oceanengine\Models\StdProjectListV30DataListProjectMaterialSource[] $projectMaterialSource
+     * @return self
+     */
+    public function setProjectMaterialSource(?array $projectMaterialSource): self
+    {
+        $this->projectMaterialSource = $projectMaterialSource;
         return $this;
     }
 
@@ -1753,6 +1825,9 @@ class StdProjectListV30ResponseDataListInner implements \JsonSerializable
         if ($this->blueFlowKeywordName !== null) {
             $result['blue_flow_keyword_name'] = $this->blueFlowKeywordName;
         }
+        if ($this->bookId !== null) {
+            $result['book_id'] = $this->bookId;
+        }
         if ($this->brandId !== null) {
             $result['brand_id'] = $this->brandId;
         }
@@ -1873,11 +1948,17 @@ class StdProjectListV30ResponseDataListInner implements \JsonSerializable
         if ($this->productPlatformId !== null) {
             $result['product_platform_id'] = $this->productPlatformId;
         }
+        if ($this->productQualId !== null) {
+            $result['product_qual_id'] = $this->productQualId;
+        }
         if ($this->projectCreateTime !== null) {
             $result['project_create_time'] = $this->projectCreateTime;
         }
         if ($this->projectId !== null) {
             $result['project_id'] = $this->projectId;
+        }
+        if ($this->projectMaterialSource !== null) {
+            $result['project_material_source'] = $this->projectMaterialSource;
         }
         if ($this->projectModifyTime !== null) {
             $result['project_modify_time'] = $this->projectModifyTime;
@@ -1974,6 +2055,9 @@ class StdProjectListV30ResponseDataListInner implements \JsonSerializable
         }
         if (($v = $data['blue_flow_keyword_name'] ?? null) !== null && is_array($v)) {
             $obj->blueFlowKeywordName = $v;
+        }
+        if (($v = $data['book_id'] ?? null) !== null) {
+            $obj->bookId = (string) $v;
         }
         if (($v = $data['brand_id'] ?? null) !== null) {
             $obj->brandId = (int) $v;
@@ -2095,11 +2179,17 @@ class StdProjectListV30ResponseDataListInner implements \JsonSerializable
         if (($v = $data['product_platform_id'] ?? null) !== null) {
             $obj->productPlatformId = (int) $v;
         }
+        if (($v = $data['product_qual_id'] ?? null) !== null) {
+            $obj->productQualId = (string) $v;
+        }
         if (($v = $data['project_create_time'] ?? null) !== null) {
             $obj->projectCreateTime = (string) $v;
         }
         if (($v = $data['project_id'] ?? null) !== null) {
             $obj->projectId = (int) $v;
+        }
+        if (($v = $data['project_material_source'] ?? null) !== null && is_array($v)) {
+            $obj->projectMaterialSource = $v;
         }
         if (($v = $data['project_modify_time'] ?? null) !== null) {
             $obj->projectModifyTime = (string) $v;

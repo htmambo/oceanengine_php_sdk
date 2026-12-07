@@ -6,12 +6,12 @@ namespace Oceanengine\Models;
 
 final class ToolsBidSuggestV2ScheduleType
 {
-    public const SCHEDULE_FROM_NOW_ToolsBidSuggestV2ScheduleType = 'SCHEDULE_FROM_NOW';
     public const SCHEDULE_START_END_ToolsBidSuggestV2ScheduleType = 'SCHEDULE_START_END';
+    public const SCHEDULE_FROM_NOW_ToolsBidSuggestV2ScheduleType = 'SCHEDULE_FROM_NOW';
 
     public const ALLOWED_VALUES = [
-        self::SCHEDULE_FROM_NOW_ToolsBidSuggestV2ScheduleType,
         self::SCHEDULE_START_END_ToolsBidSuggestV2ScheduleType,
+        self::SCHEDULE_FROM_NOW_ToolsBidSuggestV2ScheduleType,
     ];
 
     public static function isValid(string $value): bool

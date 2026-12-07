@@ -103,6 +103,7 @@ final class ProjectListV30DataListOptimizeGoalDeepExternalAction
     public const AD_CONVERT_TYPE_LTV_ROI_SEVEN_ProjectListV30DataListOptimizeGoalDeepExternalAction = 'AD_CONVERT_TYPE_LTV_ROI_SEVEN';
     public const AD_CONVERT_TYPE_LTV_ROI_THIRTY_ProjectListV30DataListOptimizeGoalDeepExternalAction = 'AD_CONVERT_TYPE_LTV_ROI_THIRTY';
     public const AD_CONVERT_TYPE_LT_ROI_ProjectListV30DataListOptimizeGoalDeepExternalAction = 'AD_CONVERT_TYPE_LT_ROI';
+    public const AD_CONVERT_TYPE_LT_ROI_14_D_ProjectListV30DataListOptimizeGoalDeepExternalAction = 'AD_CONVERT_TYPE_LT_ROI_14D';
     public const AD_CONVERT_TYPE_M2_SURRENDER_ProjectListV30DataListOptimizeGoalDeepExternalAction = 'AD_CONVERT_TYPE_M2SURRENDER';
     public const AD_CONVERT_TYPE_MAP_SEARCH_ProjectListV30DataListOptimizeGoalDeepExternalAction = 'AD_CONVERT_TYPE_MAP_SEARCH';
     public const AD_CONVERT_TYPE_MESSAGE_ProjectListV30DataListOptimizeGoalDeepExternalAction = 'AD_CONVERT_TYPE_MESSAGE';
@@ -174,6 +175,7 @@ final class ProjectListV30DataListOptimizeGoalDeepExternalAction
     public const AD_CONVERT_TYPE_WECHAT_REGISTER_ProjectListV30DataListOptimizeGoalDeepExternalAction = 'AD_CONVERT_TYPE_WECHAT_REGISTER';
     public const AD_CONVERT_TYPE_WECHAT_WECOM_ADD_ProjectListV30DataListOptimizeGoalDeepExternalAction = 'AD_CONVERT_TYPE_WECHAT_WECOM_ADD';
     public const AD_CONVERT_TYPE_XPATH_ProjectListV30DataListOptimizeGoalDeepExternalAction = 'AD_CONVERT_TYPE_XPATH';
+    public const AD_CONVERT_TYPE_INSURANCE_PAY_ProjectListV30DataListOptimizeGoalDeepExternalAction = 'AD_CONVERT_TYPE_INSURANCE_PAY';
 
     public const ALLOWED_VALUES = [
         self::AD_CONVERT_PAGE_VIEW_ProjectListV30DataListOptimizeGoalDeepExternalAction,
@@ -273,6 +275,7 @@ final class ProjectListV30DataListOptimizeGoalDeepExternalAction
         self::AD_CONVERT_TYPE_LTV_ROI_SEVEN_ProjectListV30DataListOptimizeGoalDeepExternalAction,
         self::AD_CONVERT_TYPE_LTV_ROI_THIRTY_ProjectListV30DataListOptimizeGoalDeepExternalAction,
         self::AD_CONVERT_TYPE_LT_ROI_ProjectListV30DataListOptimizeGoalDeepExternalAction,
+        self::AD_CONVERT_TYPE_LT_ROI_14_D_ProjectListV30DataListOptimizeGoalDeepExternalAction,
         self::AD_CONVERT_TYPE_M2_SURRENDER_ProjectListV30DataListOptimizeGoalDeepExternalAction,
         self::AD_CONVERT_TYPE_MAP_SEARCH_ProjectListV30DataListOptimizeGoalDeepExternalAction,
         self::AD_CONVERT_TYPE_MESSAGE_ProjectListV30DataListOptimizeGoalDeepExternalAction,
@@ -344,6 +347,7 @@ final class ProjectListV30DataListOptimizeGoalDeepExternalAction
         self::AD_CONVERT_TYPE_WECHAT_REGISTER_ProjectListV30DataListOptimizeGoalDeepExternalAction,
         self::AD_CONVERT_TYPE_WECHAT_WECOM_ADD_ProjectListV30DataListOptimizeGoalDeepExternalAction,
         self::AD_CONVERT_TYPE_XPATH_ProjectListV30DataListOptimizeGoalDeepExternalAction,
+        self::AD_CONVERT_TYPE_INSURANCE_PAY_ProjectListV30DataListOptimizeGoalDeepExternalAction,
     ];
 
     public static function isValid(string $value): bool

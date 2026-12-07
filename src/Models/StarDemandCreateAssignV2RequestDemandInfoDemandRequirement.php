@@ -31,6 +31,12 @@ class StarDemandCreateAssignV2RequestDemandInfoDemandRequirement implements \Jso
     protected ?string $otherDemand = null;
 
     /**
+     * 图文任务的图片及内容要求，图文任务必填，最多500字
+     * @var string
+     */
+    protected ?string $picImgDemand = null;
+
+    /**
      * 场景要求 20字内
      * @var string
      */
@@ -135,6 +141,26 @@ class StarDemandCreateAssignV2RequestDemandInfoDemandRequirement implements \Jso
     }
 
     /**
+     * 图文任务的图片及内容要求，图文任务必填，最多500字
+     * @return string
+     */
+    public function getPicImgDemand(): ?string
+    {
+        return $this->picImgDemand;
+    }
+
+    /**
+     * 图文任务的图片及内容要求，图文任务必填，最多500字
+     * @param string $picImgDemand
+     * @return self
+     */
+    public function setPicImgDemand(?string $picImgDemand): self
+    {
+        $this->picImgDemand = $picImgDemand;
+        return $this;
+    }
+
+    /**
      * 场景要求 20字内
      * @return string
      */
@@ -233,6 +259,9 @@ class StarDemandCreateAssignV2RequestDemandInfoDemandRequirement implements \Jso
         if ($this->otherDemand !== null) {
             $result['other_demand'] = $this->otherDemand;
         }
+        if ($this->picImgDemand !== null) {
+            $result['pic_img_demand'] = $this->picImgDemand;
+        }
         if ($this->propDemand !== null) {
             $result['prop_demand'] = $this->propDemand;
         }
@@ -262,6 +291,9 @@ class StarDemandCreateAssignV2RequestDemandInfoDemandRequirement implements \Jso
         }
         if (($v = $data['other_demand'] ?? null) !== null) {
             $obj->otherDemand = (string) $v;
+        }
+        if (($v = $data['pic_img_demand'] ?? null) !== null) {
+            $obj->picImgDemand = (string) $v;
         }
         if (($v = $data['prop_demand'] ?? null) !== null) {
             $obj->propDemand = (string) $v;

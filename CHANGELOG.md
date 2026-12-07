@@ -8,6 +8,25 @@
 格式参考 [Keep a Changelog](https://keepachangelog.com/zh-CN/1.1.0/)，
 版本号与上游 Go SDK 保持一致。
 
+## 上游 v1.1.99 (c344b34)
+
+- 同步日期：2026-12-07
+- 上游提交：`c344b34a9bce5f65dea9490e0e273ddfc4d8a4c8`
+
+### 变更统计
+
+- `src/Models`：新增 368，修改 384，删除 835
+- `src/Api`：新增 72，修改 14，删除 176
+- `src/Client.php`：新增 0，修改 1，删除 0
+- `src/Version.php`：新增 0，修改 1，删除 0
+- `composer.json`：新增 0，修改 1，删除 0
+
+### 校验结果
+
+- parity：PASS
+- 语法检查（php -l）：PASS（12897 个文件，0 错误）
+- 冒烟测试：PASS（tests/smoke.php、tests/_core_smoke.php）
+
 ## [未发布]
 
 - **发布准备**：包名更名为 `htmambo/oceanengine_php_sdk`（与 GitHub 命名空间一致）；

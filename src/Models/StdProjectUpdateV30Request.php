@@ -108,6 +108,11 @@ class StdProjectUpdateV30Request implements \JsonSerializable
     protected ?string $name = null;
 
     /**
+     * @var string
+     */
+    protected ?string $productQualId = null;
+
+    /**
      * @var int
      */
     protected ?int $projectId = null;
@@ -520,6 +525,24 @@ class StdProjectUpdateV30Request implements \JsonSerializable
     }
 
     /**
+     * @return string
+     */
+    public function getProductQualId(): ?string
+    {
+        return $this->productQualId;
+    }
+
+    /**
+     * @param string $productQualId
+     * @return self
+     */
+    public function setProductQualId(?string $productQualId): self
+    {
+        $this->productQualId = $productQualId;
+        return $this;
+    }
+
+    /**
      * @return int
      */
     public function getProjectId(): ?int
@@ -766,6 +789,9 @@ class StdProjectUpdateV30Request implements \JsonSerializable
         if ($this->name !== null) {
             $result['name'] = $this->name;
         }
+        if ($this->productQualId !== null) {
+            $result['product_qual_id'] = $this->productQualId;
+        }
         if ($this->projectId !== null) {
             $result['project_id'] = $this->projectId;
         }
@@ -861,6 +887,9 @@ class StdProjectUpdateV30Request implements \JsonSerializable
         }
         if (($v = $data['name'] ?? null) !== null) {
             $obj->name = (string) $v;
+        }
+        if (($v = $data['product_qual_id'] ?? null) !== null) {
+            $obj->productQualId = (string) $v;
         }
         if (($v = $data['project_id'] ?? null) !== null) {
             $obj->projectId = (int) $v;

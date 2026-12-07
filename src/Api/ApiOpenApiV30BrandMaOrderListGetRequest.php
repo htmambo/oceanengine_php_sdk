@@ -37,6 +37,8 @@ class ApiOpenApiV30BrandMaOrderListGetRequest
     private ?int $gdSendType = null;
     /** @var int 进阶选项 */
     private ?int $advancedOption = null;
+    /** @var \Oceanengine\Models\BrandMaOrderListV30OrderNameMatch 预定单名称 */
+    private ?\Oceanengine\Models\BrandMaOrderListV30OrderNameMatch $orderNameMatch = null;
 
     /** @var string|null Access-Token */
     private ?string $accessToken = null;
@@ -147,6 +149,15 @@ class ApiOpenApiV30BrandMaOrderListGetRequest
         return $this;
     }
 
+    /**
+     * 预定单名称
+     */
+    public function orderNameMatch(\Oceanengine\Models\BrandMaOrderListV30OrderNameMatch $orderNameMatch): self
+    {
+        $this->orderNameMatch = $orderNameMatch;
+        return $this;
+    }
+
     public function accessToken(string $accessToken): self
     {
         $this->accessToken = $accessToken;
@@ -206,6 +217,13 @@ class ApiOpenApiV30BrandMaOrderListGetRequest
         }
         if ($this->advancedOption !== null) {
             $queryParams['advanced_option'] = $this->advancedOption;
+        }
+        if ($this->orderNameMatch !== null) {
+            $__encoded1 = json_encode($this->orderNameMatch);
+            if ($__encoded1 === false) {
+                throw new \RuntimeException('Failed to encode parameter: orderNameMatch');
+            }
+            $queryParams['order_name_match'] = $__encoded1;
         }
         $body = null;
 

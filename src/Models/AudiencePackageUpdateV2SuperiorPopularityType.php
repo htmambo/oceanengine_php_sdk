@@ -6,12 +6,12 @@ namespace Oceanengine\Models;
 
 final class AudiencePackageUpdateV2SuperiorPopularityType
 {
-    public const NONE_AudiencePackageUpdateV2SuperiorPopularityType = 'NONE';
     public const GAME_AudiencePackageUpdateV2SuperiorPopularityType = 'GAME';
+    public const NONE_AudiencePackageUpdateV2SuperiorPopularityType = 'NONE';
 
     public const ALLOWED_VALUES = [
-        self::NONE_AudiencePackageUpdateV2SuperiorPopularityType,
         self::GAME_AudiencePackageUpdateV2SuperiorPopularityType,
+        self::NONE_AudiencePackageUpdateV2SuperiorPopularityType,
     ];
 
     public static function isValid(string $value): bool

@@ -12,11 +12,6 @@ class LocalToolPackDetailV30ResponseDataToolPackInfo implements \JsonSerializabl
     protected ?bool $enable = null;
 
     /**
-     * @var bool
-     */
-    protected ?bool $enableIntelligentSelection = null;
-
-    /**
      * @var int
      */
     protected ?int $toolPackId = null;
@@ -46,24 +41,6 @@ class LocalToolPackDetailV30ResponseDataToolPackInfo implements \JsonSerializabl
     public function setEnable(?bool $enable): self
     {
         $this->enable = $enable;
-        return $this;
-    }
-
-    /**
-     * @return bool
-     */
-    public function getEnableIntelligentSelection(): ?bool
-    {
-        return $this->enableIntelligentSelection;
-    }
-
-    /**
-     * @param bool $enableIntelligentSelection
-     * @return self
-     */
-    public function setEnableIntelligentSelection(?bool $enableIntelligentSelection): self
-    {
-        $this->enableIntelligentSelection = $enableIntelligentSelection;
         return $this;
     }
 
@@ -131,9 +108,6 @@ class LocalToolPackDetailV30ResponseDataToolPackInfo implements \JsonSerializabl
         if ($this->enable !== null) {
             $result['enable'] = $this->enable;
         }
-        if ($this->enableIntelligentSelection !== null) {
-            $result['enable_intelligent_selection'] = $this->enableIntelligentSelection;
-        }
         if ($this->toolPackId !== null) {
             $result['tool_pack_id'] = $this->toolPackId;
         }
@@ -151,9 +125,6 @@ class LocalToolPackDetailV30ResponseDataToolPackInfo implements \JsonSerializabl
         $obj = new self();
         if (($v = $data['enable'] ?? null) !== null) {
             $obj->enable = (bool) $v;
-        }
-        if (($v = $data['enable_intelligent_selection'] ?? null) !== null) {
-            $obj->enableIntelligentSelection = (bool) $v;
         }
         if (($v = $data['tool_pack_id'] ?? null) !== null) {
             $obj->toolPackId = (int) $v;

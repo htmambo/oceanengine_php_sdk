@@ -6,12 +6,12 @@ namespace Oceanengine\Models;
 
 final class AdGetV2DataScheduleType
 {
-    public const SCHEDULE_FROM_NOW_AdGetV2DataScheduleType = 'SCHEDULE_FROM_NOW';
     public const SCHEDULE_START_END_AdGetV2DataScheduleType = 'SCHEDULE_START_END';
+    public const SCHEDULE_FROM_NOW_AdGetV2DataScheduleType = 'SCHEDULE_FROM_NOW';
 
     public const ALLOWED_VALUES = [
-        self::SCHEDULE_FROM_NOW_AdGetV2DataScheduleType,
         self::SCHEDULE_START_END_AdGetV2DataScheduleType,
+        self::SCHEDULE_FROM_NOW_AdGetV2DataScheduleType,
     ];
 
     public static function isValid(string $value): bool
